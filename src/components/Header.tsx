@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useLocation, Link, useNavigate } from "react-router-dom";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ChristmasHeaderLights } from "@/components/ChristmasEffects";
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -111,7 +112,8 @@ const Header = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-secondary/95 backdrop-blur-md border-b border-secondary">
-      <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
+      <div className="relative">
+        <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
         <a href="/" onClick={(e) => handleNavClick(e, "/")} className="flex items-center gap-2">
           <img src="/lktaxi-sri-lanka-taxi-booking-logo.webp" alt="LKTaxi Logo" width="200" height="56" className="h-12 md:h-14 w-auto" />
         </a>
@@ -147,6 +149,8 @@ const Header = () => {
         >
           {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
+        </div>
+        <ChristmasHeaderLights />
       </div>
 
       {/* Mobile nav */}

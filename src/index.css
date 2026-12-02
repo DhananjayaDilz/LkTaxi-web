@@ -157,12 +157,35 @@
   animation: shared-price-glow 2.8s ease-in-out infinite;
 }
 
+@keyframes christmas-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.christmas-bulb-a {
+  animation: christmas-twinkle 2.6s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.christmas-bulb-b {
+  animation: christmas-twinkle 2.6s ease-in-out 1.3s infinite;
+  will-change: opacity, transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .shared-safari-tab-glow,
   .shared-safari-attract,
   .shared-safari-panel,
   .shared-safari-spotlight,
-  .shared-safari-price-glow {
+  .shared-safari-price-glow,
+  .christmas-bulb-a,
+  .christmas-bulb-b {
     animation: none;
   }
 }

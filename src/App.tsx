@@ -6,6 +6,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import ContactTracking from "./components/ContactTracking";
 import PageSEO from "./components/PageSEO";
+import { ChristmasSnowfall } from "./components/ChristmasEffects";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import Blogs from "./pages/Blogs.tsx";
@@ -31,6 +32,7 @@ export const AppContent = () => (
       <Toaster />
       <Sonner />
       <>
+        <ChristmasSnowfall />
         <PageSEO />
         <ContactTracking />
         <Routes>
