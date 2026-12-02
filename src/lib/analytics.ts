@@ -18,3 +18,15 @@ export function trackWhatsAppMenuOpen(source = "WhatsAppButton") {
     page_path: window.location.pathname,
   });
 }
+
+/** Record clicks on the homepage airport pickup WhatsApp CTA. */
+export function trackAirportPickupWhatsAppClick() {
+  if (typeof window === "undefined") return;
+  const analyticsWindow = window as Window & { gtag?: (...args: unknown[]) => void };
+  analyticsWindow.gtag?.("event", "airport_pickup_whatsapp_click", {
+    cta_location: "homepage_airport_pickup_section",
+    service: "airport_pickup",
+    destination: "whatsapp",
+    page_path: window.location.pathname,
+  });
+}
