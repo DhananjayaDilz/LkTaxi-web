@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HeroSection from "@/components/HeroSection";
@@ -32,6 +33,13 @@ const YalaSafari = () => {
             <li><strong>Private Comfortable Jeeps:</strong> Modified 4x4 safari jeeps (Toyota Hilux, Mahindra Bolero) with comfortable elevated seating.</li>
             <li><strong>Transparent Pricing:</strong> Our quotes include jeep hire, park entrance fees, and tracker fees. No hidden costs.</li>
           </ul>
+          <p className="mt-6">
+            Arriving by cruise ship at Hambantota Harbour? See our dedicated{" "}
+            <Link to="/hambantota-shore-excursions/yala-safari" className="text-primary font-semibold hover:underline">
+              Yala Safari from Hambantota Port shore excursion
+            </Link>{" "}
+            with free port gate pickup, breakfast, lunch, snacks, and fresh fruits.
+          </p>
         </section>
         <FAQSection />
       </main>

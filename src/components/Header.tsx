@@ -11,6 +11,7 @@ const navItems = [
   { label: "Routes", href: "/routes#routes" },
   { label: "Our Vehicles", href: "/#vehicles" },
   { label: "Book Safari", href: "/#safari" },
+  { label: "Cruise Tours", href: "/hambantota-shore-excursions" },
   { label: "Blogs", href: "/blogs" },
   { label: "Contact Us", href: "/#contact" },
 ];
@@ -97,6 +98,9 @@ const Header = () => {
     if (href.startsWith("/routes")) {
       return location.pathname === "/routes";
     }
+    if (href === "/hambantota-shore-excursions") {
+      return location.pathname.startsWith("/hambantota-shore-excursions");
+    }
     
     if (location.pathname === "/") {
       if (href === "/") {
@@ -125,7 +129,7 @@ const Header = () => {
               key={item.href}
               href={item.href}
               onClick={(e) => handleNavClick(e, item.href)}
-              className={`px-4 py-2 text-sm font-medium transition-colors hover:text-primary ${
+              className={`px-3 xl:px-4 py-2 text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
                 isActive(item.href) ? "text-primary" : "text-secondary-foreground/80"
               }`}
             >

@@ -91,6 +91,31 @@ const LocationPage = () => {
                 </p>
               </div>
             )}
+
+            {loc === "hambantota" && (
+              <div className="mt-8 p-5 rounded-xl bg-primary/10 border border-primary/25 not-prose">
+                <p className="font-bold text-foreground mb-1">
+                  Arriving at Hambantota Port by Cruise Ship?
+                </p>
+                <p className="text-sm text-muted-foreground mb-3">
+                  Explore our private cruise shore excursions with free pickup at the Hambantota port gate, meals included, and flexible WhatsApp customization.
+                </p>
+                <div className="flex flex-wrap gap-3 text-sm font-semibold">
+                  <Link to="/hambantota-shore-excursions" className="text-primary hover:underline">
+                    All Hambantota Shore Excursions &rarr;
+                  </Link>
+                  <Link to="/hambantota-shore-excursions/yala-safari" className="text-primary hover:underline">
+                    Yala Wildlife Safari
+                  </Link>
+                  <Link to="/hambantota-shore-excursions/udawalawe-elephant-safari" className="text-primary hover:underline">
+                    Udawalawe Elephant Safari
+                  </Link>
+                  <Link to="/hambantota-shore-excursions/hambantota-city-tour" className="text-primary hover:underline">
+                    Hambantota City Tour
+                  </Link>
+                </div>
+              </div>
+            )}
           </div>
         </section>
 

@@ -29,6 +29,11 @@ for (const path of [...publicPaths, '/404']) {
     } else if (path.startsWith('/blogs/')) {
       breadcrumbs.push({ name: 'Travel Blog', url: 'https://www.lktaxi.com/blogs' });
       breadcrumbs.push({ name: seo.blog?.title || seo.title.replace(' | LKTaxi', ''), url: seo.canonical });
+    } else if (path === '/hambantota-shore-excursions') {
+      breadcrumbs.push({ name: 'Hambantota Shore Excursions', url: seo.canonical });
+    } else if (path.startsWith('/hambantota-shore-excursions/')) {
+      breadcrumbs.push({ name: 'Hambantota Shore Excursions', url: 'https://www.lktaxi.com/hambantota-shore-excursions' });
+      breadcrumbs.push({ name: seo.cruise?.shortName || seo.title.replace(' | LKTaxi', ''), url: seo.canonical });
     } else {
       breadcrumbs.push({ name: seo.title.replace(' | LKTaxi', ''), url: seo.canonical });
     }
@@ -100,6 +105,41 @@ for (const path of [...publicPaths, '/404']) {
       provider: { '@type': 'Organization', name: 'LKTaxi' }
     };
     html = html.replace('</head>', `<script type="application/ld+json" data-page-schema>${JSON.stringify(schema).replace(/</g, '\\u003c')}</script></head>`);
+  } else if (seo.cruise) {
+    const c = seo.cruise;
+    const tripSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'TouristTrip',
+      name: c.name,
+      description: seo.description,
+      touristType: 'Cruise Ship Passenger',
+      provider: { '@id': 'https://www.lktaxi.com/#localbusiness' },
+      itinerary: {
+        '@type': 'ItemList',
+        itemListElement: c.itineraryPlaces.map((place, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          item: { '@type': 'Place', name: place }
+        }))
+      }
+    };
+    html = html.replace('</head>', `<script type="application/ld+json" data-page-schema>${JSON.stringify(tripSchema).replace(/</g, '\\u003c')}</script></head>`);
+
+    if (c.faqs.length > 0) {
+      const faqSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: c.faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.a,
+          },
+        })),
+      };
+      html = html.replace('</head>', `<script type="application/ld+json" data-page-schema>${JSON.stringify(faqSchema).replace(/</g, '\\u003c')}</script></head>`);
+    }
   }
   html = html.replace('<div id="root"></div>', () => `<div id="root">${render(path)}</div>`);
   const file = path === '/' ? 'dist/index.html' : `dist${path}.html`;
