@@ -64,6 +64,49 @@ export default function PageSEO() {
       }
     }
 
+    // Add TouristTrip and FAQPage schema for Hambantota cruise shore-excursion pages
+    if (seo.cruise) {
+      const tripSchema = document.createElement("script");
+      tripSchema.type = "application/ld+json";
+      tripSchema.dataset.pageSchema = "";
+      tripSchema.textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "TouristTrip",
+        name: seo.cruise.name,
+        description: seo.description,
+        touristType: "Cruise Ship Passenger",
+        provider: { "@id": "https://www.lktaxi.com/#localbusiness" },
+        itinerary: {
+          "@type": "ItemList",
+          itemListElement: seo.cruise.itineraryPlaces.map((place, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            item: { "@type": "Place", name: place },
+          })),
+        },
+      });
+      document.head.appendChild(tripSchema);
+
+      if (seo.cruise.faqs.length > 0) {
+        const faqSchema = document.createElement("script");
+        faqSchema.type = "application/ld+json";
+        faqSchema.dataset.pageSchema = "";
+        faqSchema.textContent = JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: seo.cruise.faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.q,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: faq.a,
+            },
+          })),
+        });
+        document.head.appendChild(faqSchema);
+      }
+    }
+
     // Add BreadcrumbList schema for non-homepage pages
     if (pathname !== "/") {
       const breadcrumbs: { name: string; url: string }[] = [{ name: "Home", url: "https://www.lktaxi.com/" }];
@@ -77,6 +120,11 @@ export default function PageSEO() {
       } else if (pathname.startsWith("/blogs/")) {
         breadcrumbs.push({ name: "Travel Blog", url: "https://www.lktaxi.com/blogs" });
         breadcrumbs.push({ name: seo.blog?.title || seo.title.replace(" | LKTaxi", ""), url: seo.canonical });
+      } else if (pathname === "/hambantota-shore-excursions") {
+        breadcrumbs.push({ name: "Hambantota Shore Excursions", url: seo.canonical });
+      } else if (pathname.startsWith("/hambantota-shore-excursions/")) {
+        breadcrumbs.push({ name: "Hambantota Shore Excursions", url: "https://www.lktaxi.com/hambantota-shore-excursions" });
+        breadcrumbs.push({ name: seo.cruise?.shortName || seo.title.replace(" | LKTaxi", ""), url: seo.canonical });
       } else {
         breadcrumbs.push({ name: seo.title.replace(" | LKTaxi", ""), url: seo.canonical });
       }

@@ -1,4 +1,5 @@
 import { blogsData } from "../data/blogs";
+import { cruiseHubData, cruisePackages } from "../data/cruisePackages";
 import { locations, formatLocationName } from "../data/locations";
 import { popularRoutes, getRouteSlug } from "../data/routes";
 
@@ -11,6 +12,8 @@ export const publicPaths = [
   "/yala-safari",
   "/private-driver-sri-lanka",
   "/sri-lanka-tour-packages",
+  cruiseHubData.path,
+  ...cruisePackages.map(p => `${cruiseHubData.path}/${p.slug}`),
   ...locations.map(l => `/taxi/${l}`),
   ...popularRoutes.map(r => `/taxi/${getRouteSlug(r)}`),
   ...blogsData.map(b => `/blogs/${b.slug}`)
@@ -20,6 +23,10 @@ export function getPageSEO(pathname: string) {
   const path = pathname.replace(/\/+$/, "") || "/";
   const slug = path.split("/").pop();
   const blog = path.startsWith("/blogs/") ? blogsData.find(b => b.slug === slug) : undefined;
+  const isCruiseHub = path === cruiseHubData.path;
+  const cruisePkg = path.startsWith(`${cruiseHubData.path}/`)
+    ? cruisePackages.find(p => p.slug === slug)
+    : undefined;
   const route = popularRoutes.find(r => path === `/taxi/${getRouteSlug(r)}`);
   const location = locations.find(l => path === `/taxi/${l}`);
   const noindex = !publicPaths.includes(path);
@@ -43,6 +50,12 @@ export function getPageSEO(pathname: string) {
   } else if (path === "/sri-lanka-tour-packages") {
     title = "Sri Lanka Tour Packages | Private Round Tours & Itineraries";
     description = "Discover the best of Sri Lanka with our carefully curated private tour itineraries. South Coast, Cultural Triangle, and more.";
+  } else if (isCruiseHub) {
+    title = cruiseHubData.seoTitle;
+    description = cruiseHubData.metaDescription;
+  } else if (cruisePkg) {
+    title = cruisePkg.seoTitle;
+    description = cruisePkg.metaDescription;
   } else if (blog) {
     title = blog.seoTitle || `${blog.title} | LKTaxi`;
     description = blog.metaDescription || blog.excerpt;
@@ -58,13 +71,31 @@ export function getPageSEO(pathname: string) {
     title = "Page Not Found | LKTaxi";
     description = "This page could not be found. Browse LKTaxi's Sri Lanka taxi services and travel guides.";
   }
+  const resolvedImage = blog?.coverImage || cruisePkg?.image || (isCruiseHub ? cruiseHubData.image : "/sri-lanka-private-taxi-and-tours-hero.webp");
   return {
     title,
     description,
     canonical: SITE_URL + path,
     noindex,
-    image: new URL(blog?.coverImage || "/sri-lanka-private-taxi-and-tours-hero.webp", SITE_URL).href,
+    image: new URL(resolvedImage, SITE_URL).href,
     type: blog ? "article" : "website",
+    cruise: isCruiseHub
+      ? {
+          isHub: true,
+          name: cruiseHubData.h1,
+          shortName: "Hambantota Shore Excursions",
+          itineraryPlaces: cruiseHubData.itineraryPlaces,
+          faqs: cruiseHubData.faqs,
+        }
+      : cruisePkg
+      ? {
+          isHub: false,
+          name: cruisePkg.name,
+          shortName: cruisePkg.shortName,
+          itineraryPlaces: cruisePkg.itineraryPlaces,
+          faqs: cruisePkg.faqs,
+        }
+      : undefined,
     blog: blog
       ? {
           title: blog.title,

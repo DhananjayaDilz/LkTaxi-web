@@ -17,6 +17,8 @@ import YalaSafari from "./pages/YalaSafari.tsx";
 import PrivateDriver from "./pages/PrivateDriver.tsx";
 import TourPackages from "./pages/TourPackages.tsx";
 import RoutesPage from "./pages/RoutesPage.tsx";
+import CruiseHub from "./pages/CruiseHub.tsx";
+import CruisePackagePage from "./pages/CruisePackagePage.tsx";
 import QuickBook from "./pages/QuickBook.tsx";
 
 const queryClient = new QueryClient();
@@ -47,6 +49,8 @@ export const AppContent = () => (
           <Route path="/private-driver-sri-lanka" element={<PrivateDriver />} />
           <Route path="/sri-lanka-tour-packages" element={<TourPackages />} />
           <Route path="/quick-book" element={<QuickBook />} />
+          <Route path="/hambantota-shore-excursions" element={<CruiseHub />} />
+          <Route path="/hambantota-shore-excursions/:slug" element={<CruisePackagePage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
