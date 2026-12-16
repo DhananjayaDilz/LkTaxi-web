@@ -2,6 +2,160 @@ import { BlogPost } from "../types/blog";
 
 export const blogsData: BlogPost[] = [
   {
+    id: "10",
+    title: "Colombo Airport (CMB) to Galle, Kandy, Ella & South Coast: Real Travel Times & Route Guide (2026)",
+    seoTitle: "Colombo Airport to Galle, Kandy & Ella: Route Guide (2026)",
+    metaDescription: "Landing at Colombo Airport (CMB)? Get real driving times, expressway routes, surfboard luggage tips & stop advice for Galle, Kandy, Ella & Sigiriya.",
+    slug: "colombo-airport-to-galle-kandy-ella-sigiriya-guide",
+    excerpt: "Heading straight from Bandaranaike International Airport (CMB) to the south coast beaches, hill country, or Cultural Triangle? Here are realistic driving times, expressway tips, and vehicle advice before you book.",
+    coverImage: "/places-galle-fort.webp",
+    coverImageAlt: "Galle Fort ramparts at sunset on Sri Lanka's south coast, a top direct destination via expressway from Colombo Airport",
+    gallery: [],
+    author: "LKTaxi Travel Team",
+    date: "2026-12-16",
+    dateModified: "2026-12-16",
+    readTime: "7 min read",
+    tags: ["Colombo Airport Transfer", "Expressway Routes", "South Coast Sri Lanka", "Hill Country Travel", "Long-Distance Taxi"],
+    faqs: [
+      {
+        q: "How long does it actually take from Colombo Airport to Galle, Weligama, or Mirissa?",
+        a: "Using the E03 Katunayake Expressway onto the Southern Expressway (E01), the drive from Bandaranaike International Airport (CMB) takes about 2 to 2.5 hours to Galle, 2.5 to 3 hours to Weligama, and 2.5 to 3.5 hours to Mirissa, depending on coastal exit traffic."
+      },
+      {
+        q: "Which road route is better from Colombo Airport to Ella by taxi?",
+        a: "If you are heading straight from the airport to Ella, the southern route via Ratnapura and Pelmadulla is usually faster and smoother than climbing through Kandy and Nuwara Eliya, which involves slower hill-country switchbacks unless you want tea-estate sightseeing along the way."
+      },
+      {
+        q: "Can a standard sedan fit surfboards from Colombo Airport to the south coast?",
+        a: "Standard sedans and hybrid saloons have limited boot depth and cannot safely carry 7-foot or longer surfboard bags. If you are flying in with surfboards for Weligama, Hikkaduwa, or Ahangama, book a Toyota KDH van or request a larger luggage vehicle in advance."
+      },
+      {
+        q: "Are expressway tolls included in a pre-booked LKTaxi airport transfer?",
+        a: "Yes. When you book a private transfer with LKTaxi via our online booking form or WhatsApp, highway tolls on the E03 and E01 expressways and airport parking are confirmed clearly in your fixed quote beforehand."
+      },
+      {
+        q: "Should we go straight from Bandaranaike Airport to Sigiriya or Ella if we land at night?",
+        a: "If your flight lands after midnight, staying your first night near Negombo (15 to 25 minutes away) is often much more comfortable than a 4 to 7-hour overnight drive—especially toward Sigiriya, where wild elephants occasionally cross rural roads after dark."
+      }
+    ],
+    content: `
+      <p>One of the biggest surprises for first-time visitors planning a trip to Sri Lanka is how misleading map apps can look before you land. On a screen, 115 kilometres to Kandy or 170 kilometres to Sigiriya looks like an easy two-hour hop. In reality, Sri Lanka mixes fast multi-lane expressways along the coast with busy, winding two-lane roads inland—meaning the direction you travel out of Katunayake changes everything.</p>
+
+      <p>Whether you are stepping off a long-haul flight to surf on the south coast, head into the misty hills, or start a circuit of the Cultural Triangle, knowing the real driving times, expressway connections, and luggage rules from <strong>Bandaranaike International Airport (CMB)</strong> helps you choose the right transfer—and avoid exhausting first-day surprises.</p>
+
+      <!-- TOP CTA BLOCK -->
+      <div style="margin: 32px 0; padding: 26px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.14), rgba(234, 179, 8, 0.05)); border: 1px solid rgba(234, 179, 8, 0.35); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.2rem; font-weight: 700;">Plan Your Direct Transfer from Colombo Airport (CMB)</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.85;">Tell us your destination, passenger count, and luggage on our calculator or WhatsApp for a fixed, all-inclusive route quote.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">Check Route Quote Online</a>
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20a%20quote%20for%20a%20long-distance%20transfer%20from%20Colombo%20Airport%20(CMB)." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportRoutesTopCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">WhatsApp +94 78 420 7818</a>
+        </div>
+      </div>
+
+      <h2>How Sri Lanka's Expressways Shape Your Journey From CMB</h2>
+      <p>Sri Lanka's main international airport sits in Katunayake, roughly 35 km north of Colombo Fort and just south of Negombo. How fast your <a href="/airport-transfer">Colombo airport transfer</a> moves depends almost entirely on whether your destination connects to the island's expressway network:</p>
+      <ul>
+        <li><strong>Going South (Smooth &amp; Fast):</strong> Minutes after leaving the arrivals car park, drivers enter the <strong>Colombo–Katunayake Expressway (E03)</strong>, connect smoothly onto the Outer Circular Highway (<strong>E02</strong>), and join the <strong>Southern Expressway (E01)</strong>. You completely bypass Colombo city traffic all the way down past Galle and Matara.</li>
+        <li><strong>Going Inland to Kandy or Sigiriya (Mixed Roads):</strong> Only parts of the Central Expressway are open, so most of the trip runs along busy trunk roads through towns, buses, and three-wheelers. Average road speeds are roughly 35–45 km per hour rather than highway pace.</li>
+        <li><strong>Toll &amp; Parking Clarity:</strong> On southern expressway routes, always confirm before departure that highway tolls and airport parking are included in your quoted transfer—some street drivers try to ask for extra toll cash midway through the drive.</li>
+      </ul>
+
+      <h2>Realistic Travel Times by Region (What Map Apps Miss)</h2>
+      <p>Allow an extra 30 to 45 minutes inside the terminal after landing to clear immigration, collect bags, and pick up a local SIM card or cash before meeting your driver. Once you pull out of Katunayake, here is what each region looks like on the road:</p>
+
+      <h3>1. Airport Coast &amp; West Coast</h3>
+      <ul>
+        <li><strong><a href="/taxi/airport-to-negombo">Airport to Negombo</a> (~10–12 km | 15–25 minutes):</strong> The nearest coastal town to CMB. Ideal if you land exhausted after midnight and want a quick bed before starting your holiday.</li>
+        <li><strong><a href="/taxi/airport-to-colombo">Airport to Colombo City</a> (~35 km | 35–60 minutes):</strong> Direct run down the E03 expressway. Off-peak trips reach Galle Face or Cinnamon Gardens in around 40 minutes; weekday rush hours (7:00–9:00 AM and 4:30–7:00 PM) add extra time near Peliyagoda.</li>
+        <li><strong><a href="/taxi/airport-to-bentota">Airport to Bentota</a> (~105–110 km | 1.5–2 hours):</strong> Uses the E03 and E01 expressways before exiting onto the southwest beach strip—an easy half-morning ride even after a long flight.</li>
+      </ul>
+
+      <h3>2. South Coast Beach &amp; Surf Towns (Via Southern Expressway E01)</h3>
+      <p>Thanks to the E01 expressway, heading straight to the south coast is one of the easiest long-distance airport transfers in Sri Lanka:</p>
+      <ul>
+        <li><strong><a href="/taxi/airport-to-hikkaduwa">Airport to Hikkaduwa</a> (~135 km | ~2 hours):</strong> Exit at Baddegama and drop directly to the reef and beach strip.</li>
+        <li><strong><a href="/taxi/airport-to-galle">Airport to Galle</a> &amp; <a href="/taxi/airport-to-unawatuna">Unawatuna</a> (~150–155 km | 2–2.5 hours):</strong> Exit at Pinnaduwa straight toward the UNESCO-listed Galle Dutch Fort or Unawatuna Bay.</li>
+        <li><strong><a href="/taxi/airport-to-weligama">Airport to Weligama</a> &amp; <a href="/taxi/airport-to-mirissa">Mirissa</a> (~175–185 km | 2.5–3.5 hours):</strong> Popular surf and whale-watching hubs reached via the Kokmaduwa or Godagama highway exits.</li>
+        <li><strong><a href="/taxi/airport-to-tangalle">Airport to Tangalle</a> (~215 km | 3–3.5 hours) &amp; <a href="/taxi/airport-to-yala">Airport to Yala / Tissamaharama</a> (~280–300 km | 4.5–5.5 hours):</strong> The extended southern highway carries you past Matara toward quiet palm-fringed bays and Sri Lanka's main leopard safari base.</li>
+      </ul>
+
+      <h3>3. Hill Country (Tea Estates &amp; Mountain Curves)</h3>
+      <ul>
+        <li><strong><a href="/taxi/airport-to-kandy">Airport to Kandy</a> (~115 km | 3–4 hours):</strong> Although closer on a map than Galle, Kandy takes noticeably longer because the route climbs through Kadugannawa Pass behind slow-moving buses and trucks. Expect heavier traffic entering Kandy between 3:00 PM and 7:00 PM.</li>
+        <li><strong><a href="/taxi/airport-to-ella">Airport to Ella</a> (~210–230 km | 5.5–7 hours):</strong> Two very different routes exist. Going south-east via <strong>Ratnapura and Pelmadulla</strong> is usually quicker and less congested if you just want to reach Ella the same day. Going north via <strong>Kandy and Nuwara Eliya</strong> winds through famous tea plantations and waterfalls, though it takes longer and is much curvier if anyone suffers from motion sickness.</li>
+      </ul>
+
+      <h3>4. Cultural Triangle</h3>
+      <ul>
+        <li><strong><a href="/taxi/airport-to-sigiriya">Airport to Sigiriya</a> (~170 km | 4–4.5 hours):</strong> Follows the Central Expressway segment toward Kurunegala before joining the A6 highway past Dambulla.</li>
+        <li><strong>Daylight Driving Tip for Sigiriya:</strong> Try to time this journey for daylight hours. After sunset, wild elephants occasionally wander near rural roads around Dambulla, Habarana, and Sigiriya, so experienced drivers travel carefully and avoid rushing in the dark.</li>
+      </ul>
+
+      <!-- MIDDLE CTA BLOCK -->
+      <div style="margin: 34px 0; padding: 24px 20px; border-radius: 16px; background-color: #18181b; color: #f4f4f5; text-align: center; border: 1px solid #27272a;">
+        <p style="margin: 0 0 8px 0; font-size: 1.15rem; font-weight: 700; color: #ffffff;">Not Sure Which Route Fits Your Flight Landing Time?</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.94rem; color: #d4d4d8;">Send us your flight arrival time and hotel name on WhatsApp—our local team will recommend the smoothest route and vehicle.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20my%20flight%20lands%20at%20CMB%20and%20I%20need%20advice%20on%20my%20route%20and%20vehicle." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportRoutesMidCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">Ask Our Team on WhatsApp</a>
+          <a href="/routes" style="background-color: transparent; color: #eab308; border: 1px solid #eab308; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">Browse All 33+ Taxi Routes</a>
+        </div>
+      </div>
+
+      <h2>Should You Drive Straight From CMB or Rest First?</h2>
+      <p>Whether to push straight to your main destination or spend one night near the airport comes down to your landing hour and route:</p>
+      <ul>
+        <li><strong>Go straight on arrival when:</strong> Your flight touches down between morning and mid-afternoon and you are heading to Negombo, Colombo, Bentota, Galle, Weligama, Mirissa, or Kandy. Expressway routes are comfortable even when jet-lagged.</li>
+        <li><strong>Stay the first night in Negombo when:</strong> You land after 10:00 PM with a 5 to 7-hour drive to Ella, Yala, or Sigiriya ahead, or you are travelling with tired young children. Sleeping 15 minutes from the airport and setting off fresh after breakfast makes day one far more enjoyable.</li>
+      </ul>
+
+      <h2>Choosing the Right Vehicle for Luggage, Surfboards &amp; Child Seats</h2>
+      <p>Seat count alone rarely tells the whole story on a multi-hour Sri Lankan transfer. Consider these practical realities before picking a car or van:</p>
+      <ul>
+        <li><strong>Hybrid Sedan Boot Depth:</strong> Comfort sedans such as the Toyota Prius ride smoothly on the E01 expressway, yet their rear hybrid battery trims boot height. They fit two adults with two large suitcases nicely, whereas three or four travellers with hard-shell bags are much more comfortable in a <strong>Honda Freed mini van</strong> or <strong>Toyota KDH van</strong>.</li>
+        <li><strong>Travelling With Surfboards:</strong> Standard cars and compact hatchbacks cannot safely fit 7-foot or longer board bags inside. If you are heading to Weligama, Hikkaduwa, or Ahangama with boards, mention your board length when booking so we assign a spacious <strong>KDH Flat Roof or High Roof van</strong> (or roof-rack setup).</li>
+        <li><strong>Baby &amp; Child Car Seats:</strong> On-the-spot airport taxis rarely carry infant or toddler seats. If travelling with young children, request a child seat when confirming your booking so it is properly fitted before your driver leaves for the airport.</li>
+        <li><strong>Scenic &amp; Comfort Stops Along the Way:</strong> Unlike fixed shuttle buses, a private taxi lets you pause for king coconuts, ATM cash, breakfast, or a quick leg stretch around Galle Fort. Many visitors who enjoy their airport driver also keep the same chauffeur for multi-day <a href="/private-driver-sri-lanka">private driver travel</a> or customizable <a href="/sri-lanka-tour-packages">Sri Lanka tour packages</a>.</li>
+      </ul>
+
+      <h2>5-Point Checklist Before Confirming Your Airport Transfer</h2>
+      <ol>
+        <li><strong>Share your flight number:</strong> This lets your driver monitor live landing updates so early touchdowns or flight delays never cause extra waiting stress.</li>
+        <li><strong>List bags, strollers &amp; surfboards:</strong> Accurate luggage details prevent last-minute boot-space surprises at 2:00 AM.</li>
+        <li><strong>Confirm all-inclusive quotes:</strong> Make sure expressway tolls, fuel, and airport parking are clearly covered beforehand.</li>
+        <li><strong>Send your hotel's Google Maps pin:</strong> Many boutique guesthouses in Galle, Ella, and Mirissa sit down narrow lanes with similar names.</li>
+        <li><strong>Save your driver's WhatsApp contact:</strong> Connect to free airport Wi-Fi or grab a local SIM card in arrivals so you can message your driver as you walk toward the paging barrier. Need terminal pickup details? Read our <a href="/blogs/airport-taxi-colombo">full airport taxi Colombo arrival &amp; meet-and-greet guide</a>.</li>
+      </ol>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How long does it actually take from Colombo Airport to Galle, Weligama, or Mirissa?</h3>
+      <p>Using the E03 Katunayake Expressway onto the Southern Expressway (E01), the drive from Bandaranaike International Airport (CMB) takes about <strong>2 to 2.5 hours to Galle</strong>, <strong>2.5 to 3 hours to Weligama</strong>, and <strong>2.5 to 3.5 hours to Mirissa</strong>, depending on coastal exit traffic.</p>
+
+      <h3>Which road route is better from Colombo Airport to Ella by taxi?</h3>
+      <p>If you are heading straight from the airport to Ella, the southern route via <strong>Ratnapura and Pelmadulla</strong> is usually faster and smoother than climbing through Kandy and Nuwara Eliya, which involves slower hill-country switchbacks unless you want tea-estate sightseeing along the way.</p>
+
+      <h3>Can a standard sedan fit surfboards from Colombo Airport to the south coast?</h3>
+      <p>Standard sedans and hybrid saloons have limited boot depth and cannot safely carry 7-foot or longer surfboard bags. If you are flying in with surfboards for Weligama, Hikkaduwa, or Ahangama, book a Toyota KDH van or request a larger luggage vehicle in advance.</p>
+
+      <h3>Are expressway tolls included in a pre-booked LKTaxi airport transfer?</h3>
+      <p>Yes. When you book a private transfer with LKTaxi via our online booking form or WhatsApp, highway tolls on the E03 and E01 expressways and airport parking are confirmed clearly in your fixed quote beforehand.</p>
+
+      <h3>Should we go straight from Bandaranaike Airport to Sigiriya or Ella if we land at night?</h3>
+      <p>If your flight lands after midnight, staying your first night near Negombo (15 to 25 minutes away) is often much more comfortable than a 4 to 7-hour overnight drive—especially toward Sigiriya, where wild elephants occasionally cross rural roads after dark.</p>
+
+      <!-- END CTA BLOCK -->
+      <div style="margin: 36px 0 8px 0; padding: 28px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.16), rgba(234, 179, 8, 0.06)); border: 1px solid rgba(234, 179, 8, 0.4); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700;">Ready to Lock In Your Sri Lanka Airport Transfer?</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.9;">Get an instant distance estimate online or message our 24/7 team on WhatsApp with your flight number, destination, and group size.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Calculate Route Quote</a>
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20to%20book%20a%20private%20airport%20transfer%20from%20CMB." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportRoutesEndCTA" style="background-color: #25D366; color: #ffffff; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book via WhatsApp</a>
+        </div>
+      </div>
+    `
+  },
+  {
     id: "9",
     title: "Landing at Colombo Airport at Night? What to Expect (2026)",
     seoTitle: "Colombo Airport Night Arrival & Airport Pickup Taxi | lktaxi",
@@ -290,7 +444,7 @@ export const blogsData: BlogPost[] = [
         <li><strong>Direct Airport Transfers:</strong> Compare vehicle options and expressway routes on our dedicated <a href="/airport-transfer">Colombo airport transfer page</a>, including direct rides from <a href="/taxi/airport-to-colombo">Colombo Airport to Colombo</a>, <a href="/taxi/airport-to-negombo">Negombo</a>, <a href="/taxi/airport-to-kandy">Kandy</a>, <a href="/taxi/airport-to-galle">Galle</a>, and <a href="/taxi/airport-to-ella">Ella</a>.</li>
         <li><strong>Multi-Day Tours &amp; Chauffeurs:</strong> Browse customizable 5-day, 7-day, and 14-day itineraries on our <a href="/sri-lanka-tour-packages">private Sri Lanka tour packages</a> page, or <a href="/private-driver-sri-lanka">hire a private driver in Sri Lanka</a> for flexible day-by-day travel.</li>
         <li><strong>Wildlife Safaris:</strong> Heading south? Combine your <a href="/taxi/airport-to-yala">Colombo Airport to Yala taxi</a> with our <a href="/yala-safari">Yala National Park private jeep safari</a> from Tissamaharama.</li>
-        <li><strong>More Travel Guides:</strong> Planning a late flight? Read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, compare options in our <a href="/blogs/taxi-lanka-srilankan-taxi">Srilankan taxi &amp; pricing breakdown</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
+        <li><strong>More Travel Guides:</strong> Heading past Colombo? See our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, compare options in our <a href="/blogs/taxi-lanka-srilankan-taxi">Srilankan taxi &amp; pricing breakdown</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
         <li><strong>Custom Inquiries:</strong> Have a complex group schedule or late-night flight question? <a href="/#contact">Contact our 24/7 reservations team</a> directly.</li>
       </ul>
 
