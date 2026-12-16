@@ -42,6 +42,7 @@ const Footer = () => (
           <ul className="space-y-2">
             {[
               { label: "Colombo Airport Transfers", to: "/airport-transfer" },
+              { label: "Shared Taxi Sri Lanka", to: "/shared-taxi-sri-lanka" },
               { label: "Hambantota Cruise Tours", to: "/hambantota-shore-excursions" },
               { label: "Sri Lanka Tour Packages", to: "/sri-lanka-tour-packages" },
               { label: "Hire Private Driver", to: "/private-driver-sri-lanka" },

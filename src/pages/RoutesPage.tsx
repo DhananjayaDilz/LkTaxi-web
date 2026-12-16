@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -35,6 +35,14 @@ export default function RoutesPage() {
 
         {/* Transfer Planning Guide */}
         <TransferGuide />
+
+        <p className="container max-w-4xl pb-8 text-muted-foreground">
+          These are private taxis. To ride with other travelers and pay per person, see our{" "}
+          <Link to="/shared-taxi-sri-lanka" className="font-medium text-primary underline underline-offset-4">
+            shared taxi routes in Sri Lanka
+          </Link>
+          .
+        </p>
 
         {/* Full Interactive Routes & Destination Explorer with Hub Dropdowns */}
         <RoutesExplorer />

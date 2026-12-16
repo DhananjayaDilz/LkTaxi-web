@@ -56,6 +56,9 @@ const AirportTransfer = () => {
             and <a href="/taxi/airport-to-yala" className="text-primary hover:underline">Yala</a>. 
             Check our fare calculator above for an instant estimate, read our <Link to="/blogs/airport-taxi-colombo" className="text-primary hover:underline">complete Airport Taxi Colombo arrival &amp; E03 expressway guide</Link>, or check realistic driving times in our <Link to="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide" className="text-primary hover:underline">Colombo Airport to Galle, Kandy &amp; Ella route guide</Link>.
           </p>
+          <p>
+            Prefer to pay per person? Check if a <Link to="/shared-taxi-sri-lanka" className="text-primary hover:underline">shared taxi from Colombo Airport</Link> is available for your date.
+          </p>
         </section>
         <ServicesSection />
         <FAQSection />

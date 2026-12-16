@@ -107,6 +107,37 @@ export default function PageSEO() {
       }
     }
 
+    // Add Service and FAQPage schema for the shared taxi page
+    if (seo.sharedTaxi) {
+      const schemas = [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: seo.sharedTaxi.name,
+          serviceType: "Shared taxi",
+          description: seo.description,
+          provider: { "@id": "https://www.lktaxi.com/#localbusiness" },
+          areaServed: { "@type": "Country", name: "Sri Lanka" },
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: seo.sharedTaxi.faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.q,
+            acceptedAnswer: { "@type": "Answer", text: faq.a },
+          })),
+        },
+      ];
+      for (const data of schemas) {
+        const element = document.createElement("script");
+        element.type = "application/ld+json";
+        element.dataset.pageSchema = "";
+        element.textContent = JSON.stringify(data);
+        document.head.appendChild(element);
+      }
+    }
+
     // Add BreadcrumbList schema for non-homepage pages
     if (pathname !== "/") {
       const breadcrumbs: { name: string; url: string }[] = [{ name: "Home", url: "https://www.lktaxi.com/" }];

@@ -1,7 +1,8 @@
 import { trackContact } from "@/lib/analytics";
 import { useState, useMemo } from "react";
+import { Link } from "react-router-dom";
 import { format } from "date-fns";
-import { CalendarIcon, Car, MapPin, User, MessageSquare, Send, Calculator, Compass, Map, Star, ArrowDown } from "lucide-react";
+import { CalendarIcon, Car, MapPin, User, MessageSquare, Send, Calculator, Compass, Map, Star, ArrowDown, ArrowRight, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -12,6 +13,8 @@ import { cn } from "@/lib/utils";
 import { GOOGLE_REVIEWS_URL } from "@/data/business";
 import { tourPricing, vehicles, generateWhatsAppURL } from "@/data/pricing";
 import BookingForm from "@/components/booking/BookingForm";
+import SharedTaxiForm from "@/components/shared-taxi/SharedTaxiForm";
+import { DEFAULT_SHARED_TRIP, SHARED_TAXI_PATH, type SharedTrip } from "@/data/sharedTaxi";
 import heroDesktop from "@/assets/hero-desktop.jpg";
 import heroMobile from "@/assets/hero-mobile.jpg";
 
@@ -22,12 +25,14 @@ interface HeroSectionProps {
 
 const tabs = [
   { id: 0, label: "Fare Calculator", shortLabel: "Get Fare", icon: Calculator },
+  { id: 3, label: "Shared Taxi", shortLabel: "Shared", icon: Users },
   { id: 1, label: "Custom Ride Request", shortLabel: "Custom", icon: Compass },
   { id: 2, label: "Book Tour", shortLabel: "Book Tour", icon: Map },
 ];
 
 const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
   const [activeTab, setActiveTab] = useState(0);
+  const [sharedTrip, setSharedTrip] = useState<SharedTrip>(DEFAULT_SHARED_TRIP);
 
   const scrollToReviews = () => {
     const element = document.getElementById("reviews");
@@ -130,7 +135,7 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
         <div id="booking-form" className="max-w-4xl rounded-2xl bg-card shadow-2xl overflow-hidden sm:rounded-[1.5rem] scroll-mt-24">
           {/* User-friendly Segmented Tab Navigation */}
           <div className="p-1.5 sm:p-2.5 bg-muted/40 border-b border-border">
-            <div className="grid grid-cols-3 gap-1 sm:gap-2">
+            <div className="grid grid-cols-4 gap-1 sm:gap-2">
               {tabs.map((tab) => {
                 const Icon = tab.icon;
                 const isActive = activeTab === tab.id;
@@ -141,15 +146,15 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
                     type="button"
                     onClick={() => setActiveTab(tab.id)}
                     className={cn(
-                      "flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 px-2 sm:py-3.5 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none",
+                      "flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2.5 px-1 sm:py-3.5 sm:px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none",
                       isActive
                         ? "bg-primary text-primary-foreground shadow-md ring-1 ring-primary/30"
                         : "text-muted-foreground hover:text-foreground hover:bg-background/60"
                     )}
                   >
                     <Icon className="h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-110" />
-                    <span className="hidden sm:inline">{tab.label}</span>
-                    <span className="inline sm:hidden text-[11px] truncate">{tab.shortLabel}</span>
+                    <span className="hidden md:inline">{tab.label}</span>
+                    <span className="inline md:hidden text-[11px] sm:text-sm truncate">{tab.shortLabel}</span>
                   </button>
                 );
               })}
@@ -158,6 +163,15 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
 
           <div className="p-4 sm:p-5 md:p-6 lg:p-7">
             {activeTab === 0 && <BookingForm />}
+            {activeTab === 3 && (
+              <>
+                <SharedTaxiForm trip={sharedTrip} onTripChange={setSharedTrip} trackSource="HeroSection_SharedTaxi" />
+                <Link to={SHARED_TAXI_PATH} className="mt-3 flex min-h-11 items-center justify-center gap-1.5 text-sm font-semibold text-foreground underline decoration-primary decoration-2 underline-offset-4">
+                  See all shared routes and prices
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </>
+            )}
             {activeTab === 1 && <CustomRideForm />}
             {activeTab === 2 && <BookTourForm />}
           </div>

@@ -1,6 +1,7 @@
 import { blogsData } from "../data/blogs";
 import { cruiseHubData, cruisePackages } from "../data/cruisePackages";
 import { locations, formatLocationName } from "../data/locations";
+import { SHARED_TAXI_IMAGE, SHARED_TAXI_PATH, sharedTaxiFaqs } from "../data/sharedTaxi";
 import { popularRoutes, getRouteSlug } from "../data/routes";
 
 export const SITE_URL = "https://www.lktaxi.com";
@@ -12,6 +13,7 @@ export const publicPaths = [
   "/yala-safari",
   "/private-driver-sri-lanka",
   "/sri-lanka-tour-packages",
+  SHARED_TAXI_PATH,
   cruiseHubData.path,
   ...cruisePackages.map(p => `${cruiseHubData.path}/${p.slug}`),
   ...locations.map(l => `/taxi/${l}`),
@@ -50,6 +52,9 @@ export function getPageSEO(pathname: string) {
   } else if (path === "/sri-lanka-tour-packages") {
     title = "Sri Lanka Tour Packages | Private Round Tours & Itineraries";
     description = "Discover the best of Sri Lanka with our carefully curated private tour itineraries. South Coast, Cultural Triangle, and more.";
+  } else if (path === SHARED_TAXI_PATH) {
+    title = "Shared Taxi Sri Lanka: Ella, Kandy, Yala & Airport | LKTaxi";
+    description = "Share a taxi in Sri Lanka from Ella, Kandy, Yala or Colombo Airport. Pay per person, minimum 2 seats. Send your route and date on WhatsApp for the fare.";
   } else if (isCruiseHub) {
     title = cruiseHubData.seoTitle;
     description = cruiseHubData.metaDescription;
@@ -71,7 +76,7 @@ export function getPageSEO(pathname: string) {
     title = "Page Not Found | LKTaxi";
     description = "This page could not be found. Browse LKTaxi's Sri Lanka taxi services and travel guides.";
   }
-  const resolvedImage = blog?.coverImage || cruisePkg?.image || (isCruiseHub ? cruiseHubData.image : "/sri-lanka-private-taxi-and-tours-hero.webp");
+  const resolvedImage = blog?.coverImage || cruisePkg?.image || (path === SHARED_TAXI_PATH ? SHARED_TAXI_IMAGE : isCruiseHub ? cruiseHubData.image : "/sri-lanka-private-taxi-and-tours-hero.webp");
   return {
     title,
     description,
@@ -79,6 +84,9 @@ export function getPageSEO(pathname: string) {
     noindex,
     image: new URL(resolvedImage, SITE_URL).href,
     type: blog ? "article" : "website",
+    sharedTaxi: path === SHARED_TAXI_PATH
+      ? { name: "Shared Taxi Sri Lanka", faqs: sharedTaxiFaqs }
+      : undefined,
     cruise: isCruiseHub
       ? {
           isHub: true,

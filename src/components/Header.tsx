@@ -9,6 +9,7 @@ const navItems = [
   { label: "About Us", href: "/#about" },
   { label: "Our Service", href: "/#services" },
   { label: "Routes", href: "/routes#routes" },
+  { label: "Shared Taxi", href: "/shared-taxi-sri-lanka" },
   { label: "Our Vehicles", href: "/#vehicles" },
   { label: "Book Safari", href: "/#safari" },
   { label: "Cruise Tours", href: "/hambantota-shore-excursions" },
@@ -98,6 +99,9 @@ const Header = () => {
     if (href.startsWith("/routes")) {
       return location.pathname === "/routes";
     }
+    if (href === "/shared-taxi-sri-lanka") {
+      return location.pathname === href;
+    }
     if (href === "/hambantota-shore-excursions") {
       return location.pathname.startsWith("/hambantota-shore-excursions");
     }
@@ -118,7 +122,7 @@ const Header = () => {
     <header className="fixed top-0 left-0 right-0 z-50 bg-secondary/95 backdrop-blur-md border-b border-secondary">
       <div className="relative">
         <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
-        <a href="/" onClick={(e) => handleNavClick(e, "/")} className="flex items-center gap-2">
+        <a href="/" onClick={(e) => handleNavClick(e, "/")} className="flex shrink-0 items-center gap-2">
           <img src="/lktaxi-sri-lanka-taxi-booking-logo.webp" alt="LKTaxi Logo" width="200" height="56" className="h-12 md:h-14 w-auto" />
         </a>
 
@@ -129,7 +133,7 @@ const Header = () => {
               key={item.href}
               href={item.href}
               onClick={(e) => handleNavClick(e, item.href)}
-              className={`px-3 xl:px-4 py-2 text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
+              className={`px-1.5 xl:px-4 py-2 text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
                 isActive(item.href) ? "text-primary" : "text-secondary-foreground/80"
               }`}
             >
@@ -139,7 +143,7 @@ const Header = () => {
         </nav>
 
         <div className="hidden lg:flex items-center gap-3">
-          <a href="tel:+94784207818" className="flex items-center gap-2 text-primary font-semibold text-sm">
+          <a href="tel:+94784207818" className="flex items-center gap-2 whitespace-nowrap text-primary font-semibold text-sm">
             <Phone className="w-4 h-4" />
             +94 78 420 7818
           </a>

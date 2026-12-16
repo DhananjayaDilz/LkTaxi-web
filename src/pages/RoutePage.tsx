@@ -11,6 +11,7 @@ import ServicesSection from "../components/ServicesSection";
 import AboutSection from "../components/AboutSection";
 import FAQSection from "../components/FAQSection";
 import ContactSection from "../components/ContactSection";
+import { SHARED_TAXI_PATH, findSharedRoute, sharedPlaces, type SharedTrip } from "@/data/sharedTaxi";
 import { parseDistanceKm, getFareTable, formatLKR } from "@/lib/fare-estimate";
 
 const RoutePage = () => {
@@ -30,6 +31,9 @@ const RoutePage = () => {
   const distanceKm = content ? parseDistanceKm(content.distance) : 0;
   const fareTable = distanceKm > 0 ? getFareTable(distanceKm) : [];
   const startingPrice = fareTable.length > 0 ? formatLKR(fareTable[0].lkr) : "Contact Us";
+
+  // Only link to the shared taxi page from routes the shared service lists.
+  const sharedTrip = { from, to } as SharedTrip;
 
   const relatedRoutes = popularRoutes
     .filter(r => (r.from === from || r.to === to) && (r.from !== from || r.to !== to))
@@ -131,6 +135,16 @@ const RoutePage = () => {
             ) : (
               <p className="text-muted-foreground mb-8">
                 Prices for this specific route depend on exact pickup and drop-off locations. Please contact us via WhatsApp for a custom quote.
+              </p>
+            )}
+
+            {findSharedRoute(sharedTrip) && (
+              <p>
+                Happy to ride with other travelers? Ask about a{" "}
+                <Link to={SHARED_TAXI_PATH} className="text-primary hover:underline">
+                  shared taxi between {sharedPlaces[sharedTrip.from]} and {sharedPlaces[sharedTrip.to]}
+                </Link>{" "}
+                and pay per person.
               </p>
             )}
 

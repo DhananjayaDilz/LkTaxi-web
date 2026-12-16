@@ -105,6 +105,30 @@ for (const path of [...publicPaths, '/404']) {
       provider: { '@type': 'Organization', name: 'LKTaxi' }
     };
     html = html.replace('</head>', `<script type="application/ld+json" data-page-schema>${JSON.stringify(schema).replace(/</g, '\\u003c')}</script></head>`);
+  } else if (seo.sharedTaxi) {
+    const schemas = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: seo.sharedTaxi.name,
+        serviceType: 'Shared taxi',
+        description: seo.description,
+        provider: { '@id': 'https://www.lktaxi.com/#localbusiness' },
+        areaServed: { '@type': 'Country', name: 'Sri Lanka' }
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: seo.sharedTaxi.faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.q,
+          acceptedAnswer: { '@type': 'Answer', text: faq.a }
+        }))
+      }
+    ];
+    for (const schema of schemas) {
+      html = html.replace('</head>', () => `<script type="application/ld+json" data-page-schema>${JSON.stringify(schema).replace(/</g, '\\u003c')}</script></head>`);
+    }
   } else if (seo.cruise) {
     const c = seo.cruise;
     const tripSchema = {

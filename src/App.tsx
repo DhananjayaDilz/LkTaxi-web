@@ -19,6 +19,7 @@ import TourPackages from "./pages/TourPackages.tsx";
 import RoutesPage from "./pages/RoutesPage.tsx";
 import CruiseHub from "./pages/CruiseHub.tsx";
 import CruisePackagePage from "./pages/CruisePackagePage.tsx";
+import SharedTaxi from "./pages/SharedTaxi.tsx";
 import QuickBook from "./pages/QuickBook.tsx";
 
 const queryClient = new QueryClient();
@@ -48,6 +49,7 @@ export const AppContent = () => (
           <Route path="/yala-safari" element={<YalaSafari />} />
           <Route path="/private-driver-sri-lanka" element={<PrivateDriver />} />
           <Route path="/sri-lanka-tour-packages" element={<TourPackages />} />
+          <Route path="/shared-taxi-sri-lanka" element={<SharedTaxi />} />
           <Route path="/quick-book" element={<QuickBook />} />
           <Route path="/hambantota-shore-excursions" element={<CruiseHub />} />
           <Route path="/hambantota-shore-excursions/:slug" element={<CruisePackagePage />} />
