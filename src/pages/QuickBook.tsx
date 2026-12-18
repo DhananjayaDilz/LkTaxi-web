@@ -36,6 +36,7 @@ import { trackContact } from "@/lib/analytics";
 import {
   generateWhatsAppURL,
   tourPricing,
+  TOUR_RATE_INCLUSIONS,
   vehicles,
   WHATSAPP_NUMBER,
 } from "@/data/pricing";
@@ -625,6 +626,7 @@ function QuickTourForm() {
           <p className="mt-1 text-xl font-bold text-primary">
             LKR {totalPrice.toLocaleString()}
           </p>
+          <p className="mt-2 text-xs text-muted-foreground">{TOUR_RATE_INCLUSIONS}</p>
         </div>
       )}
 

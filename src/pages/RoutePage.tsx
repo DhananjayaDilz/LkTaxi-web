@@ -126,7 +126,7 @@ const RoutePage = () => {
                   </tbody>
                 </table>
                 <p className="text-xs text-muted-foreground mt-2">
-                  * All LKTaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Highway tolls and parking charges (if applicable) are extra and confirmed upfront on WhatsApp.
+                  * All LKTaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Expressway tolls and parking are included. No hidden fees.
                 </p>
               </div>
             ) : (
