@@ -1,5 +1,5 @@
 import { trackContact } from "@/lib/analytics";
-import { useState } from "react";
+import { useId, useState } from "react";
 import { MapPin, Phone, Mail, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -10,6 +10,7 @@ import { generateWhatsAppURL, WHATSAPP_NUMBER } from "@/data/pricing";
 const serviceOptions = ["Airport Transfer", "Day Tours", "Long Tours", "Hotel Transfer", "Yala Safari", "Custom Ride"];
 
 const ContactSection = () => {
+  const serviceSelectId = useId();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [service, setService] = useState("");
@@ -82,9 +83,9 @@ const ContactSection = () => {
                 <Input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" />
               </div>
               <div>
-                <label className="text-xs font-medium text-muted-foreground mb-1 block">Select Service</label>
+                <label htmlFor={serviceSelectId} className="text-xs font-medium text-muted-foreground mb-1 block">Select Service</label>
                 <Select value={service} onValueChange={setService}>
-                  <SelectTrigger>
+                  <SelectTrigger id={serviceSelectId}>
                     <SelectValue placeholder="Choose a service" />
                   </SelectTrigger>
                   <SelectContent>

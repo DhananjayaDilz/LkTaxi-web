@@ -33,7 +33,10 @@ const AboutSection = () => {
               {/* Center Image (Main) */}
               <div className="absolute z-30 w-[55%] aspect-[3/4] rounded-2xl shadow-2xl overflow-hidden border-[6px] border-background transition-transform duration-500 hover:scale-[1.03]">
                 <img
-                  src="/lktaxi-sri-lanka-private-driver-tour-guide.webp"
+                  src="/lktaxi-sri-lanka-private-driver-tour-guide-640w.webp"
+                  width={480}
+                  height={640}
+                  decoding="async"
                   alt="Professional private driver and tour guide for Sri Lanka tours by LkTaxi"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -43,7 +46,10 @@ const AboutSection = () => {
               {/* Left Image (Tilted Left) */}
               <div className="absolute z-20 w-[48%] aspect-[3/4] rounded-2xl shadow-xl overflow-hidden border-[6px] border-background -translate-x-[50%] translate-y-[5%] -rotate-[10deg] transition-all duration-500 hover:-rotate-[4deg] hover:z-40 hover:scale-[1.03] opacity-95">
                 <img
-                  src="/lktaxi-comfortable-taxi-service-sri-lanka.webp"
+                  src="/lktaxi-comfortable-taxi-service-sri-lanka-640w.webp"
+                  width={480}
+                  height={640}
+                  decoding="async"
                   alt="Safe and comfortable private taxi service across Sri Lanka"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -53,7 +59,10 @@ const AboutSection = () => {
               {/* Right Image (Tilted Right) */}
               <div className="absolute z-10 w-[48%] aspect-[3/4] rounded-2xl shadow-xl overflow-hidden border-[6px] border-background translate-x-[50%] translate-y-[10%] rotate-[10deg] transition-all duration-500 hover:rotate-[4deg] hover:z-40 hover:scale-[1.03] opacity-95">
                 <img
-                  src="/Airport-pickup.webp"
+                  src="/Airport-pickup-640w.webp"
+                  width={480}
+                  height={640}
+                  decoding="async"
                   alt="Reliable airport transfers and drop-offs by LkTaxi Sri Lanka"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -99,6 +108,9 @@ const AboutSection = () => {
             {/* Desktop Image */}
             <img
               src="/sri-lanka-private-taxi-and-tours-hero.webp"
+              width={1376}
+              height={768}
+              decoding="async"
               alt="LKTaxi providing comfortable private transfers and tours across Sri Lanka"
               className="hidden md:block w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-[1.02]"
               loading="lazy"
@@ -107,6 +119,9 @@ const AboutSection = () => {
             {/* Mobile Image */}
             <img
               src="/sri-lanka-private-taxi-and-tours-mobile.webp"
+              width={768}
+              height={1376}
+              decoding="async"
               alt="LKTaxi providing comfortable private transfers and tours across Sri Lanka on mobile"
               className="block md:hidden w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-[1.02]"
               loading="lazy"

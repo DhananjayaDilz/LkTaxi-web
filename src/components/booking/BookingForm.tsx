@@ -1,6 +1,8 @@
 import { trackContact } from "@/lib/analytics";
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
-import { format } from "date-fns";
+import { formatLongDate } from "@/lib/date-format";
+import { ClientDate } from "@/components/ClientDate";
+import { useHydrated } from "@/hooks/use-hydrated";
 import { AlertCircle, CalendarIcon, Loader2, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { generateWhatsAppURL } from "@/data/pricing";
@@ -11,7 +13,7 @@ import { LocationSearch } from "@/components/booking/LocationSearch";
 import { VehicleSelector } from "@/components/booking/VehicleSelector";
 import { FareResult } from "@/components/booking/FareResult";
 const TaxiMap = lazy(() => import("@/components/map/TaxiMap"));
-import { Calendar } from "@/components/ui/calendar";
+import { Calendar } from "@/components/ui/lazy-calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
@@ -85,7 +87,7 @@ export function BookingForm() {
   }, [fareResult]);
 
   const pickupDateTimeLabel = useMemo(() => {
-    const formattedDate = format(pickupDate, "PPP");
+    const formattedDate = formatLongDate(pickupDate);
     return `${formattedDate} at ${pickupHour}:${pickupMinute} ${pickupAmPm}`;
   }, [pickupDate, pickupHour, pickupMinute, pickupAmPm]);
 
@@ -158,7 +160,7 @@ export function BookingForm() {
       return;
     }
 
-    const message = `🚕 *LKTAXI*\n\n📍 Pickup: ${fareResult.pickup.name}\n📍 Drop: ${fareResult.drop.name}\n📅 Pickup Date: ${format(pickupDate, "PPP")}\n⏰ Pickup Time: ${pickupHour}:${pickupMinute} ${pickupAmPm}\n🚗 Vehicle: ${fareResult.vehicle}\n📏 Distance: ${fareResult.distanceKm.toFixed(1)} km\n⏱️ Duration: ${Math.round(fareResult.durationMinutes)} min\n💰 Price: LKR ${fareResult.price.toLocaleString()}`;
+    const message = `🚕 *LKTAXI*\n\n📍 Pickup: ${fareResult.pickup.name}\n📍 Drop: ${fareResult.drop.name}\n📅 Pickup Date: ${formatLongDate(pickupDate)}\n⏰ Pickup Time: ${pickupHour}:${pickupMinute} ${pickupAmPm}\n🚗 Vehicle: ${fareResult.vehicle}\n📏 Distance: ${fareResult.distanceKm.toFixed(1)} km\n⏱️ Duration: ${Math.round(fareResult.durationMinutes)} min\n💰 Price: LKR ${fareResult.price.toLocaleString()}`;
     trackContact("whatsapp", "BookingForm");
     window.open(generateWhatsAppURL(message), "_blank", "noopener,noreferrer");
   };
@@ -271,7 +273,7 @@ function DatePickerField({
         <PopoverTrigger asChild>
           <Button variant="outline" className="h-11 w-full justify-start rounded-xl text-left font-normal">
             <CalendarIcon className="mr-2 h-4 w-4" />
-            {format(date, "PPP")}
+            <ClientDate date={date} />
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-auto p-0" align="start">
@@ -302,15 +304,18 @@ function TimePickerField({
 }) {
   const hours = Array.from({ length: 12 }, (_, index) => (index + 1).toString());
   const minutes = Array.from({ length: 60 }, (_, index) => index.toString().padStart(2, "0"));
+  // Defaults come from the visitor's clock, which differs from the build-time prerender:
+  // show placeholders until hydrated to avoid a hydration mismatch (see useHydrated).
+  const hydrated = useHydrated();
 
   return (
     <div className="space-y-2">
       <label className="block text-xs font-medium text-muted-foreground">Pickup Time</label>
       <div className="flex items-end gap-2">
         <div className="flex-1">
-          <Select value={hour} onValueChange={setHour}>
-            <SelectTrigger className="h-11 rounded-xl">
-              <SelectValue />
+          <Select value={hydrated ? hour : ""} onValueChange={setHour}>
+            <SelectTrigger className="h-11 rounded-xl" aria-label="Pickup hour">
+              <SelectValue placeholder="--" />
             </SelectTrigger>
             <SelectContent>
               {hours.map((value) => (
@@ -323,9 +328,9 @@ function TimePickerField({
         </div>
         <span className="mb-2 text-lg font-semibold text-foreground">:</span>
         <div className="flex-1">
-          <Select value={minute} onValueChange={setMinute}>
-            <SelectTrigger className="h-11 rounded-xl">
-              <SelectValue />
+          <Select value={hydrated ? minute : ""} onValueChange={setMinute}>
+            <SelectTrigger className="h-11 rounded-xl" aria-label="Pickup minute">
+              <SelectValue placeholder="--" />
             </SelectTrigger>
             <SelectContent>
               {minutes.map((value) => (
@@ -337,9 +342,9 @@ function TimePickerField({
           </Select>
         </div>
         <div className="flex-1">
-          <Select value={ampm} onValueChange={setAmpm}>
-            <SelectTrigger className="h-11 rounded-xl">
-              <SelectValue />
+          <Select value={hydrated ? ampm : ""} onValueChange={setAmpm}>
+            <SelectTrigger className="h-11 rounded-xl" aria-label="AM or PM">
+              <SelectValue placeholder="--" />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="AM">AM</SelectItem>

@@ -133,7 +133,7 @@ const CruiseHub = () => {
                     className="block aspect-[16/10] overflow-hidden bg-muted"
                   >
                     <img
-                      src={pkg.image}
+                      src={pkg.image.replace(/\.webp$/, "-640w.webp")}
                       alt={pkg.imageAlt}
                       width={640}
                       height={400}

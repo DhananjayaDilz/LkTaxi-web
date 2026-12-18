@@ -142,7 +142,8 @@ const AirportPickupSection = () => {
             <div className="mx-auto w-full max-w-[520px] rounded-2xl overflow-hidden shadow-xl border border-border/80 bg-secondary">
               <picture className="block w-full">
                 <source
-                  srcSet="/lk-taxi-sri-lanka-private-tour-airport-pickup-december-offer.webp"
+                  srcSet="/lk-taxi-sri-lanka-private-tour-airport-pickup-december-offer-520w.webp 520w, /lk-taxi-sri-lanka-private-tour-airport-pickup-december-offer-780w.webp 780w, /lk-taxi-sri-lanka-private-tour-airport-pickup-december-offer.webp 1024w"
+                  sizes="(min-width: 560px) 520px, calc(100vw - 2rem)"
                   type="image/webp"
                 />
                 <img

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
-import { format } from "date-fns";
+import { formatLongDate } from "@/lib/date-format";
 import {
   AlertCircle,
   CalendarIcon,
@@ -18,7 +18,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Calendar } from "@/components/ui/calendar";
+import { Calendar } from "@/components/ui/lazy-calendar";
 import {
   Popover,
   PopoverContent,
@@ -248,7 +248,7 @@ function QuickFareForm() {
   }, [fareResult]);
 
   const pickupDateTimeLabel = useMemo(() => {
-    return `${format(pickupDate, "PPP")} at ${pickupHour}:${pickupMinute} ${pickupAmPm}`;
+    return `${formatLongDate(pickupDate)} at ${pickupHour}:${pickupMinute} ${pickupAmPm}`;
   }, [pickupDate, pickupHour, pickupMinute, pickupAmPm]);
 
   const validateForm = () => {
@@ -308,7 +308,7 @@ function QuickFareForm() {
 
   const handleWhatsAppBooking = () => {
     if (!fareResult) return;
-    const message = `🚕 *LKTAXI*\n\n📍 Pickup: ${fareResult.pickup.name}\n📍 Drop: ${fareResult.drop.name}\n📅 Pickup Date: ${format(pickupDate, "PPP")}\n⏰ Pickup Time: ${pickupHour}:${pickupMinute} ${pickupAmPm}\n🚗 Vehicle: ${fareResult.vehicle}\n📏 Distance: ${fareResult.distanceKm.toFixed(1)} km\n⏱️ Duration: ${Math.round(fareResult.durationMinutes)} min\n💰 Price: LKR ${fareResult.price.toLocaleString()}`;
+    const message = `🚕 *LKTAXI*\n\n📍 Pickup: ${fareResult.pickup.name}\n📍 Drop: ${fareResult.drop.name}\n📅 Pickup Date: ${formatLongDate(pickupDate)}\n⏰ Pickup Time: ${pickupHour}:${pickupMinute} ${pickupAmPm}\n🚗 Vehicle: ${fareResult.vehicle}\n📏 Distance: ${fareResult.distanceKm.toFixed(1)} km\n⏱️ Duration: ${Math.round(fareResult.durationMinutes)} min\n💰 Price: LKR ${fareResult.price.toLocaleString()}`;
     trackContact("whatsapp", "QuickBook_FareCalc");
     window.open(generateWhatsAppURL(message), "_blank", "noopener,noreferrer");
   };
@@ -353,7 +353,7 @@ function QuickFareForm() {
               className="h-11 w-full justify-start rounded-xl text-left font-normal"
             >
               <CalendarIcon className="mr-2 h-4 w-4" />
-              {format(pickupDate, "PPP")}
+              {formatLongDate(pickupDate)}
             </Button>
           </PopoverTrigger>
           <PopoverContent className="w-auto p-0" align="start">
@@ -379,7 +379,7 @@ function QuickFareForm() {
         <div className="flex items-end gap-2">
           <div className="flex-1">
             <Select value={pickupHour} onValueChange={setPickupHour}>
-              <SelectTrigger className="h-11 rounded-xl">
+              <SelectTrigger className="h-11 rounded-xl" aria-label="Pickup hour">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -394,7 +394,7 @@ function QuickFareForm() {
           <span className="mb-2 text-lg font-semibold text-foreground">:</span>
           <div className="flex-1">
             <Select value={pickupMinute} onValueChange={setPickupMinute}>
-              <SelectTrigger className="h-11 rounded-xl">
+              <SelectTrigger className="h-11 rounded-xl" aria-label="Pickup minute">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -408,7 +408,7 @@ function QuickFareForm() {
           </div>
           <div className="flex-1">
             <Select value={pickupAmPm} onValueChange={setPickupAmPm}>
-              <SelectTrigger className="h-11 rounded-xl">
+              <SelectTrigger className="h-11 rounded-xl" aria-label="AM or PM">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -529,7 +529,7 @@ function QuickCustomForm() {
           Vehicle Type
         </label>
         <Select value={vehicle} onValueChange={setVehicle}>
-          <SelectTrigger className="h-11 rounded-xl">
+          <SelectTrigger className="h-11 rounded-xl" aria-label="Vehicle type">
             <div className="flex items-center gap-2">
               <Car className="w-4 h-4" />
               <SelectValue placeholder="Select Vehicle" />
@@ -582,7 +582,7 @@ function QuickTourForm() {
   const totalPrice = pricePerDay ? pricePerDay * days : null;
 
   const handleBook = () => {
-    const msg = `🗺️ *Book Tour - LKTaxi*\n\n📅 Start: ${format(startDate, "PPP")}\n📅 End: ${format(endDate, "PPP")}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
+    const msg = `🗺️ *Book Tour - LKTaxi*\n\n📅 Start: ${formatLongDate(startDate)}\n📅 End: ${formatLongDate(endDate)}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
     trackContact("whatsapp", "QuickBook_BookTour");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -597,7 +597,7 @@ function QuickTourForm() {
           Vehicle Type
         </label>
         <Select value={vehicle} onValueChange={setVehicle}>
-          <SelectTrigger className="h-11 rounded-xl">
+          <SelectTrigger className="h-11 rounded-xl" aria-label="Vehicle type">
             <div className="flex items-center gap-2">
               <Car className="w-4 h-4" />
               <SelectValue placeholder="Select Vehicle" />
@@ -689,7 +689,7 @@ function QBDatePicker({
             className="h-11 w-full justify-start rounded-xl text-left font-normal"
           >
             <CalendarIcon className="mr-2 h-4 w-4" />
-            {format(date, "PPP")}
+            {formatLongDate(date)}
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-auto p-0" align="start">

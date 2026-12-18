@@ -13,6 +13,11 @@ export default defineConfig(({ mode }) => ({
     },
   },
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
+  build: {
+    // Read by scripts/prerender.mjs to emit <link rel="modulepreload"> for each page's chunks
+    // (the manifest file itself is deleted from dist/ after prerendering).
+    manifest: true,
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

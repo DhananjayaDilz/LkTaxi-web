@@ -119,7 +119,7 @@ const Header = () => {
       <div className="relative">
         <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
         <a href="/" onClick={(e) => handleNavClick(e, "/")} className="flex items-center gap-2">
-          <img src="/lktaxi-sri-lanka-taxi-booking-logo.webp" alt="LKTaxi Logo" width="200" height="56" className="h-12 md:h-14 w-auto" />
+          <img src="/lktaxi-logo-112.webp" alt="LKTaxi Logo" width="56" height="56" className="h-12 md:h-14 w-auto" />
         </a>
 
         {/* Desktop nav */}
