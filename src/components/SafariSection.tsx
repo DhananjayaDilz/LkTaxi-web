@@ -1,17 +1,18 @@
 import { trackContact } from "@/lib/analytics";
-import { useState, useMemo, useEffect } from "react";
-import { format } from "date-fns";
+import { useState, useMemo, useEffect, useId } from "react";
+import { formatLongDate } from "@/lib/date-format";
+import { ClientDate } from "@/components/ClientDate";
 import { useSearchParams } from "react-router-dom";
 import { CalendarIcon, Send, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Calendar } from "@/components/ui/calendar";
+import { Calendar } from "@/components/ui/lazy-calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Checkbox } from "@/components/ui/checkbox";
 import { cn } from "@/lib/utils";
 import { countries, generateWhatsAppURL } from "@/data/pricing";
-import safariBg from "@/assets/yala-national-park-safari-jeep-tour.webp";
+import safariBg from "@/assets/yala-national-park-safari-jeep-tour-bg.webp";
 
 const SafariSection = () => {
   const [searchParams] = useSearchParams();
@@ -28,7 +29,7 @@ const SafariSection = () => {
   return (
     <section id="safari" className="section-padding relative">
       <div className="absolute inset-0">
-        <img loading="lazy" src={safariBg} alt="Yala National Park private jeep safari — wildlife tours Sri Lanka for foreign tourists" className="w-full h-full object-cover" />
+        <img loading="lazy" decoding="async" src={safariBg} width={1280} height={533} alt="Yala National Park private jeep safari — wildlife tours Sri Lanka for foreign tourists" className="w-full h-full object-cover" />
         <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, hsla(216,16%,9%,0.92), hsla(216,16%,9%,0.85))" }} />
       </div>
       <div className="relative container mx-auto">
@@ -73,6 +74,7 @@ const SafariSection = () => {
 };
 
 function FullDaySafari() {
+  const jeepSelectId = useId();
   const [adults, setAdults] = useState(1);
   const [children, setChildren] = useState(0);
   const [date, setDate] = useState<Date>(new Date());
@@ -95,7 +97,7 @@ function FullDaySafari() {
 
   const handleBook = () => {
     const meals = [breakfast && "Breakfast Box", lunch && "Packed Lunch", water && "Bottled Water"].filter(Boolean).join(", ");
-    const msg = `🦁 *Full Day Yala Safari - LKTaxi*\n\n📅 Date: ${format(date, "PPP")}\n⏰ Time: 5:30 AM – 6:00 PM\n👥 Adults: ${adults}\n👶 Children: ${children}\n🚙 Jeep: ${jeepType === "bolero" ? "Bolero Jeep" : "Hilux Jeep"}\n🍽️ Meals: ${meals || "None"}\n💰 Total: Rs. ${jeepPrice} + $${mealCost} (Meals)\n\n✅ Includes: Private 4x4 safari jeep, Park entrance guidance`;
+    const msg = `🦁 *Full Day Yala Safari - LKTaxi*\n\n📅 Date: ${formatLongDate(date)}\n⏰ Time: 5:30 AM – 6:00 PM\n👥 Adults: ${adults}\n👶 Children: ${children}\n🚙 Jeep: ${jeepType === "bolero" ? "Bolero Jeep" : "Hilux Jeep"}\n🍽️ Meals: ${meals || "None"}\n💰 Total: Rs. ${jeepPrice} + $${mealCost} (Meals)\n\n✅ Includes: Private 4x4 safari jeep, Park entrance guidance`;
     trackContact("whatsapp", "SafariSection");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -106,7 +108,7 @@ function FullDaySafari() {
         <Clock /> <span>5:30 AM – 6:00 PM</span>
       </div>
       <div className="space-y-2">
-        <h4 className="font-semibold text-foreground text-sm">Includes:</h4>
+        <h3 className="font-semibold text-foreground text-sm">Includes:</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {["Private 4x4 safari jeep", "Park entrance guidance", "Driver as Guide"].map((i) => (
             <div key={i} className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -117,9 +119,9 @@ function FullDaySafari() {
       </div>
 
       <div className="space-y-2">
-        <label className="text-xs font-medium text-muted-foreground mb-1 block">Select Jeep Type</label>
+        <label htmlFor={jeepSelectId} className="text-xs font-medium text-muted-foreground mb-1 block">Select Jeep Type</label>
         <Select value={jeepType} onValueChange={(v: "bolero" | "hilux") => setJeepType(v)}>
-          <SelectTrigger>
+          <SelectTrigger id={jeepSelectId}>
             <SelectValue placeholder="Select Jeep" />
           </SelectTrigger>
           <SelectContent>
@@ -137,7 +139,7 @@ function FullDaySafari() {
       <SafariDatePicker date={date} setDate={setDate} />
 
       <div className="space-y-3">
-        <h4 className="font-semibold text-foreground text-sm">Add-ons:</h4>
+        <h3 className="font-semibold text-foreground text-sm">Add-ons:</h3>
         <MealCheckbox label="Half Day Breakfast" price={7} checked={breakfast} onChange={setBreakfast} />
         <MealCheckbox label="Full Day Lunch" price={7} checked={lunch} onChange={setLunch} />
         <MealCheckbox label="Water Bottle" price={3} checked={water} onChange={setWater} />
@@ -157,6 +159,7 @@ function FullDaySafari() {
 }
 
 function HalfDaySafari() {
+  const jeepSelectId = useId();
   const [adults, setAdults] = useState(1);
   const [children, setChildren] = useState(0);
   const [date, setDate] = useState<Date>(new Date());
@@ -176,7 +179,7 @@ function HalfDaySafari() {
 
   const handleBook = () => {
     const meals = [breakfast && "Breakfast Box", water && "Bottled Water"].filter(Boolean).join(", ");
-    const msg = `🦁 *Half Day Yala Safari - LKTaxi*\n\n📅 Date: ${format(date, "PPP")}\n👥 Adults: ${adults}\n👶 Children: ${children}\n🚙 Jeep: ${jeepType === "bolero" ? "Bolero Jeep" : "Hilux Jeep"}\n🍽️ Meals: ${meals || "None"}\n💰 Total: Rs. ${jeepPrice} + $${mealCost} (Meals)\n\n✅ Includes: Private 4x4 safari jeep, Park entrance guidance`;
+    const msg = `🦁 *Half Day Yala Safari - LKTaxi*\n\n📅 Date: ${formatLongDate(date)}\n👥 Adults: ${adults}\n👶 Children: ${children}\n🚙 Jeep: ${jeepType === "bolero" ? "Bolero Jeep" : "Hilux Jeep"}\n🍽️ Meals: ${meals || "None"}\n💰 Total: Rs. ${jeepPrice} + $${mealCost} (Meals)\n\n✅ Includes: Private 4x4 safari jeep, Park entrance guidance`;
     trackContact("whatsapp", "SafariSection");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -184,7 +187,7 @@ function HalfDaySafari() {
   return (
     <div className="space-y-6">
       <div className="space-y-2">
-        <h4 className="font-semibold text-foreground text-sm">Includes:</h4>
+        <h3 className="font-semibold text-foreground text-sm">Includes:</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {["Private 4x4 safari jeep", "Park entrance guidance", "Driver as Guide"].map((i) => (
             <div key={i} className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -195,9 +198,9 @@ function HalfDaySafari() {
       </div>
 
       <div className="space-y-2">
-        <label className="text-xs font-medium text-muted-foreground mb-1 block">Select Jeep Type</label>
+        <label htmlFor={jeepSelectId} className="text-xs font-medium text-muted-foreground mb-1 block">Select Jeep Type</label>
         <Select value={jeepType} onValueChange={(v: "bolero" | "hilux") => setJeepType(v)}>
-          <SelectTrigger>
+          <SelectTrigger id={jeepSelectId}>
             <SelectValue placeholder="Select Jeep" />
           </SelectTrigger>
           <SelectContent>
@@ -215,7 +218,7 @@ function HalfDaySafari() {
       <SafariDatePicker date={date} setDate={setDate} />
 
       <div className="space-y-3">
-        <h4 className="font-semibold text-foreground text-sm">Add-ons:</h4>
+        <h3 className="font-semibold text-foreground text-sm">Add-ons:</h3>
         <MealCheckbox label="Breakfast" price={7} checked={breakfast} onChange={setBreakfast} />
         <MealCheckbox label="Water Bottle" price={3} checked={water} onChange={setWater} />
       </div>
@@ -244,7 +247,7 @@ function SharedSafari() {
   const totalPrice = totalPeople * pricePerPerson;
 
   const handleBook = () => {
-    const msg = `🦁 *Shared Yala Safari - LKTaxi*\n\n📅 Date: ${format(date, "PPP")}\nType: ${safariType === "half" ? "Half Day" : "Full Day"}\n👥 Adults: ${adults}\n👶 Children: ${children}\n👤 Total Guests: ${totalPeople}\n💰 Total: $${totalPrice}\n\n✅ Includes: Entrance ticket, Water, Breakfast, ${safariType === "full" ? "Lunch, " : ""}Driver as Guide`;
+    const msg = `🦁 *Shared Yala Safari - LKTaxi*\n\n📅 Date: ${formatLongDate(date)}\nType: ${safariType === "half" ? "Half Day" : "Full Day"}\n👥 Adults: ${adults}\n👶 Children: ${children}\n👤 Total Guests: ${totalPeople}\n💰 Total: $${totalPrice}\n\n✅ Includes: Entrance ticket, Water, Breakfast, ${safariType === "full" ? "Lunch, " : ""}Driver as Guide`;
     trackContact("whatsapp", "SafariSection");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -277,7 +280,7 @@ function SharedSafari() {
       </div>
 
       <div className="space-y-2">
-        <h4 className="font-semibold text-foreground text-sm">Includes:</h4>
+        <h3 className="font-semibold text-foreground text-sm">Includes:</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {["Entrance ticket", "Water Bottle", "Breakfast", safariType === "full" ? "Lunch" : null, "Driver with Guide"].filter(Boolean).map((i) => (
             <div key={i} className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -312,10 +315,11 @@ function Clock() {
 }
 
 function NumberField({ label, value, onChange, min = 0 }: { label: string; value: number; onChange: (v: number) => void; min?: number }) {
+  const inputId = useId();
   return (
     <div>
-      <label className="text-xs font-medium text-muted-foreground mb-1 block">{label}</label>
-      <Input type="number" min={min} value={value} onChange={(e) => onChange(Math.max(min, parseInt(e.target.value) || 0))} />
+      <label htmlFor={inputId} className="text-xs font-medium text-muted-foreground mb-1 block">{label}</label>
+      <Input id={inputId} type="number" min={min} value={value} onChange={(e) => onChange(Math.max(min, parseInt(e.target.value) || 0))} />
     </div>
   );
 }
@@ -339,7 +343,7 @@ function SafariDatePicker({ date, setDate }: { date: Date; setDate: (d: Date) =>
         <PopoverTrigger asChild>
           <Button variant="outline" className="w-full justify-start text-left font-normal">
             <CalendarIcon className="mr-2 h-4 w-4" />
-            {format(date, "PPP")}
+            <ClientDate date={date} />
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-auto p-0" align="start">

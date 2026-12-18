@@ -1,10 +1,11 @@
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import miniCarImg from "@/assets/suzuki-wagon-r-mini-taxi-sri-lanka.webp";
 import sedanImg from "@/assets/toyota-prius-sedan-taxi-sri-lanka.webp";
 import kdhImg from "@/assets/toyota-kdh-flat-roof-van-sri-lanka.webp";
 import kdhHighroofImg from "@/assets/toyota-kdh-high-roof-van-sri-lanka.webp";
 import minivan from "@/assets/honda-freed-mini-van-taxi-sri-lanka.webp";
-import { VehicleGalleryModal } from "@/components/booking/VehicleGalleryModal";
+// The gallery (component + photo data) is only needed after a click, so it is code-split.
+const VehicleGalleryModal = lazy(() => import("@/components/booking/VehicleGalleryModal"));
 import type { VehicleType } from "@/types/booking";
 import { Button } from "@/components/ui/button";
 import { Camera, Images } from "lucide-react";
@@ -74,10 +75,12 @@ const safariJeeps = [
 
 const VehiclesSection = () => {
   const [galleryOpen, setGalleryOpen] = useState(false);
+  const [galleryRequested, setGalleryRequested] = useState(false);
   const [selectedVehicleType, setSelectedVehicleType] = useState<VehicleType>("Sedan");
 
   const handleOpenGallery = (type: VehicleType) => {
     setSelectedVehicleType(type);
+    setGalleryRequested(true);
     setGalleryOpen(true);
   };
 
@@ -184,12 +187,16 @@ const VehiclesSection = () => {
         </div>
       </div>
 
-      {/* Vehicle Gallery Popup Modal */}
-      <VehicleGalleryModal
-        open={galleryOpen}
-        onOpenChange={setGalleryOpen}
-        initialVehicleType={selectedVehicleType}
-      />
+      {/* Vehicle Gallery Popup Modal: mounted on first open, then kept mounted so the close animation still plays */}
+      {galleryRequested && (
+        <Suspense fallback={null}>
+          <VehicleGalleryModal
+            open={galleryOpen}
+            onOpenChange={setGalleryOpen}
+            initialVehicleType={selectedVehicleType}
+          />
+        </Suspense>
+      )}
     </section>
   );
 };

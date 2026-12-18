@@ -106,7 +106,12 @@ const ReviewsSection = () => {
           >
             {/* Image with zoom micro-animation */}
             <img
-              src={photo.src}
+              src={photo.src.replace(".webp", "-800w.webp")}
+              srcSet={`${photo.src.replace(".webp", "-400w.webp")} 400w, ${photo.src.replace(".webp", "-800w.webp")} 800w`}
+              sizes="(min-width: 1024px) 270px, (min-width: 640px) 45vw, 92vw"
+              width={400}
+              height={500}
+              decoding="async"
               alt={photo.alt || photo.title}
               className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
               loading="lazy"

@@ -1,19 +1,22 @@
 import { trackContact } from "@/lib/analytics";
-import { useState, useMemo } from "react";
-import { format } from "date-fns";
+import { useState, useMemo, useId } from "react";
+import { formatLongDate } from "@/lib/date-format";
+import { ClientDate } from "@/components/ClientDate";
 import { CalendarIcon, Car, MapPin, User, MessageSquare, Send, Calculator, Compass, Map, Star, ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Calendar } from "@/components/ui/calendar";
+import { Calendar } from "@/components/ui/lazy-calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { GOOGLE_REVIEWS_URL } from "@/data/business";
 import { tourPricing, vehicles, generateWhatsAppURL, TOUR_RATE_INCLUSIONS } from "@/data/pricing";
 import BookingForm from "@/components/booking/BookingForm";
-import heroDesktop from "@/assets/hero-desktop.jpg";
-import heroMobile from "@/assets/hero-mobile.jpg";
+import heroDesktopAvif from "@/assets/hero-desktop.avif";
+import heroDesktopWebp from "@/assets/hero-desktop.webp";
+import heroMobileAvif from "@/assets/hero-mobile.avif";
+import heroMobileWebp from "@/assets/hero-mobile.webp";
 
 interface HeroSectionProps {
   title?: string;
@@ -39,10 +42,13 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-20">
       <div className="absolute inset-0">
-        <picture className="block w-full h-full">
-          <source media="(max-width: 767px)" srcSet={heroMobile} />
-          <img 
-            src={heroDesktop} 
+        {/* data-lcp-preload: scripts/prerender.mjs turns the first source per media query into a <link rel="preload"> */}
+        <picture className="block w-full h-full" data-lcp-preload="">
+          <source media="(max-width: 767px)" type="image/avif" srcSet={heroMobileAvif} />
+          <source media="(max-width: 767px)" type="image/webp" srcSet={heroMobileWebp} />
+          <source media="(min-width: 768px)" type="image/avif" srcSet={heroDesktopAvif} />
+          <img
+            src={heroDesktopWebp}
             alt={title ? `${title} Background` : "Sri Lanka private taxi service — airport transfers and tours for foreign tourists"} 
             className="w-full h-full object-cover object-center" 
             loading="eager"
@@ -65,22 +71,22 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
               {/* Overlapping Traveler Avatars */}
               <div className="flex -space-x-2 shrink-0">
                 <img
-                  src="/tourist-couple-sri-lanka-taxi-review.webp"
-                  alt="Tourist couple review"
+                  src="/tourist-couple-sri-lanka-taxi-review-avatar.webp"
+                  alt=""
                   width={24}
                   height={24}
                   className="h-6 w-6 rounded-full border-2 border-card object-cover"
                 />
                 <img
-                  src="/family-sri-lanka-airport-transfer-review.webp"
-                  alt="Family transfer review"
+                  src="/family-sri-lanka-airport-transfer-review-avatar.webp"
+                  alt=""
                   width={24}
                   height={24}
                   className="h-6 w-6 rounded-full border-2 border-card object-cover"
                 />
                 <img
-                  src="/friends-yala-safari-jeep-tour-review.webp"
-                  alt="Friends safari review"
+                  src="/friends-yala-safari-jeep-tour-review-avatar.webp"
+                  alt=""
                   width={24}
                   height={24}
                   className="h-6 w-6 rounded-full border-2 border-card object-cover"
@@ -213,7 +219,7 @@ function BookTourForm() {
   const totalPrice = pricePerDay ? pricePerDay * days : null;
 
   const handleBook = () => {
-    const msg = `🗺️ *Book Tour - LKTaxi*\n\n📅 Start: ${format(startDate, "PPP")}\n📅 End: ${format(endDate, "PPP")}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
+    const msg = `🗺️ *Book Tour - LKTaxi*\n\n📅 Start: ${formatLongDate(startDate)}\n📅 End: ${formatLongDate(endDate)}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
     trackContact("whatsapp", "HeroSection_BookTour");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -243,11 +249,12 @@ function BookTourForm() {
 
 // Reusable sub-components
 function SelectField({ label, icon, value, onValueChange, options }: { label: string; icon?: React.ReactNode; value: string; onValueChange: (v: string) => void; options: string[] }) {
+  const selectId = useId();
   return (
     <div>
-      <label className="mb-1 block text-xs font-medium text-muted-foreground">{label}</label>
+      <label htmlFor={selectId} className="mb-1 block text-xs font-medium text-muted-foreground">{label}</label>
       <Select value={value} onValueChange={onValueChange}>
-        <SelectTrigger className="h-11 rounded-xl">
+        <SelectTrigger id={selectId} className="h-11 rounded-xl">
           <div className="flex items-center gap-2">
             {icon}
             <SelectValue placeholder={`Select ${label}`} />
@@ -280,7 +287,7 @@ function DatePickerField({ date, setDate, label = "Pickup Date" }: { date: Date;
         <PopoverTrigger asChild>
           <Button variant="outline" className="h-11 w-full justify-start rounded-xl text-left font-normal">
             <CalendarIcon className="mr-2 h-4 w-4" />
-            {format(date, "PPP")}
+            <ClientDate date={date} />
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-auto p-0" align="start">

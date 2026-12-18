@@ -9,7 +9,7 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {/* Logo & About */}
         <div>
-          <img src="/lktaxi-sri-lanka-taxi-booking-logo.webp" alt="LKTaxi — Sri Lanka taxi booking and Yala safari service" width="200" height="56" className="h-10 mb-4" loading="lazy" decoding="async" />
+          <img src="/lktaxi-logo-112.webp" alt="LKTaxi — Sri Lanka taxi booking and Yala safari service" width="40" height="40" className="h-10 w-10 mb-4" loading="lazy" decoding="async" />
           <p className="text-secondary-foreground/60 text-sm">
             Your trusted taxi and travel partner in Sri Lanka. Safe, reliable, and affordable private transportation for foreign tourists since 2024.
           </p>

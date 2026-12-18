@@ -1,11 +1,11 @@
 import { cn } from "@/lib/utils";
 import type { VehicleType } from "@/types/booking";
 
-import wagonrImg from "@/assets/suzuki-wagon-r-taxi-icon.webp";
-import sedanImg from "@/assets/toyota-sedan-taxi-icon.webp";
-import miniVanImg from "@/assets/honda-mini-van-taxi-icon.webp";
-import kdhImg from "@/assets/kdh-flat-roof-taxi-icon.webp";
-import kdhHighRoofImg from "@/assets/kdh-high-roof-taxi-icon.webp";
+import wagonrImg from "@/assets/suzuki-wagon-r-taxi-icon-160.webp";
+import sedanImg from "@/assets/toyota-sedan-taxi-icon-160.webp";
+import miniVanImg from "@/assets/honda-mini-van-taxi-icon-160.webp";
+import kdhImg from "@/assets/kdh-flat-roof-taxi-icon-160.webp";
+import kdhHighRoofImg from "@/assets/kdh-high-roof-taxi-icon-160.webp";
 
 interface VehicleSelectorProps {
   value: VehicleType | null;
@@ -78,6 +78,9 @@ export function VehicleSelector({ value, onChange, error }: VehicleSelectorProps
               <img
                 src={option.image}
                 alt={option.label}
+                width={160}
+                height={120}
+                decoding="async"
                 className="h-full w-full object-contain transition-transform duration-200 group-hover:scale-105"
               />
             </button>

@@ -12,11 +12,11 @@
   <meta name="apple-mobile-web-app-title" content="LK Taxi" />
   <link rel="apple-touch-icon" href="/lktaxi-sri-lanka-taxi-booking-logo.webp" />
 
-  <!-- Performance: connect early to font hosts, load fonts WITHOUT blocking render -->
+  <!-- Performance: connect early to font hosts, load fonts WITHOUT blocking render.
+       (No rel="preload" for the font CSS: a preloaded stylesheet gets the highest fetch
+       priority and competes with the page's own CSS, JS and hero image on slow mobile.) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style"
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..700&family=DM+Sans:wght@400..700&display=swap" />
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..700&family=DM+Sans:wght@400..700&display=swap"
     media="print" onload="this.media='all'" />
@@ -59,8 +59,10 @@
 
   <!-- Structured data is added per page by scripts/prerender.mjs and src/components/PageSEO.tsx (src/lib/schema.ts). -->
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18500200952"></script>
+  <!-- Google tag (gtag.js)
+       The queue (dataLayer/gtag) is set up immediately so no event is lost, but the ~150 KiB
+       gtag.js library is fetched only after the page has loaded, so it doesn't compete with
+       the page's own JS/images or block the main thread during first render / hydration. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
@@ -68,6 +70,21 @@
 
     gtag('config', 'AW-18500200952');
     gtag('config', 'G-TYD871QG55');
+
+    (function () {
+      function loadGtag() {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18500200952';
+        document.head.appendChild(s);
+      }
+      function schedule() {
+        if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 2000 });
+        else setTimeout(loadGtag, 1);
+      }
+      if (document.readyState === 'complete') schedule();
+      else window.addEventListener('load', schedule, { once: true });
+    })();
   </script>
 </head>
 

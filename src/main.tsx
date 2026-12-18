@@ -12,9 +12,20 @@ const container = document.getElementById("root")!;
 //
 // Each page is a separate chunk. Fetch this page's chunk first so hydration
 // renders it immediately and matches the static HTML.
+//
+// Hydration also waits until the browser has painted a frame. Otherwise, when the JS is already
+// cached/preloaded, the browser runs the scripts + hydration (a long task) *before* its first paint,
+// so the prerendered page only appears once all the JS has executed — exactly what FCP/LCP measure.
+// The page is fully visible and its links work before hydration.
+// (Background tabs never get animation frames, so don't wait there.)
+const afterNextPaint = () =>
+  new Promise<void>((resolve) => {
+    if (document.visibilityState === "hidden") return resolve();
+    requestAnimationFrame(() => setTimeout(resolve, 0));
+  });
+
 if (container.hasChildNodes()) {
-  preloadPage(window.location.pathname)
-    .catch(() => undefined)
+  Promise.all([preloadPage(window.location.pathname).catch(() => undefined), afterNextPaint()])
     .then(() => hydrateRoot(container, <App />));
 } else {
   createRoot(container).render(<App />);

@@ -1,7 +1,7 @@
 // Browser only: each page is its own chunk, so a blog post doesn't download the
 // booking flow, cruise packages or every route's text.
 import { lazy, type ComponentType } from "react";
-import type { PageComponents } from "./page-components";
+import { pageNameFor, type PageComponents } from "./page-components";
 
 type Loader = () => Promise<{ default: ComponentType }>;
 type PreloadablePage = ComponentType & { preload: () => Promise<unknown> };
@@ -35,24 +35,7 @@ const pages = {
 
 export const lazyPages: PageComponents = pages;
 
-/** Mirrors the <Routes> table in App.tsx. Unknown paths load the 404 page. */
+/** Load the chunk of the page that renders at `pathname`. */
 export function preloadPage(pathname: string): Promise<unknown> {
-  const path = pathname.replace(/\/+$/, "") || "/";
-  const exact: Record<string, PreloadablePage> = {
-    "/": pages.Index,
-    "/routes": pages.RoutesPage,
-    "/blogs": pages.Blogs,
-    "/airport-transfer": pages.AirportTransfer,
-    "/yala-safari": pages.YalaSafari,
-    "/private-driver-sri-lanka": pages.PrivateDriver,
-    "/sri-lanka-tour-packages": pages.TourPackages,
-    "/quick-book": pages.QuickBook,
-    "/hambantota-shore-excursions": pages.CruiseHub,
-  };
-  const page = exact[path]
-    ?? (/^\/taxi\/[^/]+$/.test(path) ? pages.TaxiPageRouter
-      : /^\/blogs?\/[^/]+$/.test(path) ? pages.BlogDetail
-      : /^\/hambantota-shore-excursions\/[^/]+$/.test(path) ? pages.CruisePackagePage
-      : pages.NotFound);
-  return page.preload();
+  return pages[pageNameFor(pathname)].preload();
 }
