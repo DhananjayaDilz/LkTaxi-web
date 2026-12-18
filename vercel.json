@@ -10,6 +10,26 @@
       ],
       "destination": "https://www.lktaxi.com/$1",
       "permanent": true
+    },
+    {
+      "source": "/taxi/ella-rock",
+      "destination": "/taxi/ella",
+      "permanent": true
+    },
+    {
+      "source": "/taxi/little-adams-peak",
+      "destination": "/taxi/ella",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/taxi-lanka-srilankan-taxi",
+      "destination": "/blogs/taxi-sri-lanka-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/blogs/:slug",
+      "permanent": true
     }
   ],
   "headers": [

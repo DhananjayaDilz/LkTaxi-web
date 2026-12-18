@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { popularRoutes, getRouteSlug } from "@/data/routes";
-import { formatLocationName, Location } from "@/data/locations";
+import { formatLocationName, Location, locations } from "@/data/locations";
+import { destinationClusters } from "@/data/regions";
 import { routeContent } from "@/data/route-content";
 import { MapPin, Clock, ArrowRight, Navigation, ChevronDown, Compass, ShieldCheck } from "lucide-react";
 
@@ -15,66 +16,6 @@ const hubOptions = [
   { id: "mirissa", label: "From Mirissa & Weligama", description: "South coast transfers to Yala, Weligama, and airport" },
 ];
 
-const destinationClusters = [
-  {
-    region: "Airport & West Coast",
-    items: [
-      { slug: "airport", name: "Colombo Airport (CMB)" },
-      { slug: "colombo", name: "Colombo" },
-      { slug: "negombo", name: "Negombo" },
-      { slug: "kalutara", name: "Kalutara" },
-    ],
-  },
-  {
-    region: "Central Highlands",
-    items: [
-      { slug: "kandy", name: "Kandy" },
-      { slug: "nuwara-eliya", name: "Nuwara Eliya" },
-      { slug: "ella", name: "Ella" },
-      { slug: "ella-rock", name: "Ella Rock" },
-      { slug: "little-adams-peak", name: "Little Adam's Peak" },
-      { slug: "bandarawela", name: "Bandarawela" },
-      { slug: "haputale", name: "Haputale" },
-      { slug: "badulla", name: "Badulla" },
-      { slug: "kitulgala", name: "Kitulgala" },
-    ],
-  },
-  {
-    region: "Cultural Triangle",
-    items: [
-      { slug: "sigiriya", name: "Sigiriya" },
-      { slug: "dambulla", name: "Dambulla" },
-      { slug: "anuradhapura", name: "Anuradhapura" },
-      { slug: "polonnaruwa", name: "Polonnaruwa" },
-    ],
-  },
-  {
-    region: "South Coast & Safaris",
-    items: [
-      { slug: "galle", name: "Galle Fort" },
-      { slug: "mirissa", name: "Mirissa" },
-      { slug: "weligama", name: "Weligama" },
-      { slug: "unawatuna", name: "Unawatuna" },
-      { slug: "hikkaduwa", name: "Hikkaduwa" },
-      { slug: "bentota", name: "Bentota" },
-      { slug: "tangalle", name: "Tangalle" },
-      { slug: "hambantota", name: "Hambantota" },
-      { slug: "tissamaharama", name: "Tissamaharama" },
-      { slug: "yala", name: "Yala Safari" },
-      { slug: "udawalawe", name: "Udawalawe" },
-    ],
-  },
-  {
-    region: "East Coast & Safaris",
-    items: [
-      { slug: "trincomalee", name: "Trincomalee" },
-      { slug: "arugam-bay", name: "Arugam Bay" },
-      { slug: "pasikudah", name: "Pasikudah" },
-      { slug: "batticaloa", name: "Batticaloa" },
-      { slug: "wilpattu", name: "Wilpattu" },
-    ],
-  },
-];
 
 export default function RoutesExplorer() {
   const [selectedHub, setSelectedHub] = useState("all");
@@ -213,7 +154,7 @@ export default function RoutesExplorer() {
           })}
         </div>
 
-        {/* Expandable All 33 Destinations Section */}
+        {/* Expandable all-destinations section */}
         <div className="max-w-4xl mx-auto">
           <details className="group bg-card rounded-2xl border border-border overflow-hidden shadow-sm">
             <summary className="flex items-center justify-between p-5 cursor-pointer list-none select-none hover:bg-muted/30 transition-colors">
@@ -223,7 +164,7 @@ export default function RoutesExplorer() {
                 </div>
                 <div>
                   <h3 className="font-bold text-foreground text-sm sm:text-base">
-                    Looking for a specific city? Browse all 33 Sri Lanka destinations
+                    Looking for a specific city? Browse all {locations.length} Sri Lanka destinations
                   </h3>
                   <p className="text-xs text-muted-foreground">
                     Click to explore our island-wide destination guides, hotel pickups, and local taxi fares.

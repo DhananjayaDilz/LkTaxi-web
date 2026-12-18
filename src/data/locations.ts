@@ -30,8 +30,6 @@ export const locations = [
   "haputale",
   "bandarawela",
   "badulla",
-  "ella-rock",
-  "little-adams-peak",
 ] as const;
 
 export type Location = typeof locations[number];
@@ -41,5 +39,6 @@ export const formatLocationName = (slug: string): string => {
     .split("-")
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ")
-    .replace("Airport", "Bandaranaike International Airport (CMB)");
+    // Tourists search "Colombo airport"; the official name is used in body copy.
+    .replace("Airport", "Colombo Airport (CMB)");
 };

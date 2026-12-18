@@ -444,7 +444,7 @@ export const blogsData: BlogPost[] = [
         <li><strong>Direct Airport Transfers:</strong> Compare vehicle options and expressway routes on our dedicated <a href="/airport-transfer">Colombo airport transfer page</a>, including direct rides from <a href="/taxi/airport-to-colombo">Colombo Airport to Colombo</a>, <a href="/taxi/airport-to-negombo">Negombo</a>, <a href="/taxi/airport-to-kandy">Kandy</a>, <a href="/taxi/airport-to-galle">Galle</a>, and <a href="/taxi/airport-to-ella">Ella</a>.</li>
         <li><strong>Multi-Day Tours &amp; Chauffeurs:</strong> Browse customizable 5-day, 7-day, and 14-day itineraries on our <a href="/sri-lanka-tour-packages">private Sri Lanka tour packages</a> page, or <a href="/private-driver-sri-lanka">hire a private driver in Sri Lanka</a> for flexible day-by-day travel.</li>
         <li><strong>Wildlife Safaris:</strong> Heading south? Combine your <a href="/taxi/airport-to-yala">Colombo Airport to Yala taxi</a> with our <a href="/yala-safari">Yala National Park private jeep safari</a> from Tissamaharama.</li>
-        <li><strong>More Travel Guides:</strong> Heading past Colombo? See our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, compare options in our <a href="/blogs/taxi-lanka-srilankan-taxi">Srilankan taxi &amp; pricing breakdown</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
+        <li><strong>More Travel Guides:</strong> Heading past Colombo? See our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
         <li><strong>Custom Inquiries:</strong> Have a complex group schedule or late-night flight question? <a href="/#contact">Contact our 24/7 reservations team</a> directly.</li>
       </ul>
 
@@ -480,96 +480,11 @@ export const blogsData: BlogPost[] = [
     `
   },
   {
-    id: "6",
-    title: "Taxi Lanka: The Complete Srilankan Taxi Guide for Tourists (2026)",
-    slug: "taxi-lanka-srilankan-taxi",
-    excerpt: "Planning your trip and looking for a reliable taxi Lanka service? Discover how Srilankan taxi options work, taxi Sri Lanka rates, vehicle choices, and booking advice.",
-    content: `
-      <p>Finding a trusted <strong>taxi Lanka</strong> service is one of the most important steps when planning a holiday in Sri Lanka. From the moment your flight lands at Bandaranaike International Airport (CMB) to scenic coastal rides and mountain journeys through tea plantations, having a dependable <strong>Srilankan taxi</strong> with a professional chauffeur makes all the difference. In this guide, we break down everything you need to know about booking a reliable <strong>taxi Sri Lanka</strong> transfer for your vacation.</p>
-
-      <h2>Why Choose a Private Srilankan Taxi?</h2>
-      <p>While Sri Lanka offers trains and public buses, international visitors almost universally prefer a private <strong>Srilankan taxi</strong> for long-distance transfers. Here is why:</p>
-      <ul>
-        <li><strong>Direct Door-to-Door Service:</strong> Travel directly from the airport terminal to your hotel or villa without carrying heavy bags through train stations.</li>
-        <li><strong>Time Savings:</strong> Public transport can take double or triple the time of a private <strong>taxi Lanka</strong> journey.</li>
-        <li><strong>Air-Conditioned Comfort:</strong> Sri Lanka's tropical climate is warm and humid; all private vehicles provide full air-conditioning.</li>
-        <li><strong>Flexible Itineraries:</strong> Stop whenever you like for scenic viewpoints, coconut stands, tea factories, or wildlife viewing.</li>
-        <li><strong>Local Knowledge:</strong> Experienced drivers know the safest and fastest highway routes and offer insider tips on attractions and dining.</li>
-      </ul>
-
-      <h2>Taxi Lanka Vehicle Categories</h2>
-      <p>When booking your <strong>taxi in Sri Lanka</strong>, selecting the appropriate vehicle ensures comfortable travel for your passengers and luggage:</p>
-      <ul>
-        <li><strong>Sedan Cars (Toyota Prius, Axio, Allion):</strong> Ideal for solo travellers, couples, or pairs with standard luggage. Highly economical and comfortable for highway cruising.</li>
-        <li><strong>Mini Vans (Honda Freed, Toyota Avanza):</strong> Perfect for small families (up to 3–4 passengers) needing extra cargo room for suitcases and strollers.</li>
-        <li><strong>Spacious Vans (Toyota KDH Flat Roof &amp; High Roof):</strong> The gold standard for larger families, tour groups, or surfers carrying surfboards. Accommodates 6 to 12 passengers with full luggage comfortably.</li>
-      </ul>
-
-      <h2>Taxi Sri Lanka Rates &amp; Fair Pricing</h2>
-      <p>Unlike short city rides where digital meters are common, intercity transfers and long-distance <strong>taxi Lanka</strong> trips operate on agreed fixed quotes. This protects you from unexpected meter surges, traffic delays, or highway toll surprises.</p>
-      <p>Typical private <strong>Srilankan taxi</strong> rates from Colombo Airport:</p>
-      <ul>
-        <li><strong>Colombo Airport to Negombo:</strong> LKR 3,500 – 5,000 (approx. 15–20 mins)</li>
-        <li><strong>Colombo Airport to Colombo City:</strong> LKR 8,000 – 12,000 (approx. 45–60 mins)</li>
-        <li><strong>Colombo Airport to Kandy:</strong> LKR 25,000 – 35,000 (approx. 3.5–4 hours)</li>
-        <li><strong>Colombo Airport to Galle / Unawatuna:</strong> LKR 22,000 – 28,000 (approx. 2.5 hours via Southern Expressway)</li>
-        <li><strong>Colombo Airport to Mirissa / Weligama:</strong> LKR 24,000 – 30,000 (approx. 2.5–3 hours)</li>
-        <li><strong>Colombo Airport to Ella:</strong> LKR 38,000 – 48,000 (approx. 5–6 hours)</li>
-      </ul>
-      <p><em>Note: Rates vary depending on vehicle size (car vs van) and specific hotel pickup or drop-off points. Flying into Katunayake soon? Read our dedicated <a href="/blogs/airport-taxi-colombo">Airport Taxi Colombo pickup, E03 expressway &amp; fixed-fare guide</a>.</em></p>
-
-      <h2>Top Srilankan Taxi Routes for Tourists</h2>
-      <p>Here are some of the most frequently requested routes for private transfers:</p>
-      <ul>
-        <li><a href="/taxi/colombo-to-galle">Colombo to Galle taxi</a> — Scenic express transfer to the historic Dutch Fort.</li>
-        <li><a href="/taxi/kandy-to-ella">Kandy to Ella taxi</a> — Traverse misty highlands, waterfalls, and tea estates.</li>
-        <li><a href="/taxi/ella-to-yala">Ella to Yala taxi</a> — Direct link from hiking trails to world-class leopard safaris.</li>
-        <li><a href="/taxi/mirissa-to-yala">Mirissa to Yala taxi</a> — Southern coast connection to wildlife reserves.</li>
-        <li><a href="/taxi/kandy-to-sigiriya">Kandy to Sigiriya taxi</a> — Cultural triangle route visiting ancient rock fortresses.</li>
-      </ul>
-      <p>Browse our complete list of 33+ destinations on our <a href="/routes">Sri Lanka taxi routes</a> page.</p>
-
-      <h2>How to Ensure a Safe &amp; Smooth Srilankan Taxi Ride</h2>
-      <ul>
-        <li><strong>Pre-book Before Landing:</strong> Confirming your <strong>taxi Sri Lanka</strong> transfer in advance avoids negotiating with persistent touts at arrivals halls.</li>
-        <li><strong>Confirm What is Included:</strong> Ask whether fuel, expressway toll fees, and parking charges are included in your quote (at LKTaxi, all fees are transparently communicated).</li>
-        <li><strong>Communicate on WhatsApp:</strong> Most trusted <strong>taxi Lanka</strong> operators coordinate easily over WhatsApp, allowing you to share flight delays, hotel location pins, and vehicle updates in real time.</li>
-        <li><strong>Request English-Speaking Drivers:</strong> Having a driver who communicates clearly in English ensures seamless pickup and informative sightseeing stops.</li>
-      </ul>
-
-      <h2>Book Your Taxi Lanka Ride with LKTaxi</h2>
-      <p>Based in Sri Lanka, <strong>LKTaxi</strong> is dedicated to providing five-star private taxi and tour services to visitors from around the world. Whether you need a quick airport transfer, a long-distance city transfer, or a multi-day private driver, we have you covered.</p>
-      
-      <div style="margin: 25px 0; text-align: center;">
-        <a href="https://wa.me/94784207818" target="_blank" rel="noopener noreferrer" style="background-color: #25D366; color: #fff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1rem; display: inline-block;">Message LKTaxi on WhatsApp (+94 78 420 7818)</a>
-      </div>
-
-      <h2>Frequently Asked Questions: Taxi Lanka &amp; Srilankan Taxi</h2>
-
-      <h3>What is the difference between a taxi Lanka service and a local tuk-tuk?</h3>
-      <p>A <strong>Srilankan taxi</strong> is an air-conditioned passenger car or van with enclosed luggage space, high-speed highway capability, and comfortable seating, ideal for airport transfers and long journeys. Tuk-tuks are open three-wheelers best suited for short 5–10 minute local trips around town.</p>
-
-      <h3>How can I book a reliable Srilankan taxi?</h3>
-      <p>The safest way is to book with an established provider like LKTaxi through our website or direct WhatsApp line. We provide a transparent fixed quote, track your flight, and arrange meet-and-greet service at the airport.</p>
-
-      <h3>Is it cheaper to book a taxi Lanka transfer in advance or at the airport?</h3>
-      <p>Pre-booking your <strong>taxi Sri Lanka</strong> transfer is generally more cost-effective and stress-free. Airport on-the-spot counters often charge premium airport surcharge fees, whereas pre-booked transfers guarantee your fixed price and vehicle type ahead of time.</p>
-
-      <h3>Can my Srilankan taxi make sightseeing stops along the way?</h3>
-      <p>Yes. Private transfers can be customized to include stops at popular sights such as spice gardens, tea factories, Ravana Falls, or elephant sanctuaries. Simply let us know your planned stops when requesting your quote.</p>
-    `,
-    coverImage: "/taxi-lanka-guide.webp",
-    gallery: [],
-    author: "LKTaxi Travel Team",
-    date: "2026-10-16",
-    readTime: "6 min read",
-    tags: ["Taxi Lanka", "Srilankan Taxi", "Taxi Sri Lanka", "Airport Transfer", "Travel Guide 2026"]
-  },
-  {
     id: "5",
     title: "Taxi Sri Lanka: How to Book a Taxi in Sri Lanka as a Tourist (2026 Guide)",
     slug: "taxi-sri-lanka-guide",
     excerpt: "Taxi Sri Lanka guide for tourists: how to book a taxi in Sri Lanka, taxi Lanka options, Srilankan taxi prices from Colombo Airport, vehicle types, and safety tips.",
+    metaDescription: "How to book a taxi in Sri Lanka as a tourist: your options, prices from Colombo Airport, vehicle sizes, taxi vs tuk-tuk, and safety tips.",
     content: `
       <p>Looking for a reliable <strong>taxi in Sri Lanka</strong>? Whether you are searching for a trusted <strong>taxi Sri Lanka</strong> service, exploring your <strong>taxi Lanka</strong> options for long-distance transfers, or booking a private <strong>Srilankan taxi</strong> with an experienced English-speaking driver, getting around by private car or van is the most convenient way to explore the island. This complete <strong>Taxi Sri Lanka</strong> guide explains how taxis work here, what they cost and how to book one before you arrive.</p>
 
@@ -666,6 +581,15 @@ export const blogsData: BlogPost[] = [
       <h3>Can I hire a Srilankan taxi with a driver for a full day?</h3>
       <p>Yes. Many travellers hire a private <strong>taxi Lanka</strong> car or van with a chauffeur for day trips or multi-day tours. Check our <a href="/private-driver-sri-lanka">private driver in Sri Lanka</a> page for details.</p>
 
+      <h3>What is the difference between a taxi Lanka service and a local tuk-tuk?</h3>
+      <p>A <strong>Srilankan taxi</strong> is an air-conditioned passenger car or van with enclosed luggage space, high-speed highway capability, and comfortable seating, ideal for airport transfers and long journeys. Tuk-tuks are open three-wheelers best suited for short 5–10 minute local trips around town.</p>
+
+      <h3>Is it cheaper to book a taxi Lanka transfer in advance or at the airport?</h3>
+      <p>Pre-booking your <strong>taxi Sri Lanka</strong> transfer is generally more cost-effective and stress-free. Airport on-the-spot counters often charge premium airport surcharge fees, whereas pre-booked transfers guarantee your fixed price and vehicle type ahead of time.</p>
+
+      <h3>Can my Srilankan taxi make sightseeing stops along the way?</h3>
+      <p>Yes. Private transfers can be customized to include stops at popular sights such as spice gardens, tea factories, Ravana Falls, or elephant sanctuaries. Simply let us know your planned stops when requesting your quote.</p>
+
       <h3>Do taxi drivers in Sri Lanka speak English?</h3>
       <p>All our <strong>taxi Sri Lanka</strong> drivers are experienced with international travellers and speak English fluently.</p>
     `,
@@ -673,6 +597,7 @@ export const blogsData: BlogPost[] = [
     gallery: [],
     author: "LKTaxi Travel Team",
     date: "2026-10-16",
+    dateModified: "2026-12-18",
     readTime: "6 min read",
     tags: ["Taxi Sri Lanka", "Taxi Lanka", "Srilankan Taxi", "Airport Taxi", "Travel Guide 2026"]
   },
@@ -681,6 +606,7 @@ export const blogsData: BlogPost[] = [
     title: "Yala National Park Reopening 2026: Plan a Safari from 16 October",
     slug: "yala-national-park-reopening-2026",
     excerpt: "If you have been waiting to book a Yala safari, there is now a date to plan around. Blocks 1 and 2 of Yala National Park are scheduled to reopen on 16 October 2026.",
+    metaDescription: "Yala National Park Blocks 1 and 2 are scheduled to reopen on 16 October 2026. Plan your safari dates, jeep booking and transfer to Tissamaharama.",
     content: `
       <p>If you have been waiting to book a Yala safari, there is now a date to plan around. <strong>Blocks 1 and 2 of Yala National Park are scheduled to reopen on 16 October 2026.</strong></p>
 
@@ -858,6 +784,7 @@ export const blogsData: BlogPost[] = [
   title: "Yala National Park Safari Guide 2026 — Booking, Costs & Insider Tips",
   slug: "yala-national-park-safari-guide",
   excerpt: "Everything you need to know about booking a Yala safari in Sri Lanka — best time to visit, wildlife, costs, and how to get there from Colombo. Updated June 2026.",
+  metaDescription: "How to book a Yala safari in Sri Lanka: best time to visit, wildlife, costs and how to get there from Colombo. Updated June 2026.",
   content: `
     <h2>Yala National Park — Sri Lanka's #1 Wildlife Destination</h2>
     <p><strong>Yala National Park</strong> holds the world record for the highest density of <strong>leopards per square kilometre</strong>. Located in <strong>southern Sri Lanka near Tissamaharama</strong>, it is the top wildlife destination on the island — and right now (February–July) is <strong>peak dry season</strong>, meaning your chances of spotting a leopard are at their highest.</p>
@@ -1000,6 +927,7 @@ export const blogsData: BlogPost[] = [
     title: "Best Places to Visit in Sri Lanka 2026 — Ultimate Travel Guide",
     slug: "best-places-to-visit-sri-lanka",
     excerpt: "Discover the top destinations in Sri Lanka for your holiday. From the ancient Sigiriya rock fortress and Kandy temples to Ella's tea country and Mirissa's pristine beaches.",
+    metaDescription: "Top places to visit in Sri Lanka in 2026, from Sigiriya rock fortress and Kandy's temples to Ella's tea country and Mirissa's beaches.",
     content: `
       <h2>Explore the Best Destinations in Sri Lanka</h2>
       <p>Sri Lanka is a tropical paradise that offers an incredible variety of experiences within a relatively small island. Whether you are looking for ancient history, wildlife safaris, misty mountains, or pristine beaches, Sri Lanka has it all. Here is our curated list of the absolute best places to visit in Sri Lanka for your upcoming holiday.</p>
@@ -1015,7 +943,7 @@ export const blogsData: BlogPost[] = [
 
       <br/>
       <h3><strong>2. Ella and the Nine Arch Bridge</strong></h3>
-      <p>Nestled in the central highlands, Ella is a small town surrounded by the beautiful greens of tea. The iconic Nine Arch Bridge is an engineering marvel and a highly photographed spot. Visitors can also hike up <a href="/taxi/little-adams-peak">Little Adam's Peak</a> or <a href="/taxi/ella-rock">Ella Rock</a> for stunning sunrise views. Check our <a href="/taxi/ella">Ella taxi and transfer guide</a> to connect with Nuwara Eliya, Yala, or Colombo.</p>
+      <p>Nestled in the central highlands, Ella is a small town surrounded by the beautiful greens of tea. The iconic Nine Arch Bridge is an engineering marvel and a highly photographed spot. Visitors can also hike up <a href="/taxi/ella#little-adams-peak">Little Adam's Peak</a> or <a href="/taxi/ella#ella-rock">Ella Rock</a> for stunning sunrise views. Check our <a href="/taxi/ella">Ella taxi and transfer guide</a> to connect with Nuwara Eliya, Yala, or Colombo.</p>
       <figure>
         <img src="/places-ella-nine-arch.webp" alt="Nine Arch Bridge in Ella — famous train route in Sri Lanka's tea country" />
         <figcaption>The famous blue train passing over the Nine Arch Bridge in Ella</figcaption>

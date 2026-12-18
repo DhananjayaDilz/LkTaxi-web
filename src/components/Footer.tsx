@@ -1,5 +1,7 @@
 import { Facebook, Instagram, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
+import { locations } from "@/data/locations";
+import { popularRoutes } from "@/data/routes";
 
 const Footer = () => (
   <footer className="bg-secondary text-secondary-foreground">
@@ -88,7 +90,7 @@ const Footer = () => (
       </div>
 
       <div className="border-t border-secondary-foreground/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-secondary-foreground/60 gap-3">
-        <p>Looking for a specific route? <Link to="/routes" className="text-primary hover:underline font-medium">Explore all 30+ Sri Lanka Taxi Routes &amp; 33 Destinations &rarr;</Link></p>
+        <p>Looking for a specific route? <Link to="/routes" className="text-primary hover:underline font-medium">Explore all {popularRoutes.length} Sri Lanka taxi routes &amp; {locations.length} destinations &rarr;</Link></p>
         <p>© 2026 LKTaxi Sri Lanka. All rights reserved. | Private Taxi &amp; Safari Booking Service</p>
       </div>
     </div>
