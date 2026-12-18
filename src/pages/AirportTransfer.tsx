@@ -54,7 +54,7 @@ const AirportTransfer = () => {
             <a href="/taxi/airport-to-ella" className="text-primary hover:underline">Ella</a>, 
             <a href="/taxi/airport-to-kandy" className="text-primary hover:underline">Kandy</a>, 
             and <a href="/taxi/airport-to-yala" className="text-primary hover:underline">Yala</a>. 
-            Check our fare calculator above for an instant estimate, read our <Link to="/blogs/airport-taxi-colombo" className="text-primary hover:underline">complete Airport Taxi Colombo arrival &amp; E03 expressway guide</Link>, or check realistic driving times in our <Link to="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide" className="text-primary hover:underline">Colombo Airport to Galle, Kandy &amp; Ella route guide</Link>.
+            Check our fare calculator above for an instant estimate, read our <Link to="/blogs/airport-taxi-colombo" className="text-primary hover:underline">complete Airport Taxi Colombo arrival &amp; E03 expressway guide</Link>, check realistic driving times in our <Link to="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide" className="text-primary hover:underline">Colombo Airport to Galle, Kandy &amp; Ella route guide</Link>, or review our <Link to="/blogs/colombo-airport-taxi-scams-arrival-tips" className="text-primary hover:underline">CMB arrival tips &amp; taxi scam checklist</Link>.
           </p>
         </section>
         <ServicesSection />
