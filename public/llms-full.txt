@@ -55,9 +55,9 @@ All LKTaxi vehicles are fully insured, equipped with modern air conditioning, cl
 - **Flight Delay Guarantee**: Drivers monitor incoming flight statuses in real time. If a flight is delayed, the pickup schedule automatically adjusts at no additional charge.
 - **Arrival Meet & Greet**: Drivers wait inside the arrivals hall holding a personalized nameboard.
 - **Key Airport Route Benchmarks**:
-  - **Airport to Colombo City**: ~35 km | 45-60 min via Katunayake Expressway | ~LKR 8,000 - 12,000
-  - **Airport to Negombo**: ~12 km | 15-20 min | ~LKR 3,500 - 5,000
-  - **Airport to Kandy**: ~115 km | 3.5-4 hours | ~LKR 25,000 - 35,000
+  - **Airport to Colombo City**: ~35 km | 45-60 min via Katunayake Expressway | ~LKR 4,200 - 8,100
+  - **Airport to Negombo**: ~12 km | 20-25 min | minimum fare (confirmed on WhatsApp)
+  - **Airport to Kandy**: ~110 km | 3.5-4 hours | ~LKR 13,200 - 25,300
   - **Airport to Galle**: ~155 km | 2-2.5 hours via Southern Expressway
   - **Airport to Unawatuna**: ~160 km | 2-2.5 hours via Southern Expressway
   - **Airport to Mirissa / Weligama**: ~180 km | 2.5-3 hours via Southern Expressway

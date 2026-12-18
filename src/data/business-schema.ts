@@ -2,9 +2,17 @@
  * Business facts for structured data. Moved out of index.html so every page can
  * reference the business without also shipping homepage-only nodes.
  *
- * TODO(owner): the airport and safari price ranges in hasOfferCatalog match the
- * homepage FAQ but not the per-km fare tables on route pages. Confirm which is right.
+ * Airport offer prices come from the fare calculator rates (owner decision 2026-12-18).
+ * Negombo has no price: short trips are charged a minimum fare not yet published.
  */
+import { getRouteFareRange } from "@/lib/route-fares";
+
+/** Offer price range for a route, from the fare calculator rates. */
+const routePrice = (slug: string) => {
+  const { low, high } = getRouteFareRange(slug);
+  return { "@type": "PriceSpecification", "priceCurrency": "LKR", "minPrice": low, "maxPrice": high };
+};
+
 export const BUSINESS_ID = "https://www.lktaxi.com/#localbusiness";
 
 export const businessNode = {
@@ -215,7 +223,7 @@ export const businessNode = {
             "itemOffered": {
               "@type": "TaxiService",
               "name": "Colombo Airport to Negombo Taxi",
-              "description": "Private taxi transfer from Bandaranaike International Airport (CMB) to Negombo. 15-20 minutes drive with meet-and-greet at arrivals hall.",
+              "description": "Private taxi transfer from Bandaranaike International Airport (CMB) to Negombo. 20-25 minutes drive with meet-and-greet at arrivals hall.",
               "provider": {
                 "@id": "https://www.lktaxi.com/#localbusiness"
               },
@@ -225,12 +233,7 @@ export const businessNode = {
               },
               "serviceType": "Airport Transfer"
             },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "LKR",
-              "minPrice": 3500,
-              "maxPrice": 5000
-            }
+            "description": "Short trip: minimum fare, confirmed on WhatsApp."
           },
           {
             "@type": "Offer",
@@ -247,12 +250,7 @@ export const businessNode = {
               },
               "serviceType": "Airport Transfer"
             },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "LKR",
-              "minPrice": 8000,
-              "maxPrice": 12000
-            }
+            "priceSpecification": routePrice("airport-to-colombo")
           },
           {
             "@type": "Offer",
@@ -269,19 +267,14 @@ export const businessNode = {
               },
               "serviceType": "Airport Transfer"
             },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "LKR",
-              "minPrice": 25000,
-              "maxPrice": 35000
-            }
+            "priceSpecification": routePrice("airport-to-kandy")
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "TaxiService",
               "name": "Colombo Airport to Galle Taxi",
-              "description": "Private taxi from CMB Airport to historic Galle Fort via Southern Expressway. 2.5 hours drive.",
+              "description": "Private taxi from CMB Airport to historic Galle Fort via Southern Expressway. 2-2.5 hours drive.",
               "provider": {
                 "@id": "https://www.lktaxi.com/#localbusiness"
               },
@@ -291,19 +284,14 @@ export const businessNode = {
               },
               "serviceType": "Airport Transfer"
             },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "LKR",
-              "minPrice": 22000,
-              "maxPrice": 28000
-            }
+            "priceSpecification": routePrice("airport-to-galle")
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "TaxiService",
               "name": "Colombo Airport to Ella Taxi",
-              "description": "Private taxi from Bandaranaike Airport to Ella hill country. 5-6 hours scenic drive through tea plantations.",
+              "description": "Private taxi from Bandaranaike Airport to Ella hill country. 6-7 hours scenic drive through tea plantations.",
               "provider": {
                 "@id": "https://www.lktaxi.com/#localbusiness"
               },
@@ -313,12 +301,7 @@ export const businessNode = {
               },
               "serviceType": "Airport Transfer"
             },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "LKR",
-              "minPrice": 38000,
-              "maxPrice": 48000
-            }
+            "priceSpecification": routePrice("airport-to-ella")
           }
         ]
       },

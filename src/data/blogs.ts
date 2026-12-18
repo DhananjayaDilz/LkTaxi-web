@@ -1,4 +1,7 @@
 import { BlogPost } from "../types/blog";
+import { formatFareRange } from "@/lib/route-fares";
+
+// Route prices in posts are computed from the fare calculator rates (src/lib/route-fares.ts).
 
 export const blogsData: BlogPost[] = [
   {
@@ -319,7 +322,7 @@ export const blogsData: BlogPost[] = [
     faqs: [
       {
         q: "How much does an airport taxi Colombo transfer cost from Bandaranaike Airport (CMB)?",
-        a: "A private airport taxi from Bandaranaike International Airport (CMB) to Colombo city centre costs LKR 8,000 – 12,000 (approx. 45–60 minutes via the E03 Katunayake Expressway). Transfers to nearby Negombo cost LKR 3,500 – 5,000 (15–20 minutes), while long-distance transfers to Kandy are LKR 25,000 – 35,000 and Galle or Unawatuna are LKR 22,000 – 28,000."
+        a: `A private airport taxi from Bandaranaike International Airport (CMB) to Colombo city centre costs ${formatFareRange("airport-to-colombo")} (approx. 45–60 minutes via the E03 Katunayake Expressway), depending on the vehicle. Nearby Negombo (20–25 minutes) is charged a minimum fare, while long-distance transfers to Kandy are ${formatFareRange("airport-to-kandy")} and to Galle ${formatFareRange("airport-to-galle")}. Tolls and parking are included.`
       },
       {
         q: "Where will my driver meet me for an airport pickup in Colombo?",
@@ -451,7 +454,7 @@ export const blogsData: BlogPost[] = [
       <h2>Frequently Asked Questions: Airport Taxi Colombo</h2>
 
       <h3>How much does an airport taxi Colombo transfer cost from Bandaranaike Airport (CMB)?</h3>
-      <p>A private airport taxi from Bandaranaike International Airport (CMB) to Colombo city centre costs <strong>LKR 8,000 – 12,000</strong> (approx. 45–60 minutes via the E03 Katunayake Expressway). Transfers to nearby Negombo cost <strong>LKR 3,500 – 5,000</strong> (15–20 minutes), while long-distance transfers to Kandy are <strong>LKR 25,000 – 35,000</strong> and Galle or Unawatuna are <strong>LKR 22,000 – 28,000</strong>.</p>
+      <p>A private airport taxi from Bandaranaike International Airport (CMB) to Colombo city centre costs <strong>${formatFareRange("airport-to-colombo")}</strong> (approx. 45–60 minutes via the E03 Katunayake Expressway), depending on the vehicle. Nearby Negombo (20–25 minutes) is charged a <strong>minimum fare</strong>, while long-distance transfers to Kandy are <strong>${formatFareRange("airport-to-kandy")}</strong> and to Galle <strong>${formatFareRange("airport-to-galle")}</strong>. Tolls and parking are included.</p>
 
       <h3>Where will my driver meet me for an airport pickup in Colombo?</h3>
       <p>Your LKTaxi driver waits inside the Bandaranaike International Airport (CMB) arrivals hall right opposite the baggage exit under the <em>"Welcome to Sri Lanka"</em> sign, holding a clear nameboard with your name. You will also receive your driver's WhatsApp number before you board your flight.</p>
@@ -512,9 +515,9 @@ export const blogsData: BlogPost[] = [
       <table>
         <thead><tr><th>Airport taxi to</th><th>Approx. travel time</th><th>Approx. fare</th></tr></thead>
         <tbody>
-          <tr><td><a href="/taxi/airport-to-negombo">Negombo</a></td><td>15 minutes</td><td>LKR 3,500 – 5,000</td></tr>
-          <tr><td><a href="/taxi/airport-to-colombo">Colombo city</a></td><td>45 – 60 minutes</td><td>LKR 8,000 – 12,000</td></tr>
-          <tr><td><a href="/taxi/airport-to-kandy">Kandy</a></td><td>3.5 – 4 hours</td><td>LKR 25,000 – 35,000</td></tr>
+          <tr><td><a href="/taxi/airport-to-negombo">Negombo</a></td><td>20 – 25 minutes</td><td>Minimum fare</td></tr>
+          <tr><td><a href="/taxi/airport-to-colombo">Colombo city</a></td><td>45 – 60 minutes</td><td>${formatFareRange("airport-to-colombo")}</td></tr>
+          <tr><td><a href="/taxi/airport-to-kandy">Kandy</a></td><td>3.5 – 4 hours</td><td>${formatFareRange("airport-to-kandy")}</td></tr>
         </tbody>
       </table>
       <p>For other journeys across Sri Lanka, share your pickup point, destination, number of passengers and luggage, and our <strong>taxi Lanka</strong> team will send you a prompt quote on WhatsApp. You can also read our detailed <a href="/blogs/airport-taxi-colombo">Airport Taxi Colombo arrival &amp; transfer guide</a> for terminal pickup tips.</p>
@@ -576,7 +579,7 @@ export const blogsData: BlogPost[] = [
       <p>Yes, Uber and PickMe operate in Colombo and large cities. For regional travel and long-distance transfers, a pre-booked private <strong>Srilankan taxi</strong> is much more dependable.</p>
 
       <h3>How much is a taxi from Colombo Airport?</h3>
-      <p>Approximately LKR 3,500 – 5,000 to Negombo, LKR 8,000 – 12,000 to Colombo city and LKR 25,000 – 35,000 to Kandy. Quotes on <strong>taxi Sri Lanka</strong> journeys include expressway tolls and airport parking.</p>
+      <p>About ${formatFareRange("airport-to-colombo")} to Colombo city and ${formatFareRange("airport-to-kandy")} to Kandy, depending on the vehicle. Short trips such as Negombo are charged a minimum fare. Quotes on <strong>taxi Sri Lanka</strong> journeys include expressway tolls and airport parking.</p>
 
       <h3>Can I hire a Srilankan taxi with a driver for a full day?</h3>
       <p>Yes. Many travellers hire a private <strong>taxi Lanka</strong> car or van with a chauffeur for day trips or multi-day tours. Check our <a href="/private-driver-sri-lanka">private driver in Sri Lanka</a> page for details.</p>

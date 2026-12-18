@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { WHATSAPP_NUMBER } from "@/data/pricing";
+import { formatFareRange } from "@/lib/route-fares";
 
 const defaultFaqs = [
   {
@@ -8,7 +9,8 @@ const defaultFaqs = [
   },
   {
     q: "How much does a taxi cost from Colombo Airport?",
-    a: "A private taxi from Colombo Bandaranaike International Airport costs approximately LKR 3,500-5,000 to Negombo (15 minutes), LKR 8,000-12,000 to Colombo city center (45-60 minutes), and LKR 25,000-35,000 to Kandy (3.5-4 hours). Pre-booked taxis include meet-and-greet service at arrivals.",
+    // Prices come from the fare calculator rates, so this answer always matches it.
+    a: `A private taxi from Colombo Airport (CMB) costs about ${formatFareRange("airport-to-colombo")} to Colombo city (45-60 minutes), ${formatFareRange("airport-to-kandy")} to Kandy (3.5-4 hours) and ${formatFareRange("airport-to-galle")} to Galle (2-2.5 hours), depending on the vehicle. Tolls and parking are included. Short trips such as Negombo have a minimum fare, confirmed on WhatsApp. Pre-booked taxis include meet-and-greet service at arrivals.`,
   },
   {
     q: "Do I need to pay an advance for a taxi booking?",

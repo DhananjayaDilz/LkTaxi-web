@@ -1,4 +1,5 @@
 import { Location } from "./locations";
+import { formatFareRange, formatStartingFare } from "@/lib/route-fares";
 
 export interface LocationContent {
   intro: string;
@@ -19,7 +20,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Colombo is Sri Lanka's commercial capital and the gateway for most visitors arriving by air. From the vibrant Pettah Market to the serene Gangaramaya Temple and the modern Colombo Lotus Tower, the city blends colonial heritage with contemporary energy. LKTaxi provides comfortable private transfers across Colombo — whether you need to reach your hotel from Bandaranaike International Airport, travel between the Fort and Mount Lavinia, or head out to Negombo, Kandy, or the southern coast.",
     highlights: [
-      "Airport to Colombo city center: ~45-60 min, LKR 8,000-12,000",
+      `Airport to Colombo city center: ~45-60 min, ${formatFareRange("airport-to-colombo")}`,
       "Popular stops: Gangaramaya Temple, Galle Face Green, Colombo Lotus Tower",
       "Air-conditioned sedans and vans available 24/7",
       "WhatsApp your flight number for meet-and-greet at arrivals",
@@ -36,7 +37,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Ella is a small hill-country town in Sri Lanka's central highlands, famous for the Nine Arch Bridge, Ella Rock, and Little Adam's Peak. Surrounded by rolling tea plantations and misty valleys, Ella is a must-visit for hikers, train enthusiasts, and anyone seeking cooler mountain air. LKTaxi connects Ella to Colombo, Kandy, Nuwara Eliya, Yala, and other major destinations with reliable private transfers.",
     highlights: [
-      "Colombo to Ella: ~6-7 hours, starting from LKR 22,000",
+      `Colombo to Ella: ~6-7 hours, from ${formatStartingFare("colombo-to-ella")}`,
       "Must-see: Nine Arch Bridge, Ella Rock, Ravana Falls",
       "Best season: January-March and July-September",
       "Ella is a popular starting point for Yala National Park safaris",
@@ -87,7 +88,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Kandy is Sri Lanka's cultural capital, home to the sacred Temple of the Tooth Relic and surrounded by lush hills and the picturesque Kandy Lake. The city hosts the famous Esala Perahera festival every August. LKTaxi offers private transfers to Kandy from the airport, Colombo, Sigiriya, Ella, and other key destinations. Our drivers can include stops at the Pinnawala Elephant Orphanage or the Royal Botanical Gardens in Peradeniya.",
     highlights: [
-      "Airport to Kandy: ~3.5-4 hours, starting from LKR 18,000",
+      `Airport to Kandy: ~3.5-4 hours, from ${formatStartingFare("airport-to-kandy")}`,
       "Must-see: Temple of the Tooth, Royal Botanical Gardens, Kandy Lake",
       "Best for: Cultural Triangle day trips, tea factory tours",
       "Combine with Sigiriya or Dambulla for a 2-day Cultural Triangle tour",
@@ -104,9 +105,9 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Bandaranaike International Airport (CMB) in Katunayake is Sri Lanka's main international gateway. Whether you are arriving or departing, LKTaxi provides reliable airport pickup and drop-off services to any destination in Sri Lanka. We monitor your flight in real time and meet you at the arrivals hall with a name board — no waiting, no hassle.",
     highlights: [
-      "Airport to Negombo: ~15 min, LKR 3,500-5,000",
-      "Airport to Colombo: ~45-60 min, LKR 8,000-12,000",
-      "Airport to Kandy: ~3.5-4 hours, LKR 18,000-25,000",
+      "Airport to Negombo: ~20-25 min (minimum fare, confirmed on WhatsApp)",
+      `Airport to Colombo: ~45-60 min, ${formatFareRange("airport-to-colombo")}`,
+      `Airport to Kandy: ~3.5-4 hours, ${formatFareRange("airport-to-kandy")}`,
       "Flight monitoring and meet-and-greet included in all pickups",
     ],
     travelTip:
@@ -121,7 +122,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Sigiriya Rock Fortress — the ancient Lion Rock — is Sri Lanka's most iconic UNESCO World Heritage Site. Rising 180 metres above the central plains, this 5th-century palace features stunning frescoes, the Mirror Wall, and panoramic views from the summit. LKTaxi provides private transfers to Sigiriya from Colombo, the airport, Kandy, Dambulla, and other destinations.",
     highlights: [
-      "Colombo to Sigiriya: ~4-5 hours, starting from LKR 16,000",
+      `Colombo Airport to Sigiriya: ~3.5-4 hours, from ${formatStartingFare("airport-to-sigiriya")}`,
       "Must-see: Lion Gate, Frescoes, Water Gardens, Summit Ruins",
       "Best time to climb: Early morning (6:30-9:00 AM) or late afternoon",
       "Often combined with Dambulla Cave Temple (20 min away)",
@@ -172,7 +173,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Negombo is the closest beach town to Bandaranaike International Airport, making it a popular first or last stop for travelers. Known for its long sandy beach, vibrant fish market, and Dutch colonial canal system, Negombo offers a relaxed introduction to Sri Lanka. LKTaxi provides quick airport transfers and connections to Colombo, Kandy, and Sigiriya.",
     highlights: [
-      "Airport to Negombo: ~15 minutes, LKR 3,500-5,000",
+      "Airport to Negombo: ~20-25 minutes (minimum fare, confirmed on WhatsApp)",
       "Best for: First-night stay after a long flight",
       "Don't miss: Negombo Fish Market (early morning), Dutch Canal boat rides",
       "Gateway to the Cultural Triangle and Hill Country",
@@ -206,7 +207,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     intro:
       "Yala National Park is Sri Lanka's premier wildlife destination, famous for having the highest density of leopards per square kilometre in the world. Located in the southeast near Tissamaharama, Yala also hosts elephants, sloth bears, crocodiles, and over 215 bird species. LKTaxi arranges private transfers to Yala and can connect you with trusted safari jeep operators.",
     highlights: [
-      "Colombo to Yala: ~5-6 hours, starting from LKR 25,000",
+      `Colombo Airport to Yala: ~4-4.5 hours, from ${formatStartingFare("airport-to-yala")}`,
       "Peak leopard season: February-July (dry season)",
       "Safari options: Half-day, full-day, and shared jeep tours",
       "Ella to Yala: ~3 hours — a popular next stop after the hill country",

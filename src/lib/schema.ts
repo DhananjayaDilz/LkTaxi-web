@@ -18,6 +18,7 @@ import { popularRoutes, getRouteSlug } from "../data/routes";
 import { routeContent } from "../data/route-content";
 import { driverVehicles } from "../data/private-driver";
 import { getFareTable, parseDistanceKm } from "./fare-estimate";
+import { MINIMUM_FARE_DISTANCE_KM } from "./route-fares";
 import { SITE_URL, getPageSEO } from "./page-seo";
 
 type Node = Record<string, unknown>;
@@ -79,7 +80,9 @@ function routeServiceNode(slug: string, seo: ReturnType<typeof getPageSEO>): Nod
   if (!route) return undefined;
   const { origin, dest } = getRouteNames(route);
   const content = routeContent[slug];
-  const fares = content ? getFareTable(parseDistanceKm(content.distance)) : [];
+  const km = content ? parseDistanceKm(content.distance) : 0;
+  // No price for short trips: they are charged a minimum fare that is not published yet.
+  const fares = km >= MINIMUM_FARE_DISTANCE_KM ? getFareTable(km) : [];
   const node: Node = {
     "@type": "TaxiService",
     "@id": `${seo.canonical}#service`,

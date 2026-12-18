@@ -12,6 +12,7 @@ import { getNearbyRoutes } from "../data/regions";
 import FAQSection from "../components/FAQSection";
 import ContactSection from "../components/ContactSection";
 import { parseDistanceKm, getFareTable, formatLKR } from "@/lib/fare-estimate";
+import { MINIMUM_FARE_DISTANCE_KM } from "@/lib/route-fares";
 
 const RoutePage = () => {
   const { slug: routeSlug } = useParams<{ slug: string }>();
@@ -29,7 +30,10 @@ const RoutePage = () => {
 
   const distanceKm = content ? parseDistanceKm(content.distance) : 0;
   const fareTable = distanceKm > 0 ? getFareTable(distanceKm) : [];
-  const startingPrice = fareTable.length > 0 ? formatLKR(fareTable[0].lkr) : "Contact Us";
+  // Short trips are charged a minimum fare, so the per-km estimate would understate them.
+  const startingPrice = distanceKm > 0 && distanceKm < MINIMUM_FARE_DISTANCE_KM
+    ? "Minimum fare"
+    : fareTable.length > 0 ? formatLKR(fareTable[0].lkr) : "Contact Us";
 
   // Reverse trip first, then routes sharing an end point, then routes near the destination.
   const isThisRoute = (r: { from: string; to: string }) => r.from === from && r.to === to;
@@ -126,7 +130,7 @@ const RoutePage = () => {
                   </tbody>
                 </table>
                 <p className="text-xs text-muted-foreground mt-2">
-                  * All LKTaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Expressway tolls and parking are included. No hidden fees.
+                  * All LKTaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Expressway tolls and parking are included. No hidden fees.{distanceKm > 0 && distanceKm < MINIMUM_FARE_DISTANCE_KM && " Short trips like this one have a minimum fare, which we confirm on WhatsApp."}
                 </p>
               </div>
             ) : (

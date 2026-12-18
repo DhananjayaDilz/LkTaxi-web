@@ -6,6 +6,7 @@ import { routeContent } from "../data/route-content";
 import { getRouteNames } from "../data/route-names";
 import { formatLKR, getFareTable, parseDistanceKm, USD_TO_LKR } from "./fare-estimate";
 import { lowestDayRate } from "../data/private-driver";
+import { MINIMUM_FARE_DISTANCE_KM } from "./route-fares";
 
 /** Google shows roughly 155-160 characters of a description; keep the first option that fits. */
 const MAX_DESCRIPTION = 158;
@@ -15,7 +16,10 @@ const firstThatFits = (...options: string[]) => options.find(o => o.length <= MA
 export function getRouteStartingFare(slug: string) {
   const content = routeContent[slug];
   if (!content) return undefined;
-  const [cheapest] = getFareTable(parseDistanceKm(content.distance));
+  const km = parseDistanceKm(content.distance);
+  // Short trips are charged a minimum fare, so a per-km price would understate them.
+  if (km < MINIMUM_FARE_DISTANCE_KM) return undefined;
+  const [cheapest] = getFareTable(km);
   return cheapest ? { lkr: cheapest.lkr, usd: cheapest.usd, distance: content.distance, duration: content.duration } : undefined;
 }
 

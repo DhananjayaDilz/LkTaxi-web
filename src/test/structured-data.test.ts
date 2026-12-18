@@ -6,6 +6,7 @@ import { locations } from "@/data/locations";
 import { destinationClusters } from "@/data/regions";
 import { blogBookingLinks } from "@/data/blog-links";
 import { tourPricing } from "@/data/pricing";
+import { getRouteFareRange } from "@/lib/route-fares";
 
 // Google treats Vehicle and its subtypes as Products, and rejects any Product
 // without offers, review or aggregateRating.
@@ -93,6 +94,14 @@ describe("page metadata", () => {
     const service = graph.find((n) => n["@id"] === `${seo.canonical}#service`)!;
     const prices = (service.offers as Node[]).map((o) => (o.priceSpecification as Node).price);
     expect(prices).toEqual(Object.values(tourPricing));
+  });
+
+  it("llms-full.txt airport prices match the fare calculator", () => {
+    const text = readFileSync("public/llms-full.txt", "utf8");
+    for (const slug of ["airport-to-colombo", "airport-to-kandy"]) {
+      const { low, high } = getRouteFareRange(slug);
+      expect(text).toContain(`~LKR ${low.toLocaleString("en-US")} - ${high.toLocaleString("en-US")}`);
+    }
   });
 
   it("route and destination titles stay short enough to show in full", () => {
