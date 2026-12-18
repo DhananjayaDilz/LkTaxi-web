@@ -16,6 +16,7 @@ import { formatLocationName } from "../data/locations";
 import { getRouteNames } from "../data/route-names";
 import { popularRoutes, getRouteSlug } from "../data/routes";
 import { routeContent } from "../data/route-content";
+import { driverVehicles } from "../data/private-driver";
 import { getFareTable, parseDistanceKm } from "./fare-estimate";
 import { SITE_URL, getPageSEO } from "./page-seo";
 
@@ -130,6 +131,12 @@ function pageNodes(path: string, seo: ReturnType<typeof getPageSEO>): Node[] {
       url: seo.canonical,
       provider,
       areaServed: { "@type": "Country", name: "Sri Lanka" },
+      // One offer per vehicle, matching the day-rate table on the page.
+      offers: driverVehicles.map(v => ({
+        "@type": "Offer",
+        name: `${v.name} with driver`,
+        priceSpecification: { "@type": "UnitPriceSpecification", price: v.perDay, priceCurrency: "LKR", unitText: "day" },
+      })),
     }];
   }
   if (path === "/sri-lanka-tour-packages") {

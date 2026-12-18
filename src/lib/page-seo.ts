@@ -4,7 +4,8 @@ import { locations, formatLocationName } from "../data/locations";
 import { popularRoutes, getRouteSlug } from "../data/routes";
 import { routeContent } from "../data/route-content";
 import { getRouteNames } from "../data/route-names";
-import { formatLKR, getFareTable, parseDistanceKm } from "./fare-estimate";
+import { formatLKR, getFareTable, parseDistanceKm, USD_TO_LKR } from "./fare-estimate";
+import { lowestDayRate } from "../data/private-driver";
 
 /** Google shows roughly 155-160 characters of a description; keep the first option that fits. */
 const MAX_DESCRIPTION = 158;
@@ -60,8 +61,9 @@ export function getPageSEO(pathname: string) {
     title = "Yala Safari Booking from Tissamaharama | Private Jeep Tours";
     description = "Book your private Yala National Park safari jeep tour. Experienced trackers, comfortable 4x4 jeeps, and leopard spotting.";
   } else if (path === "/private-driver-sri-lanka") {
-    title = "Hire a Private Driver in Sri Lanka | Car with Driver Tours";
-    description = "Rent a car with a private English-speaking chauffeur to explore Sri Lanka at your own pace. Sedans and vans available.";
+    const usd = Math.round(lowestDayRate / USD_TO_LKR);
+    title = `Private Driver Sri Lanka – From US$${usd}/Day, All-Inclusive | LKTaxi`;
+    description = `Car with an English-speaking driver in Sri Lanka from ${formatLKR(lowestDayRate)} (about US$${usd}) a day. Driver's food, stay, fuel and tolls included. No km limit.`;
   } else if (path === "/sri-lanka-tour-packages") {
     title = "Sri Lanka Tour Packages | Private Round Tours & Itineraries";
     description = "Discover the best of Sri Lanka with our carefully curated private tour itineraries. South Coast, Cultural Triangle, and more.";

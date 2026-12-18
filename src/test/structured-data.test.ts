@@ -5,6 +5,7 @@ import { buildPageSchema } from "@/lib/schema";
 import { locations } from "@/data/locations";
 import { destinationClusters } from "@/data/regions";
 import { blogBookingLinks } from "@/data/blog-links";
+import { tourPricing } from "@/data/pricing";
 
 // Google treats Vehicle and its subtypes as Products, and rejects any Product
 // without offers, review or aggregateRating.
@@ -82,6 +83,16 @@ describe("page metadata", () => {
     expect(seo.description).toMatch(/LKR [\d,]+ \(about US\$\d+\)/);
     const shortHop = getPageSEO("/taxi/mirissa-to-weligama");
     expect(shortHop.title).not.toContain("US$");
+  });
+
+  it("private driver page prices come from the owner's day rates", () => {
+    const seo = getPageSEO("/private-driver-sri-lanka");
+    expect(seo.title).toMatch(/From US\$\d+\/Day/);
+    expect(seo.description).toContain("LKR 20,000");
+    const graph = buildPageSchema("/private-driver-sri-lanka")!["@graph"] as Node[];
+    const service = graph.find((n) => n["@id"] === `${seo.canonical}#service`)!;
+    const prices = (service.offers as Node[]).map((o) => (o.priceSpecification as Node).price);
+    expect(prices).toEqual(Object.values(tourPricing));
   });
 
   it("route and destination titles stay short enough to show in full", () => {
