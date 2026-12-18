@@ -7,6 +7,7 @@ import { destinationClusters } from "@/data/regions";
 import { blogBookingLinks } from "@/data/blog-links";
 import { tourPricing } from "@/data/pricing";
 import { getRouteFareRange } from "@/lib/route-fares";
+import { airportFares } from "@/data/airport-transfer";
 
 // Google treats Vehicle and its subtypes as Products, and rejects any Product
 // without offers, review or aggregateRating.
@@ -102,6 +103,13 @@ describe("page metadata", () => {
       const { low, high } = getRouteFareRange(slug);
       expect(text).toContain(`~LKR ${low.toLocaleString("en-US")} - ${high.toLocaleString("en-US")}`);
     }
+  });
+
+  it("airport page lists every airport route at calculator prices", () => {
+    const airportRoutes = publicPaths.filter((p) => p.startsWith("/taxi/airport-to-")).map((p) => p.slice("/taxi/".length));
+    expect(airportFares.map((f) => f.slug).sort()).toEqual(airportRoutes.sort());
+    for (const f of airportFares.filter((x) => !x.minimumFare)) expect(f.car).toBe(getRouteFareRange(f.slug).low);
+    expect(getPageSEO("/airport-transfer").title).toMatch(/From US\$\d+ \| LKTaxi$/);
   });
 
   it("route and destination titles stay short enough to show in full", () => {

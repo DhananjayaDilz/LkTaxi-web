@@ -6,7 +6,8 @@ import { routeContent } from "../data/route-content";
 import { getRouteNames } from "../data/route-names";
 import { formatLKR, getFareTable, parseDistanceKm, USD_TO_LKR } from "./fare-estimate";
 import { lowestDayRate } from "../data/private-driver";
-import { MINIMUM_FARE_DISTANCE_KM } from "./route-fares";
+import { MINIMUM_FARE_DISTANCE_KM, formatStartingFare } from "./route-fares";
+import { cheapestAirportFareUSD } from "../data/airport-transfer";
 
 /** Google shows roughly 155-160 characters of a description; keep the first option that fits. */
 const MAX_DESCRIPTION = 158;
@@ -59,8 +60,11 @@ export function getPageSEO(pathname: string) {
     title = "Sri Lanka Travel Guides & Safari Tips | LKTaxi";
     description = "Plan your Sri Lanka trip with LKTaxi's destination guides, Yala safari information and private transfer booking advice.";
   } else if (path === "/airport-transfer") {
-    title = "Colombo Airport Transfers | Fixed-Price Taxi from BIA";
-    description = "Pre-book your reliable private transfer from Colombo Airport to anywhere in Sri Lanka. Fixed prices, no hidden fees.";
+    title = `Colombo Airport Taxi & Transfers – From US$${cheapestAirportFareUSD} | LKTaxi`;
+    description = firstThatFits(
+      `Pre-booked taxi from Colombo Airport (CMB): driver waits in arrivals with your name, flight tracked, tolls and parking included. Kandy from ${formatStartingFare("airport-to-kandy")}.`,
+      `Colombo Airport (CMB) taxi: driver meets you in arrivals, flight tracked, tolls and parking included. Kandy from ${formatStartingFare("airport-to-kandy")}.`,
+    );
   } else if (path === "/yala-safari") {
     title = "Yala Safari Booking from Tissamaharama | Private Jeep Tours";
     description = "Book your private Yala National Park safari jeep tour. Experienced trackers, comfortable 4x4 jeeps, and leopard spotting.";

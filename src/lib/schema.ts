@@ -18,7 +18,8 @@ import { popularRoutes, getRouteSlug } from "../data/routes";
 import { routeContent } from "../data/route-content";
 import { driverVehicles } from "../data/private-driver";
 import { getFareTable, parseDistanceKm } from "./fare-estimate";
-import { MINIMUM_FARE_DISTANCE_KM } from "./route-fares";
+import { MINIMUM_FARE_DISTANCE_KM, getRouteFareRange } from "./route-fares";
+import { airportFares } from "../data/airport-transfer";
 import { SITE_URL, getPageSEO } from "./page-seo";
 
 type Node = Record<string, unknown>;
@@ -111,7 +112,25 @@ function routeServiceNode(slug: string, seo: ReturnType<typeof getPageSEO>): Nod
 
 function pageNodes(path: string, seo: ReturnType<typeof getPageSEO>): Node[] {
   if (path === "/") return [taxiServiceNode as unknown as Node];
-  if (path === "/airport-transfer") return [airportServiceNode as unknown as Node];
+  if (path === "/airport-transfer") {
+    // Replace the generic catalogue with the destinations and prices in the page's table.
+    return [{
+      ...(airportServiceNode as unknown as Node),
+      description: seo.description,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Colombo Airport transfers",
+        itemListElement: airportFares.map(f => ({
+          "@type": "Offer",
+          url: `${SITE_URL}/taxi/${f.slug}`,
+          itemOffered: { "@type": "TaxiService", name: `Colombo Airport to ${f.destination} Taxi`, provider },
+          ...(f.minimumFare
+            ? { description: "Short trip: minimum fare, confirmed on WhatsApp." }
+            : { priceSpecification: { "@type": "PriceSpecification", priceCurrency: "LKR", minPrice: f.car, maxPrice: getRouteFareRange(f.slug).high } }),
+        })),
+      },
+    }];
+  }
   if (path === "/yala-safari") {
     return [{
       "@type": "Service",
