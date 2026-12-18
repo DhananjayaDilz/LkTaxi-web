@@ -113,6 +113,7 @@ const AirportTransfer = () => {
             <li><Link to="/blogs/airport-pickup-taxi-colombo-night-arrival">Landing at Colombo Airport at night</Link></li>
             <li><Link to="/blogs/colombo-airport-to-city-guide">Colombo Airport to the city: all the options</Link></li>
             <li><Link to="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Drive times from the airport to Galle, Kandy, Ella and Sigiriya</Link></li>
+            <li><Link to="/blogs/colombo-airport-taxi-scams-arrival-tips">Colombo Airport arrival tips: avoiding taxi scams and hidden tolls</Link></li>
           </ul>
           <p>
             Staying longer? A <Link to="/private-driver-sri-lanka">private driver for your whole trip</Link> can pick you up at

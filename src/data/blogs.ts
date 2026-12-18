@@ -5,6 +5,139 @@ import { formatFareRange } from "@/lib/route-fares";
 
 export const blogsData: BlogPost[] = [
   {
+    id: "11",
+    title: "Colombo Airport Arrival Tips: Avoiding Taxi Scams, Hidden Tolls & First-Hour Mistakes (2026)",
+    seoTitle: "Colombo Airport Taxi Scams & Arrival Tips (2026 Guide)",
+    metaDescription: "Landing at Bandaranaike Airport (CMB)? Avoid unlicensed taxi touts, hidden expressway tolls, trolley scams & first-hour SIM/ATM mistakes with this local guide.",
+    slug: "colombo-airport-taxi-scams-arrival-tips",
+    excerpt: "Arriving at Bandaranaike International Airport (CMB) for the first time? Learn how to spot unlicensed touts, avoid hidden highway toll surprises, and breeze through SIM cards, ATMs, and pickup points.",
+    coverImage: "/how-to-prevent-from-airport-scams.webp",
+    coverImageAlt: "Smartphone screen showing how travellers can stay alert and avoid spam or airport taxi scams when arriving at Colombo Airport (CMB)",
+    gallery: [],
+    author: "LKTaxi Travel Team",
+    date: "2026-12-18",
+    dateModified: "2026-12-18",
+    readTime: "7 min read",
+    tags: ["Colombo Airport Arrival", "Sri Lanka Travel Tips", "Airport Pickup Safety", "Bandaranaike Airport CMB", "Tourist Guide"],
+    faqs: [
+      {
+        q: "How do I avoid taxi scams at Colombo Airport (CMB)?",
+        a: "Ignore strangers approaching you inside the terminal lobby or outside the sliding exit doors offering cheap rides. Either pre-book a fixed, all-inclusive private transfer with driver details sent before you fly, or use an officially signed desk inside the arrivals hall."
+      },
+      {
+        q: "Do airport taxis in Sri Lanka charge extra for expressway tolls or night pickups?",
+        a: "Unregulated street drivers sometimes quote a low upfront rate and then ask for extra cash at the E03 or E01 highway toll booths or claim a late-night surcharge. Always confirm in writing that highway tolls, airport parking, and waiting time are included before getting in."
+      },
+      {
+        q: "Can I buy a SIM card and withdraw cash inside Bandaranaike Airport at night?",
+        a: "Yes. Both telecom tourist SIM desks (requiring your passport) and local bank currency counters and ATMs inside the arrivals concourse operate 24/7 for late-night and early-morning flights."
+      },
+      {
+        q: "Where do pre-booked drivers wait inside Colombo Airport?",
+        a: "Pre-booked LKTaxi drivers wait inside the air-conditioned public arrivals lobby across from the baggage exit doors holding a printed nameboard. You also receive your driver's WhatsApp number before departure."
+      },
+      {
+        q: "Can you take a three-wheeler (tuk-tuk) from Colombo Airport to Galle or Colombo?",
+        a: "No. Three-wheelers are prohibited on Sri Lanka's E03 and E01 expressways, lack enclosed space for suitcases, and are unsafe for long highway journeys. Use an air-conditioned car or van for airport transfers and keep tuk-tuks for short neighbourhood hops."
+      }
+    ],
+    content: `
+      <p>Stepping into the arrivals concourse at <strong>Bandaranaike International Airport (CMB)</strong> after an overnight flight is an exciting start to a Sri Lanka holiday—until three different strangers offer to carry your bags, point you toward an unmarked car, or promise a bargain ride into town. First-time visitors are often tired, offline, and unfamiliar with local rupees, which makes the first thirty minutes outside customs the exact moment mistakes happen.</p>
+
+      <p>The good news is that Sri Lanka is warmly welcoming and remarkably easy to navigate once you know how the Katunayake terminal actually works. Knowing what to ignore, what to verify before getting into any vehicle, and the smart order to handle your SIM card and cash keeps your arrival calm from minute one.</p>
+
+      <!-- TOP CTA BLOCK -->
+      <div style="margin: 32px 0; padding: 26px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.14), rgba(234, 179, 8, 0.05)); border: 1px solid rgba(234, 179, 8, 0.35); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.2rem; font-weight: 700;">Skip the Arrivals Lobby Hassle With a Verified Pickup</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.85;">Pre-book with LKTaxi for an all-inclusive fixed quote, real-time flight tracking, and a driver waiting inside arrivals with your nameboard.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">Check Route Quote Online</a>
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20to%20arrange%20a%20safe%2C%20all-inclusive%20Colombo%20Airport%20pickup." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportScamsTopCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">WhatsApp +94 78 420 7818</a>
+        </div>
+      </div>
+
+      <h2>Common Airport Taxi Traps at CMB (And How to Sidestep Them)</h2>
+      <p>Most problems reported by arriving tourists are not dangerous crime—they are pushy sales tactics aimed at getting you into an unverified vehicle before you compare options. Watch out for these five common scenarios:</p>
+
+      <ul>
+        <li><strong>The "Apps Don't Work Here" Line:</strong> Unofficial brokers standing outside the terminal doors frequently tell tourists that on-demand ride apps are banned at Katunayake or that no cars are available that hour. In reality, ride apps do operate from designated outer car-park pickup zones rather than the arrivals porch—and pre-booked private drivers meet you legally inside the terminal.</li>
+        <li><strong>Unofficial "Counter" Touts:</strong> Do not follow anyone wearing a vague lanyard or approaching you in the corridor whispering <em>"Taxi? Official taxi?"</em> Walk past them. Only use clearly branded airport desks inside the concourse or meet the specific pre-booked driver whose WhatsApp number and name you already confirmed before flying.</li>
+        <li><strong>Hidden Expressway Tolls &amp; Night Surcharges:</strong> Some curb drivers quote an unusually low upfront number to beat pre-booked services, then stop at the <strong>E03 Katunayake Expressway</strong> or <strong>E01 Southern Expressway</strong> booth asking for cash toll tickets, airport entry parking, or a surprise midnight fee.</li>
+        <li><strong>The Unsolicited Trolley Helper:</strong> Outside baggage claim, friendly porters sometimes grab your luggage cart and start pushing it toward the exit without asking, expecting a generous cash tip at the car. If you want to push your own cart, keep both hands on the handle and say a polite <em>"No thank you"</em> right away.</li>
+        <li><strong>Vehicle &amp; Plate Mismatches:</strong> If you ever hail an on-demand car outside, always check the vehicle registration plate and driver photo before loading your bags. Never get into a different car than the one confirmed for your trip.</li>
+      </ul>
+
+      <h2>How Pre-Booking Protects You From Arrival Stress</h2>
+      <p>Arranging your <a href="/airport-transfer">Colombo airport transfer</a> ahead of your flight removes every grey area at the terminal:</p>
+      <ul>
+        <li><strong>Everything Confirmed in Writing:</strong> Before you board your flight, you know whether expressway tolls, airport parking, luggage space, and flight-delay waiting time are included—zero mid-journey surprises.</li>
+        <li><strong>Meet-and-Greet Inside the Lobby:</strong> Your LKTaxi driver waits inside the air-conditioned arrivals concourse across from the baggage exit doors holding a printed sign with your name, so you never have to haul heavy suitcases across dark parking lanes.</li>
+        <li><strong>Real-Time Flight Monitoring:</strong> Whether you land thirty minutes early or two hours late at 2:00 AM, your driver tracks your incoming flight and adjusts pickup automatically. (Landing past midnight? See our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport arrival guide</a>.)</li>
+        <li><strong>Proper Vehicles—Never Tuk-Tuks:</strong> Three-wheelers cannot enter Sri Lanka's expressways and offer no boot space or seatbelt protection for highway speeds. Pre-booking guarantees an air-conditioned sedan, mini van, or Toyota KDH van fitted to your bags and passengers.</li>
+      </ul>
+
+      <h2>First-Hour Logistics at Bandaranaike Airport: SIM Cards, Cash &amp; Bags</h2>
+      <p>Even with a driver waiting for you, handling two or three quick tasks before stepping outside saves major headaches during your first day in Sri Lanka:</p>
+
+      <h3>1. Sort Mobile Data Before Stepping Outside</h3>
+      <p>Right after customs, you will see bright telecom booths operated by local carriers such as Dialog and Mobitel. If you want a physical tourist SIM card, keep your passport handy—registration is required by law and staff activate the card on the spot in a few minutes. Alternatively, installing a travel eSIM before flying lets you message your waiting driver on WhatsApp using mobile data the moment your plane lands, without waiting in a kiosk queue or relying on patchy terminal Wi-Fi.</p>
+
+      <h3>2. Withdraw Rupees or Exchange Small Cash Wisely</h3>
+      <p>While city hotels and tour operators accept cards, you will need Sri Lankan Rupees (LKR) for tipping, bottled water, fruit stalls, and local tuk-tuks later in your trip. Local bank counters and 24-hour ATMs sit right inside the arrivals lobby. Keep your official currency exchange slip if you change cash at a bank counter—you may need that receipt if converting leftover rupees back at departure.</p>
+
+      <h3>3. Need Luggage Storage for a Long Layover?</h3>
+      <p>Travellers transiting through CMB on a long daytime layover sometimes don't realise there is a 24-hour left-luggage desk near the departure entrance area. You can leave heavy bags securely while taking a short <a href="/taxi/airport-to-negombo">Negombo</a> beach break or quick <a href="/taxi/airport-to-colombo">Colombo city taxi trip</a> before returning for your onward flight.</p>
+
+      <!-- MIDDLE CTA BLOCK -->
+      <div style="margin: 34px 0; padding: 24px 20px; border-radius: 16px; background-color: #18181b; color: #f4f4f5; text-align: center; border: 1px solid #27272a;">
+        <p style="margin: 0 0 8px 0; font-size: 1.15rem; font-weight: 700; color: #ffffff;">Want Your Driver Details Before You Board Your Flight?</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.94rem; color: #d4d4d8;">Message our reservations team on WhatsApp with your flight number and hotel—no advance payment required for standard pickups.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20please%20send%20an%20all-inclusive%20airport%20pickup%20quote%20for%20my%20flight." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportScamsMidCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">Get Quote on WhatsApp</a>
+          <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide" style="background-color: transparent; color: #eab308; border: 1px solid #eab308; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">See Regional Travel Times</a>
+        </div>
+      </div>
+
+      <h2>Quick Safety Checklist Before Getting Into Any Airport Car</h2>
+      <ol>
+        <li><strong>Confirm "All-Inclusive":</strong> Ask explicitly if E03/E01 expressway tolls, airport parking, and luggage are included in your quote before wheels roll.</li>
+        <li><strong>Match Driver &amp; Vehicle Details:</strong> Verify your driver's name, photo, or WhatsApp message and vehicle model before handing over suitcases.</li>
+        <li><strong>Check Luggage &amp; Child Seat Space Early:</strong> Hybrid sedans fit couples well, whereas four travellers with hard-shell bags or surfboards need a mini van or KDH van—and child seats must always be requested beforehand.</li>
+        <li><strong>Have Your Hotel Address &amp; Map Pin Saved Offline:</strong> Screenshot your hotel booking confirmation and Google Maps pin before flying in case mobile data takes a few minutes to activate.</li>
+        <li><strong>Keep Your Departure Buffer Generous:</strong> When heading back to CMB at the end of your trip—especially during Katunayake peak hours and multi-stage terminal security screening—plan plenty of extra time ahead of check-in.</li>
+      </ol>
+
+      <p>Heading straight beyond Colombo after clearing arrivals? Explore our direct transfers to <a href="/taxi/airport-to-galle">Galle</a>, <a href="/taxi/airport-to-kandy">Kandy</a>, <a href="/taxi/airport-to-mirissa">Mirissa</a>, and <a href="/taxi/airport-to-ella">Ella</a>, compare realistic driving hours in our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">CMB regional route &amp; expressway guide</a>, or read our <a href="/blogs/airport-taxi-colombo">main airport taxi Colombo service guide</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do I avoid taxi scams at Colombo Airport (CMB)?</h3>
+      <p>Ignore strangers approaching you inside the terminal lobby or outside the sliding exit doors offering cheap rides. Either pre-book a fixed, all-inclusive private transfer with driver details sent before you fly, or use an officially signed desk inside the arrivals hall.</p>
+
+      <h3>Do airport taxis in Sri Lanka charge extra for expressway tolls or night pickups?</h3>
+      <p>Unregulated street drivers sometimes quote a low upfront rate and then ask for extra cash at the E03 or E01 highway toll booths or claim a late-night surcharge. Always confirm in writing that highway tolls, airport parking, and waiting time are included before getting in.</p>
+
+      <h3>Can I buy a SIM card and withdraw cash inside Bandaranaike Airport at night?</h3>
+      <p>Yes. Both telecom tourist SIM desks (requiring your passport) and local bank currency counters and ATMs inside the arrivals concourse operate 24/7 for late-night and early-morning flights.</p>
+
+      <h3>Where do pre-booked drivers wait inside Colombo Airport?</h3>
+      <p>Pre-booked LKTaxi drivers wait inside the air-conditioned public arrivals lobby across from the baggage exit doors holding a printed nameboard. You also receive your driver's WhatsApp number before departure.</p>
+
+      <h3>Can you take a three-wheeler (tuk-tuk) from Colombo Airport to Galle or Colombo?</h3>
+      <p>No. Three-wheelers are prohibited on Sri Lanka's E03 and E01 expressways, lack enclosed space for suitcases, and are unsafe for long highway journeys. Use an air-conditioned car or van for airport transfers and keep tuk-tuks for short neighbourhood hops.</p>
+
+      <!-- END CTA BLOCK -->
+      <div style="margin: 36px 0 8px 0; padding: 28px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.16), rgba(234, 179, 8, 0.06)); border: 1px solid rgba(234, 179, 8, 0.4); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700;">Book a Safe, Stress-Free Airport Pickup Today</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.9;">Get a transparent, all-inclusive quote from LKTaxi in minutes—with driver details confirmed before you fly.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book Online Now</a>
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20to%20book%20a%20fixed-quote%20airport%20pickup%20at%20CMB." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportScamsEndCTA" style="background-color: #25D366; color: #ffffff; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book via WhatsApp</a>
+        </div>
+      </div>
+    `
+  },
+  {
     id: "10",
     title: "Colombo Airport (CMB) to Galle, Kandy, Ella & South Coast: Real Travel Times & Route Guide (2026)",
     seoTitle: "Colombo Airport to Galle, Kandy & Ella: Route Guide (2026)",
@@ -447,7 +580,7 @@ export const blogsData: BlogPost[] = [
         <li><strong>Direct Airport Transfers:</strong> Compare vehicle options and expressway routes on our dedicated <a href="/airport-transfer">Colombo airport transfer page</a>, including direct rides from <a href="/taxi/airport-to-colombo">Colombo Airport to Colombo</a>, <a href="/taxi/airport-to-negombo">Negombo</a>, <a href="/taxi/airport-to-kandy">Kandy</a>, <a href="/taxi/airport-to-galle">Galle</a>, and <a href="/taxi/airport-to-ella">Ella</a>.</li>
         <li><strong>Multi-Day Tours &amp; Chauffeurs:</strong> Browse customizable 5-day, 7-day, and 14-day itineraries on our <a href="/sri-lanka-tour-packages">private Sri Lanka tour packages</a> page, or <a href="/private-driver-sri-lanka">hire a private driver in Sri Lanka</a> for flexible day-by-day travel.</li>
         <li><strong>Wildlife Safaris:</strong> Heading south? Combine your <a href="/taxi/airport-to-yala">Colombo Airport to Yala taxi</a> with our <a href="/yala-safari">Yala National Park private jeep safari</a> from Tissamaharama.</li>
-        <li><strong>More Travel Guides:</strong> Heading past Colombo? See our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
+        <li><strong>More Travel Guides:</strong> First time landing at CMB? Read our <a href="/blogs/colombo-airport-taxi-scams-arrival-tips">Colombo Airport arrival tips &amp; avoiding taxi scams guide</a>, see our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
         <li><strong>Custom Inquiries:</strong> Have a complex group schedule or late-night flight question? <a href="/#contact">Contact our 24/7 reservations team</a> directly.</li>
       </ul>
 
