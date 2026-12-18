@@ -2,6 +2,21 @@ import { blogsData } from "../data/blogs";
 import { cruiseHubData, cruisePackages } from "../data/cruisePackages";
 import { locations, formatLocationName } from "../data/locations";
 import { popularRoutes, getRouteSlug } from "../data/routes";
+import { routeContent } from "../data/route-content";
+import { getRouteNames } from "../data/route-names";
+import { formatLKR, getFareTable, parseDistanceKm } from "./fare-estimate";
+
+/** Google shows roughly 155-160 characters of a description; keep the first option that fits. */
+const MAX_DESCRIPTION = 158;
+const firstThatFits = (...options: string[]) => options.find(o => o.length <= MAX_DESCRIPTION) ?? options[options.length - 1];
+
+/** Cheapest vehicle on the route page's fare table, if the route has a known distance. */
+export function getRouteStartingFare(slug: string) {
+  const content = routeContent[slug];
+  if (!content) return undefined;
+  const [cheapest] = getFareTable(parseDistanceKm(content.distance));
+  return cheapest ? { lkr: cheapest.lkr, usd: cheapest.usd, distance: content.distance, duration: content.duration } : undefined;
+}
 
 export const SITE_URL = "https://www.lktaxi.com";
 export const publicPaths = [
@@ -33,8 +48,8 @@ export function getPageSEO(pathname: string) {
   let title = "Sri Lanka Private Taxi & Airport Transfers | LKTaxi";
   let description = "Book a private taxi in Sri Lanka with LKTaxi. Colombo airport transfers, hotel transfers, private tours and Yala safaris. Request your quote on WhatsApp.";
   if (path === "/routes") {
-    title = "Sri Lanka Taxi Routes & 33 Destination Directory | LKTaxi";
-    description = "Browse all popular private taxi routes, driving times, and 33 destination guides in Sri Lanka. Fixed rates and 24/7 WhatsApp booking.";
+    title = "Sri Lanka Taxi Routes, Fares & Driving Times | LKTaxi";
+    description = `Compare ${popularRoutes.length} private taxi routes and ${locations.length} destination guides in Sri Lanka, with distances, driving times and estimated fares. 24/7 WhatsApp booking.`;
   } else if (path === "/blogs") {
     title = "Sri Lanka Travel Guides & Safari Tips | LKTaxi";
     description = "Plan your Sri Lanka trip with LKTaxi's destination guides, Yala safari information and private transfer booking advice.";
@@ -60,13 +75,34 @@ export function getPageSEO(pathname: string) {
     title = blog.seoTitle || `${blog.title} | LKTaxi`;
     description = blog.metaDescription || blog.excerpt;
   } else if (route) {
-    const origin = route.from === "airport" ? "Colombo Airport" : formatLocationName(route.from);
-    const dest = formatLocationName(route.to);
-    title = `${origin} to ${dest} Taxi Sri Lanka | Private Transfer | LKTaxi`;
-    description = `Book a private taxi from ${origin} to ${dest} with LKTaxi. Reliable taxi Sri Lanka transfers, professional Srilankan taxi drivers, fixed rates & 24/7 WhatsApp booking.`;
+    const { origin, dest } = getRouteNames(route);
+    const fare = getRouteStartingFare(getRouteSlug(route));
+    // A headline price only helps on real transfers; a US$3 hop would read as bait.
+    title = fare && fare.usd >= 10
+      ? `${origin} to ${dest} Taxi – From US$${fare.usd} | LKTaxi`
+      : `${origin} to ${dest} Taxi | Private Transfer | LKTaxi`;
+    description = fare
+      ? firstThatFits(
+          `Private taxi from ${origin} to ${dest}: ${fare.distance}, about ${fare.duration}. Cars and vans from ${formatLKR(fare.lkr)} (about US$${fare.usd}). Book on WhatsApp 24/7.`,
+          `${origin} to ${dest} taxi: ${fare.distance}, about ${fare.duration}. Cars and vans from ${formatLKR(fare.lkr)} (~US$${fare.usd}). Book on WhatsApp 24/7.`,
+          `${origin} to ${dest} taxi: ${fare.distance}, ~${fare.duration}, from ${formatLKR(fare.lkr)}. Book on WhatsApp 24/7.`,
+        )
+      : `Private taxi from ${origin} to ${dest} with an English-speaking driver. Confirm your car or van and price on WhatsApp, 24/7.`;
   } else if (location) {
-    title = `${location === "airport" ? "Colombo Airport" : formatLocationName(location)} Taxi & Private Transfers | LKTaxi`;
-    description = `Arrange a private taxi to or from ${formatLocationName(location)} with LKTaxi. Choose a car or van and confirm your journey details and price on WhatsApp.`;
+    const placeName = location === "airport" ? "Colombo Airport" : formatLocationName(location);
+    // Name real onward destinations so each description differs, not just the place name.
+    const onward = popularRoutes
+      .filter(r => r.from === location || r.to === location)
+      .map(r => getRouteNames(r)[r.from === location ? "dest" : "origin"])
+      .filter((n, i, all) => all.indexOf(n) === i)
+      .slice(0, 3);
+    title = `${placeName} Taxi & Private Transfers | LKTaxi`;
+    description = onward.length > 0
+      ? firstThatFits(
+          `Private taxi in ${placeName} and transfers to ${onward.join(", ")} and across Sri Lanka. Cars and vans with English-speaking drivers. Book on WhatsApp 24/7.`,
+          `${placeName} taxi: transfers to ${onward.join(", ")} and across Sri Lanka. Cars and vans, English-speaking drivers, WhatsApp 24/7.`,
+        )
+      : `${placeName} taxi: private transfers to Colombo Airport, the south coast and hill country. Cars and vans, English-speaking drivers, WhatsApp 24/7.`;
   } else if (noindex) {
     title = "Page Not Found | LKTaxi";
     description = "This page could not be found. Browse LKTaxi's Sri Lanka taxi services and travel guides.";

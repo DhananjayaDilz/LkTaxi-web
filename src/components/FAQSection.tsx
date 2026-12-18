@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { WHATSAPP_NUMBER } from "@/data/pricing";
 
 const defaultFaqs = [
@@ -34,11 +35,18 @@ const defaultFaqs = [
 interface FAQSectionProps {
   customFaqs?: { q: string; a: string }[];
   locationName?: string;
+  /**
+   * Append the general booking questions. Route and destination pages turn this
+   * off: the same seven answers on every page made them near-duplicates.
+   */
+  includeGeneral?: boolean;
 }
 
-const FAQSection = ({ customFaqs, locationName }: FAQSectionProps) => {
-  const faqs = customFaqs && customFaqs.length > 0
-    ? [...customFaqs, ...defaultFaqs]
+const FAQSection = ({ customFaqs, locationName, includeGeneral = true }: FAQSectionProps) => {
+  const hasCustom = !!customFaqs && customFaqs.length > 0;
+  const showGeneral = includeGeneral || !hasCustom;
+  const faqs = hasCustom
+    ? [...customFaqs, ...(showGeneral ? defaultFaqs : [])]
     : defaultFaqs;
 
   // Generate FAQPage JSON-LD schema
@@ -56,7 +64,7 @@ const FAQSection = ({ customFaqs, locationName }: FAQSectionProps) => {
   };
 
   return (
-    <section className="section-padding bg-background">
+    <section id="faq" className="section-padding bg-background scroll-mt-24">
       <div className="container mx-auto max-w-3xl">
         <div className="text-center mb-12">
           <h2 className="section-title mb-4">Frequently Asked <span className="text-primary">Questions</span></h2>
@@ -79,6 +87,12 @@ const FAQSection = ({ customFaqs, locationName }: FAQSectionProps) => {
             </details>
           ))}
         </div>
+        {!showGeneral && (
+          <p className="mt-6 text-sm text-center text-muted-foreground">
+            Questions about payment, drivers or booking?{" "}
+            <Link to="/#faq" className="text-primary font-semibold hover:underline">See our general FAQ</Link>.
+          </p>
+        )}
       </div>
 
       {/* FAQPage structured data for Google rich results */}

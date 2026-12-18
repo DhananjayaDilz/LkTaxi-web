@@ -4,6 +4,7 @@ import { ArrowLeft, Clock, Calendar, User, Share2 } from "lucide-react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { blogsData } from "../data/blogs";
+import { blogBookingLinks } from "../data/blog-links";
 import { ImageGallery } from "../components/blog/ImageGallery";
 import { BlogSidebarAd } from "../components/blog/BlogSidebarAd";
 import { Badge } from "@/components/ui/badge";
@@ -107,6 +108,22 @@ export default function BlogDetail() {
               </div>
 
               <ImageGallery images={post.gallery} />
+
+              {blogBookingLinks[post.slug] && (
+                <nav aria-label="Plan this trip" className="mt-12 p-6 rounded-2xl border border-border bg-card">
+                  <h2 className="text-xl font-bold mb-4">Plan this trip</h2>
+                  <ul className="grid sm:grid-cols-2 gap-3">
+                    {blogBookingLinks[post.slug].map((link) => (
+                      <li key={link.to}>
+                        <Link to={link.to} className="flex items-center justify-between p-3 rounded-lg border border-border hover:border-primary text-sm font-medium transition-colors">
+                          <span>{link.label}</span>
+                          <span className="text-primary">&rarr;</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              )}
 
               {/* Call to Action: Book Your Trip */}
               <div className="mt-16 bg-primary/5 dark:bg-primary/10 rounded-3xl p-8 sm:p-12 text-center border border-primary/20">

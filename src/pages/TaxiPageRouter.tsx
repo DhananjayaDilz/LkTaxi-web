@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
-import { publicPaths } from "@/lib/page-seo";
+import { locations, type Location } from "@/data/locations";
+import { popularRoutes, getRouteSlug } from "@/data/routes";
 import NotFound from "./NotFound";
 import LocationPage from "./LocationPage";
 import RoutePage from "./RoutePage";
@@ -12,7 +13,9 @@ import RoutePage from "./RoutePage";
 const TaxiPageRouter = () => {
   const { slug } = useParams<{ slug: string }>();
 
-  if (!publicPaths.includes(`/taxi/${slug}`)) return <NotFound />;
+  // Same rule as publicPaths, without importing the SEO module (and all blog text) here.
+  const published = locations.includes(slug as Location) || popularRoutes.some(r => getRouteSlug(r) === slug);
+  if (!published) return <NotFound />;
 
   if (!slug) {
     return <LocationPage />;

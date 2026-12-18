@@ -2,13 +2,13 @@ import TransferGuide from "@/components/TransferGuide";
 import { useParams, Navigate, Link } from "react-router-dom";
 import { Location, locations, formatLocationName } from "../data/locations";
 import { locationContent } from "../data/location-content";
-import { popularRoutes, getRouteSlug } from "../data/routes";
+import { getRouteSlug } from "../data/routes";
+import { getNearbyLocations, getNearbyRoutes } from "../data/regions";
 import { routeContent } from "../data/route-content";
 import HeroSection from "../components/HeroSection";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import WhatsAppButton from "../components/WhatsAppButton";
-import ServicesSection from "../components/ServicesSection";
 import FAQSection from "../components/FAQSection";
 import ContactSection from "../components/ContactSection";
 
@@ -23,16 +23,16 @@ const LocationPage = () => {
   const name = formatLocationName(loc);
   const content = locationContent[loc];
 
-  const directRoutes = popularRoutes.filter(r => r.from === loc || r.to === loc);
-  const fallbackRoutes = popularRoutes.slice(0, 4);
-  const displayedRoutes = directRoutes.length > 0 ? directRoutes : fallbackRoutes;
+  const displayedRoutes = getNearbyRoutes(loc, 6);
+  const hasDirectRoutes = displayedRoutes.some(r => r.from === loc || r.to === loc);
+  const nearbyLocations = getNearbyLocations(loc);
 
   return (
     <div className="min-h-screen bg-background">
       <Header />
       <main>
         <HeroSection 
-          title={`Professional ${name} Taxi Service`}
+          title={`${name} Taxi & Private Transfers`}
           subtitle={content?.intro || `Arrange private transfers to and from ${name}. Reliable drivers and clean vehicles.`}
         />
         <TransferGuide location={loc} />
@@ -61,14 +61,17 @@ const LocationPage = () => {
               </div>
             )}
 
-            <h3 className="text-2xl font-semibold mt-8 mb-4">Why choose our taxi in {name}?</h3>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Punctual and professional local drivers</li>
-              <li>Confirm your fare and inclusions before booking</li>
-              <li>Modern vehicles with ample space for luggage</li>
-              <li>Easy booking via WhatsApp or online form</li>
-              <li>Ask about child-seat availability before booking</li>
-            </ul>
+            {content?.sections?.map((section) => (
+              <div key={section.id} id={section.id} className="scroll-mt-24">
+                <h3 className="text-2xl font-semibold mt-8 mb-4">{section.heading}</h3>
+                {section.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+                {section.facts && (
+                  <ul className="list-disc pl-6 space-y-2">
+                    {section.facts.map((fact, i) => <li key={i}>{fact}</li>)}
+                  </ul>
+                )}
+              </div>
+            ))}
 
             {content?.nearbyAttractions && (
               <>
@@ -122,9 +125,9 @@ const LocationPage = () => {
         {/* Bidirectional Transfer Routes connected to this location */}
         <section className="container py-12 max-w-4xl border-t border-border">
           <h2 className="text-2xl font-bold mb-3 text-center md:text-left">
-            {directRoutes.length > 0
+            {hasDirectRoutes
               ? `Popular Taxi Routes Connecting ${name}`
-              : `Popular Sri Lanka Taxi Transfers from ${name}`}
+              : `Taxi Routes Near ${name}`}
           </h2>
           <p className="text-sm text-muted-foreground mb-6 text-center md:text-left">
             Pre-book your private transfer with fixed rates, air-conditioned sedans or vans, and English-speaking drivers.
@@ -154,11 +157,28 @@ const LocationPage = () => {
               );
             })}
           </div>
+          {nearbyLocations.length > 0 && (
+            <div className="mt-10">
+              <h2 className="text-xl font-bold mb-3 text-center md:text-left">Nearby Destinations</h2>
+              <ul className="flex flex-wrap gap-2">
+                {nearbyLocations.map((n) => (
+                  <li key={n.slug}>
+                    <Link
+                      to={`/taxi/${n.slug}`}
+                      className="inline-block px-3 py-1.5 rounded-full border border-border bg-card text-sm hover:border-primary hover:text-primary transition-colors"
+                    >
+                      {n.name} taxi
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
 
         {/* Location-specific FAQ or generic FAQ */}
         {content?.faqs && content.faqs.length > 0 ? (
-          <FAQSection customFaqs={content.faqs} locationName={name} />
+          <FAQSection customFaqs={content.faqs} locationName={name} includeGeneral={false} />
         ) : (
           <FAQSection />
         )}
