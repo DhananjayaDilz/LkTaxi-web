@@ -1,4 +1,6 @@
+import { Link } from "react-router-dom";
 import { WHATSAPP_NUMBER } from "@/data/pricing";
+import { formatFareRange } from "@/lib/route-fares";
 
 const defaultFaqs = [
   {
@@ -7,7 +9,8 @@ const defaultFaqs = [
   },
   {
     q: "How much does a taxi cost from Colombo Airport?",
-    a: "A private taxi from Colombo Bandaranaike International Airport costs approximately LKR 3,500-5,000 to Negombo (15 minutes), LKR 8,000-12,000 to Colombo city center (45-60 minutes), and LKR 25,000-35,000 to Kandy (3.5-4 hours). Pre-booked taxis include meet-and-greet service at arrivals.",
+    // Prices come from the fare calculator rates, so this answer always matches it.
+    a: `A private taxi from Colombo Airport (CMB) costs about ${formatFareRange("airport-to-colombo")} to Colombo city (45-60 minutes), ${formatFareRange("airport-to-kandy")} to Kandy (3.5-4 hours) and ${formatFareRange("airport-to-galle")} to Galle (2-2.5 hours), depending on the vehicle. Tolls and parking are included. Short trips such as Negombo have a minimum fare, confirmed on WhatsApp. Pre-booked taxis include meet-and-greet service at arrivals.`,
   },
   {
     q: "Do I need to pay an advance for a taxi booking?",
@@ -34,11 +37,18 @@ const defaultFaqs = [
 interface FAQSectionProps {
   customFaqs?: { q: string; a: string }[];
   locationName?: string;
+  /**
+   * Append the general booking questions. Route and destination pages turn this
+   * off: the same seven answers on every page made them near-duplicates.
+   */
+  includeGeneral?: boolean;
 }
 
-const FAQSection = ({ customFaqs, locationName }: FAQSectionProps) => {
-  const faqs = customFaqs && customFaqs.length > 0
-    ? [...customFaqs, ...defaultFaqs]
+const FAQSection = ({ customFaqs, locationName, includeGeneral = true }: FAQSectionProps) => {
+  const hasCustom = !!customFaqs && customFaqs.length > 0;
+  const showGeneral = includeGeneral || !hasCustom;
+  const faqs = hasCustom
+    ? [...customFaqs, ...(showGeneral ? defaultFaqs : [])]
     : defaultFaqs;
 
   // Generate FAQPage JSON-LD schema
@@ -56,7 +66,7 @@ const FAQSection = ({ customFaqs, locationName }: FAQSectionProps) => {
   };
 
   return (
-    <section className="section-padding bg-background">
+    <section id="faq" className="section-padding bg-background scroll-mt-24">
       <div className="container mx-auto max-w-3xl">
         <div className="text-center mb-12">
           <h2 className="section-title mb-4">Frequently Asked <span className="text-primary">Questions</span></h2>
@@ -79,6 +89,12 @@ const FAQSection = ({ customFaqs, locationName }: FAQSectionProps) => {
             </details>
           ))}
         </div>
+        {!showGeneral && (
+          <p className="mt-6 text-sm text-center text-muted-foreground">
+            Questions about payment, drivers or booking?{" "}
+            <Link to="/#faq" className="text-primary font-semibold hover:underline">See our general FAQ</Link>.
+          </p>
+        )}
       </div>
 
       {/* FAQPage structured data for Google rich results */}

@@ -15,7 +15,18 @@ for (const path of [...publicPaths, '/404']) {
   assert.equal(document.querySelectorAll('h1').length, 1, `${path}: one descriptive heading`);
   assert.ok(document.querySelector('#root').textContent.length > 20, `${path}: content before JS`);
   assert.equal(document.querySelector('meta[name="robots"]').content.includes('noindex'), path === '/404', path);
-  for (const script of document.querySelectorAll('script[type="application/ld+json"]')) JSON.parse(script.textContent);
+  const schemas = [...document.querySelectorAll('script[type="application/ld+json"]')].map(script => JSON.parse(script.textContent));
+  const nodes = schemas.flatMap(s => s['@graph'] || [s]);
+  const ofType = type => nodes.filter(n => [n['@type']].flat().includes(type));
+  assert.ok(ofType('FAQPage').length <= 1, `${path}: at most one FAQPage`);
+  if (path !== '/404') {
+    const pages = [...ofType('WebPage'), ...ofType('CollectionPage')];
+    assert.equal(pages.length, 1, `${path}: one WebPage node`);
+    assert.equal(pages[0].url, getPageSEO(path).canonical, `${path}: WebPage url matches canonical`);
+    assert.equal(ofType('BreadcrumbList').length, path === '/' ? 0 : 1, `${path}: breadcrumbs`);
+  } else {
+    assert.equal(schemas.length, 0, '404 has no structured data');
+  }
   for (const el of document.querySelectorAll('[src^="/assets/"], [href^="/assets/"]')) {
     await stat(resolve('dist', (el.getAttribute('src') || el.getAttribute('href')).slice(1)));
   }
@@ -26,6 +37,12 @@ assert.ok(!sitemap.includes('https://lktaxi.com'));
 const hosting = JSON.parse(await readFile('vercel.json', 'utf8'));
 assert.equal(hosting.cleanUrls, true);
 assert.equal(hosting.rewrites, undefined, 'Do not rewrite missing URLs to a successful homepage');
+const redirects = new Map(hosting.redirects.map(r => [r.source, r]));
+for (const [from, to] of [['/taxi/ella-rock', '/taxi/ella'], ['/taxi/little-adams-peak', '/taxi/ella'], ['/blogs/taxi-lanka-srilankan-taxi', '/blogs/taxi-sri-lanka-guide'], ['/blog/:slug', '/blogs/:slug']]) {
+  assert.equal(redirects.get(from)?.destination, to, `redirect ${from}`);
+  assert.equal(redirects.get(from)?.permanent, true, `${from} is a 301`);
+  if (!from.includes(':')) assert.ok(!publicPaths.includes(from), `${from} must not also be published`);
+}
 
 // Model static hosting locally, including clean URLs and real missing-page responses.
 const server = createServer(async (request, response) => {
@@ -64,7 +81,8 @@ try {
   await page.getByRole('link', { name: 'Home', exact: true }).first().click();
   await page.waitForFunction(() => document.title === 'Sri Lanka Private Taxi & Airport Transfers | LKTaxi');
   assert.equal(await page.locator('meta[property="og:type"]').getAttribute('content'), 'website');
-  assert.equal(await page.locator('[data-page-schema]').count(), 0);
+  await page.waitForFunction(() => document.querySelector('[data-page-schema]')?.textContent.includes('"url":"https://www.lktaxi.com/"'));
+  assert.equal(await page.locator('[data-page-schema]').count(), 1, 'Old page schema removed on navigation');
   await page.evaluate(() => {
     window.__contactEvents = [];
     window.gtag = (...args) => window.__contactEvents.push(args);

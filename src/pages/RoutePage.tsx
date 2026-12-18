@@ -7,11 +7,12 @@ import HeroSection from "../components/HeroSection";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import WhatsAppButton from "../components/WhatsAppButton";
-import ServicesSection from "../components/ServicesSection";
-import AboutSection from "../components/AboutSection";
+import ReviewsSection from "../components/ReviewsSection";
+import { getNearbyRoutes } from "../data/regions";
 import FAQSection from "../components/FAQSection";
 import ContactSection from "../components/ContactSection";
 import { parseDistanceKm, getFareTable, formatLKR } from "@/lib/fare-estimate";
+import { MINIMUM_FARE_DISTANCE_KM } from "@/lib/route-fares";
 
 const RoutePage = () => {
   const { slug: routeSlug } = useParams<{ slug: string }>();
@@ -29,18 +30,27 @@ const RoutePage = () => {
 
   const distanceKm = content ? parseDistanceKm(content.distance) : 0;
   const fareTable = distanceKm > 0 ? getFareTable(distanceKm) : [];
-  const startingPrice = fareTable.length > 0 ? formatLKR(fareTable[0].lkr) : "Contact Us";
+  // Short trips are charged a minimum fare, so the per-km estimate would understate them.
+  const startingPrice = distanceKm > 0 && distanceKm < MINIMUM_FARE_DISTANCE_KM
+    ? "Minimum fare"
+    : fareTable.length > 0 ? formatLKR(fareTable[0].lkr) : "Contact Us";
 
-  const relatedRoutes = popularRoutes
-    .filter(r => (r.from === from || r.to === to) && (r.from !== from || r.to !== to))
-    .slice(0, 3);
+  // Reverse trip first, then routes sharing an end point, then routes near the destination.
+  const isThisRoute = (r: { from: string; to: string }) => r.from === from && r.to === to;
+  const relatedRoutes = [
+    ...popularRoutes.filter(r => r.from === to && r.to === from),
+    ...popularRoutes.filter(r => !isThisRoute(r) && (r.from === from || r.to === to || r.from === to)),
+    ...getNearbyRoutes(to, 12),
+  ]
+    .filter((r, i, all) => !isThisRoute(r) && all.findIndex(o => getRouteSlug(o) === getRouteSlug(r)) === i)
+    .slice(0, 6);
 
   return (
     <div className="min-h-screen bg-background">
       <Header />
       <main>
         <HeroSection 
-          title={`Taxi from ${fromName} to ${toName}`}
+          title={`${fromName} to ${toName} Taxi`}
           subtitle={content?.description || `Arrange a private transfer from ${fromName} to ${toName}. Confirm your pickup, vehicle and price with our team.`}
         />
         <TransferGuide route={routeSlug} />
@@ -65,16 +75,11 @@ const RoutePage = () => {
           </section>
         )}
 
-        <ServicesSection />
-
         <section className="container py-16">
           <h2 className="text-3xl font-bold mb-6 text-center">Transfer from {fromName} to {toName}</h2>
           <div className="prose prose-lg max-w-4xl mx-auto dark:prose-invert">
             <p>
               {content?.description || `Looking for a comfortable and safe taxi from ${fromName} to ${toName}? LKTaxi provides professional private transfer services between these destinations. Avoid the crowds of public transport and enjoy the beauty of Sri Lanka from the comfort of your private car.`}
-            </p>
-            <p className="text-muted-foreground leading-relaxed mt-4">
-              Book your private transfer with LKTaxi, a trusted <strong>taxi Sri Lanka</strong> service providing comfortable, air-conditioned vehicles, transparent pricing, and reliable door-to-door pickups across the island.
             </p>
 
             {content?.scenicHighlights && (
@@ -125,7 +130,7 @@ const RoutePage = () => {
                   </tbody>
                 </table>
                 <p className="text-xs text-muted-foreground mt-2">
-                  * All <strong>taxi Lanka</strong> bookings with LKTaxi include an air-conditioned vehicle, luggage assistance, and door-to-door service. Highway tolls and parking charges (if applicable) are extra and confirmed upfront on WhatsApp.
+                  * All LKTaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Expressway tolls and parking are included. No hidden fees.{distanceKm > 0 && distanceKm < MINIMUM_FARE_DISTANCE_KM && " Short trips like this one have a minimum fare, which we confirm on WhatsApp."}
                 </p>
               </div>
             ) : (
@@ -182,11 +187,11 @@ const RoutePage = () => {
           </div>
         </section>
 
-        <AboutSection />
+        <ReviewsSection />
 
         {/* Route-specific FAQ or generic FAQ */}
         {content?.faqs && content.faqs.length > 0 ? (
-          <FAQSection customFaqs={content.faqs} locationName={`${fromName} to ${toName}`} />
+          <FAQSection customFaqs={content.faqs} locationName={`${fromName} to ${toName}`} includeGeneral={false} />
         ) : (
           <FAQSection />
         )}

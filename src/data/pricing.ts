@@ -1,10 +1,18 @@
 export const WHATSAPP_NUMBER = "94784207818";
+/**
+ * Private driver and tour day rates, LKR per vehicle per day. Owner-confirmed 2026-12-18:
+ * all-inclusive (driver's meals and accommodation, fuel, parking, tolls), no daily km
+ * limit, no hidden fees. Keys are shown to visitors in the tour booking forms.
+ * TODO(owner): Mini Van (Honda Freed) day rate.
+ */
 export const tourPricing: Record<string, number> = {
-  "MINI CAR": 15000,
-  "SEDAN": 20000,
-  "KDH FLAT ROOF": 25000,
-  "KDH HIGH ROOF": 30000,
+  "Wagon R": 20000,
+  Sedan: 25000,
+  "KDH Flat Roof": 30000,
+  "KDH High Roof": 35000,
 };
+
+export const TOUR_RATE_INCLUSIONS = "Driver's meals and accommodation, fuel, parking and expressway tolls included. No daily km limit, no hidden fees.";
 
 export const vehicles = ["Wagonr", "Sedan", "Mini van", "KDH", "KDH High roof"] as const;
 export type VehicleType = (typeof vehicles)[number];

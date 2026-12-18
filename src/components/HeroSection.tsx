@@ -10,7 +10,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { GOOGLE_REVIEWS_URL } from "@/data/business";
-import { tourPricing, vehicles, generateWhatsAppURL } from "@/data/pricing";
+import { tourPricing, vehicles, generateWhatsAppURL, TOUR_RATE_INCLUSIONS } from "@/data/pricing";
 import BookingForm from "@/components/booking/BookingForm";
 import heroDesktop from "@/assets/hero-desktop.jpg";
 import heroMobile from "@/assets/hero-mobile.jpg";
@@ -230,6 +230,7 @@ function BookTourForm() {
         <div className="rounded-xl border border-primary/20 bg-primary/10 p-4 text-center sm:p-5">
           <p className="text-xs sm:text-sm text-muted-foreground">LKR {pricePerDay!.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} / day × {days} days</p>
           <p className="mt-1 text-xl sm:text-2xl font-bold text-primary">LKR {totalPrice.toLocaleString()}</p>
+          <p className="mt-2 text-xs text-muted-foreground">{TOUR_RATE_INCLUSIONS}</p>
         </div>
       )}
 
