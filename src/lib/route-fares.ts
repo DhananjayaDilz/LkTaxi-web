@@ -5,6 +5,7 @@
  */
 import { routeContent } from "@/data/route-content";
 import { formatLKR, getFareTable, parseDistanceKm } from "./fare-estimate";
+import type { VehicleType } from "@/types/booking";
 
 /** Trips this short are charged the minimum fare, which is confirmed on WhatsApp. */
 export const MINIMUM_FARE_DISTANCE_KM = 30;
@@ -28,6 +29,13 @@ export const formatFareRange = (slug: string) => {
   const { low, high } = getRouteFareRange(slug);
   return `${formatLKR(low)}–${high.toLocaleString("en-US")}`;
 };
+
+/** One vehicle's fare on a route, in LKR. */
+export function getRouteVehicleFare(slug: string, vehicle: VehicleType): number {
+  const fare = getFareTable(getRouteFareRange(slug).km).find((f) => f.type === vehicle);
+  if (!fare) throw new Error(`No ${vehicle} fare for ${slug}`);
+  return fare.lkr;
+}
 
 /** "LKR 13,200" */
 export const formatStartingFare = (slug: string) => formatLKR(getRouteFareRange(slug).low);
