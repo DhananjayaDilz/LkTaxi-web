@@ -1,9 +1,170 @@
 import { BlogPost } from "../types/blog";
-import { formatFareRange } from "@/lib/route-fares";
+import { formatFareRange, getRouteVehicleFare } from "@/lib/route-fares";
+import { formatLKR } from "@/lib/fare-estimate";
 
 // Route prices in posts are computed from the fare calculator rates (src/lib/route-fares.ts).
 
+const cityGalle = {
+  mini: getRouteVehicleFare("colombo-to-galle", "Wagonr"),
+  sedan: getRouteVehicleFare("colombo-to-galle", "Sedan"),
+  van: getRouteVehicleFare("colombo-to-galle", "Mini van"),
+};
+const airportGalle = {
+  mini: getRouteVehicleFare("airport-to-galle", "Wagonr"),
+  sedan: getRouteVehicleFare("airport-to-galle", "Sedan"),
+  van: getRouteVehicleFare("airport-to-galle", "Mini van"),
+};
+
+const colomboGalleFaqs = [
+  {
+    q: "How much is a taxi from Colombo to Galle?",
+    a: `A private taxi from Colombo city to Galle starts at ${formatLKR(cityGalle.mini)} per car and takes about two hours in good traffic. From Colombo Airport (CMB), a direct transfer starts at ${formatLKR(airportGalle.mini)} and usually takes 2 to 2½ hours. LK Taxi fares include expressway tolls and parking.`
+  },
+  {
+    q: "How long is the train from Colombo to Galle?",
+    a: "The coastal train from Colombo Fort to Galle takes about 2¼ to 3 hours. A standard unreserved ticket costs LKR 240 in third class or LKR 500 in second class per adult, but it doesn't guarantee a seat."
+  },
+  {
+    q: "Is there a bus from Colombo to Galle?",
+    a: "Yes. The EX 1 expressway bus leaves from Makumbura Multimodal Centre in Kottawa and takes 80 to 90 minutes. It costs LKR 930 per passenger. Allow extra time to reach Makumbura from central Colombo."
+  },
+  {
+    q: "Can I go straight from Colombo Airport to Galle?",
+    a: "Yes. A direct transfer from Bandaranaike International Airport in Katunayake takes the expressways south, so you skip central Colombo. Send your flight number and arrival date, and your driver tracks the flight and meets you in arrivals with a name board. Standard airport transfers need no advance payment."
+  },
+  {
+    q: "When should I leave Galle for Colombo Airport?",
+    a: "Start with the time your airline wants you at the terminal, work back 2 to 2½ hours for the drive, then add a traffic buffer. For a flight just after midnight, check the date carefully: a 1 am flight on 7 January usually means leaving Galle on the evening of 6 January."
+  }
+];
+
 export const blogsData: BlogPost[] = [
+  {
+    id: "12",
+    title: "Colombo to Galle by Taxi, Train or Bus? Fares and Travel Times",
+    seoTitle: "Colombo to Galle: Taxi, Train or Bus Fares & Times (2026)",
+    metaDescription: `Colombo to Galle by train, expressway bus or private taxi: 2026 fares, travel times and tips. Taxi from ${formatLKR(cityGalle.mini)} from Colombo, ${formatLKR(airportGalle.mini)} from the airport.`,
+    slug: "colombo-to-galle-taxi-train-bus",
+    excerpt: `Train, expressway bus or private taxi? Compare fares and travel times from Colombo city and Colombo Airport (CMB) to Galle, with tips on seats, luggage and when to leave for your flight.`,
+    coverImage: "/places-galle-fort.webp",
+    coverImageAlt: "Sunset over the grassy ramparts of Galle Fort on Sri Lanka's south coast, the end of the Colombo to Galle journey",
+    gallery: [],
+    author: "LKTaxi Travel Team",
+    date: "2026-12-22",
+    dateModified: "2026-12-22",
+    readTime: "6 min read",
+    tags: ["Colombo to Galle", "Galle Taxi", "Sri Lanka Train", "Colombo Airport Transfer", "Sri Lanka Travel Tips"],
+    faqs: colomboGalleFaqs,
+    content: `
+      <p>A private taxi from Colombo city to Galle starts at <strong>${formatLKR(cityGalle.mini)} per car</strong> and takes about two hours in good traffic. If you're landing at <strong>Colombo Airport (CMB)</strong>, the direct transfer starts at <strong>${formatLKR(airportGalle.mini)}</strong> and usually takes 2 to 2½ hours once you leave the airport.</p>
+
+      <p>Staying near Colombo Fort with just a backpack? Take the coastal train for the sea views. Landing after a long flight with two suitcases and a sleeping child? A driver can meet you in arrivals and take you straight to your hotel in Galle.</p>
+
+      <h2>Colombo to Galle fares at a glance</h2>
+      <table>
+        <thead><tr><th>Journey</th><th>Typical travel time</th><th>One-way fare</th></tr></thead>
+        <tbody>
+          <tr><td>Train from Colombo Fort</td><td>About 2¼–3 hours</td><td>LKR 240 in third class or LKR 500 in second, per adult</td></tr>
+          <tr><td>Expressway bus from Makumbura</td><td>80–90 minutes</td><td>LKR 930 per passenger</td></tr>
+          <tr><td><a href="/taxi/colombo-to-galle">Private taxi from a Colombo hotel</a></td><td>About 2 hours</td><td>From ${formatLKR(cityGalle.mini)} per car</td></tr>
+          <tr><td><a href="/taxi/airport-to-galle">Private taxi from Colombo Airport</a></td><td>2–2½ hours</td><td>From ${formatLKR(airportGalle.mini)} per car</td></tr>
+        </tbody>
+      </table>
+      <p><em>Fares checked on 22 December 2026. Train fares are for standard unreserved tickets. Express services and reservations can cost more. Public transport times exclude getting to the station, waiting and reaching your hotel at the other end. Road times vary with traffic.</em></p>
+
+      <!-- TOP CTA BLOCK -->
+      <div style="margin: 32px 0; padding: 26px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.14), rgba(234, 179, 8, 0.05)); border: 1px solid rgba(234, 179, 8, 0.35); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.2rem; font-weight: 700;">Going to Galle? Get a fixed price in minutes</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.85;">Send your pickup, passengers and luggage. Expressway tolls and parking are included.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20a%20quote%20for%20a%20Colombo%20hotel%20pickup%20to%20Galle." target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleTopCTAHotel" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">Colombo hotel pickup quote</a>
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20a%20quote%20for%20an%20airport%20pickup%20from%20Colombo%20Airport%20(CMB)%20to%20Galle." target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleTopCTAAirport" style="background-color: #eab308; color: #111827; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">Airport pickup quote</a>
+        </div>
+      </div>
+
+      <h2>Which journey fits your plans?</h2>
+
+      <h3>The train for a morning on the coast</h3>
+      <p>If your hotel is close to Colombo Fort station, a train can be the easiest way to spend the morning. Look for a seat on the <strong>right as you face the direction of travel</strong> for views of the Indian Ocean. An unreserved ticket lets you travel on the train but doesn't guarantee a seat.</p>
+      <p>Check the Colombo Fort to Galle timetable and fares for your date on the <a href="https://railway.gov.lk/" target="_blank" rel="noopener noreferrer">Sri Lanka Railways</a> website, where you can also look for reserved seats. In Galle, you can walk to the Fort from the station if you're travelling light.</p>
+
+      <h3>The expressway bus if you're near Kottawa</h3>
+      <p>The <strong>EX 1</strong> bus leaves from Makumbura Multimodal Centre in Kottawa. It's a good option if you're already staying nearby. From a hotel in central Colombo, check how long it will take to reach Makumbura before you compare the bus with the train. The ride to the terminal can change which option gets you to Galle first.</p>
+      <p>Check departures from Makumbura and the Sri Lanka Transport Board fare list before travelling.</p>
+
+      <h3>A private taxi when you want to go straight to your hotel</h3>
+      <p>A useful way to compare the cost is to divide the vehicle fare by the number of people travelling. For example, three friends sharing a mini car from Colombo city would pay <strong>${formatLKR(Math.round(cityGalle.mini / 3))} each</strong> at the starting fare, provided their bags fit. Four friends sharing a sedan at ${formatLKR(cityGalle.sedan)} would pay <strong>${formatLKR(Math.round(cityGalle.sedan / 4))} each</strong>.</p>
+      <table>
+        <thead><tr><th>Vehicle</th><th>From Colombo city</th><th>From Colombo Airport</th></tr></thead>
+        <tbody>
+          <tr><td>Mini car</td><td>${formatLKR(cityGalle.mini)}</td><td>${formatLKR(airportGalle.mini)}</td></tr>
+          <tr><td>Sedan</td><td>${formatLKR(cityGalle.sedan)}</td><td>${formatLKR(airportGalle.sedan)}</td></tr>
+          <tr><td>Minivan</td><td>${formatLKR(cityGalle.van)}</td><td>${formatLKR(airportGalle.van)}</td></tr>
+        </tbody>
+      </table>
+      <p>These are LK Taxi's estimated one-way fares per vehicle, including expressway tolls and parking. Send the number of passengers and suitcases before you choose a car. If you're bringing a surfboard, include the length of the packed board bag. We'll check the space and confirm a price for the right vehicle.</p>
+
+      <figure>
+        <img src="/vehicles/mini-van/lktaxi-mini-van-luggage-space.webp" alt="Luggage space in an LKTaxi minivan used for Colombo to Galle private taxi transfers" width="960" height="1280" loading="lazy" decoding="async" style="max-height: 520px; width: auto; margin: 0 auto;" />
+        <figcaption style="text-align: center;">Tell us how many suitcases you have, so we can send a car they fit in.</figcaption>
+      </figure>
+
+      <p>See the full vehicle options for <a href="/taxi/colombo-to-galle">Colombo city to Galle</a> or <a href="/taxi/airport-to-galle">Colombo Airport to Galle</a>.</p>
+
+      <h2>Can I go straight from Colombo Airport to Galle?</h2>
+      <p>Yes. Bandaranaike International Airport is in Katunayake. A direct transfer takes the expressways south, so you can skip the trip into central Colombo.</p>
+
+      <figure>
+        <img src="/Airport-pickup.webp" alt="Group of travellers with luggage trolleys under the Welcome to Sri Lanka sign in the Colombo Airport arrivals hall before their transfer to Galle" width="1280" height="960" loading="lazy" decoding="async" />
+        <figcaption style="text-align: center;">Your driver meets you in the arrivals hall at Colombo Airport (CMB).</figcaption>
+      </figure>
+
+      <p>For a pre-booked <a href="/airport-transfer">airport pickup</a>, send your flight number and local arrival date. We track the flight, and your driver meets you in the arrivals hall with your name on a board. Standard airport transfers require no advance payment.</p>
+      <p><strong>Landing at 4 am?</strong> If you leave the airport at 5 am, you could reach Galle between 7:00 and 7:30 am in normal traffic. Before you fly, ask your hotel whether you can leave your bags or check in early. This is especially useful during the busy December to February beach season.</p>
+
+      <!-- MIDDLE CTA BLOCK -->
+      <div style="margin: 34px 0; padding: 24px 20px; border-radius: 16px; background-color: #18181b; color: #f4f4f5; text-align: center; border: 1px solid #27272a;">
+        <p style="margin: 0 0 8px 0; font-size: 1.15rem; font-weight: 700; color: #ffffff;">Landing at CMB and heading south?</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.94rem; color: #d4d4d8;">Send your flight number and hotel in Galle. No advance payment for standard airport pickups.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20an%20airport%20pickup%20to%20Galle.%20My%20flight%20number%20is%3A" target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleMidCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">Get Quote on WhatsApp</a>
+          <a href="/taxi/airport-to-galle" style="background-color: transparent; color: #eab308; border: 1px solid #eab308; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">Airport to Galle fares</a>
+        </div>
+      </div>
+
+      <h2>Staying near Galle Fort or travelling further south?</h2>
+      <p>Send the hotel's map pin when you book. If your guesthouse is inside Galle Fort, ask the host which entrance is easiest with luggage. If you're staying in Unawatuna, Weligama or Mirissa, a direct ride to the hotel may save you a second trip with your bags.</p>
+
+      <figure>
+        <img src="/places-mirissa-beach.webp" alt="Palm-lined Mirissa beach on Sri Lanka's south coast, a short drive beyond Galle" width="947" height="710" loading="lazy" decoding="async" />
+        <figcaption style="text-align: center;">Mirissa, about an hour beyond Galle along the coast.</figcaption>
+      </figure>
+
+      <p>For airport arrivals, compare <a href="/taxi/airport-to-unawatuna">Unawatuna transfers</a>, <a href="/taxi/airport-to-weligama">Weligama transfers</a> and <a href="/taxi/airport-to-mirissa">Mirissa transfers</a>.</p>
+
+      <h2>When should I leave Galle for Colombo Airport?</h2>
+      <p>Start with the time your airline asks you to be at the terminal. Work back another 2 to 2½ hours for the drive and add a traffic buffer. For a flight just after midnight, check the calendar carefully. A <strong>1 am flight on 7 January</strong> means you'll usually leave Galle on the <strong>evening of 6 January</strong>.</p>
+      <p><a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20please%20suggest%20a%20pickup%20time%20and%20fare%20from%20Galle%20to%20Colombo%20Airport.%20My%20flight%20is%3A" target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleReturnCTA">Ask LK Taxi for a return pickup time and fare on WhatsApp</a>.</p>
+      <p>You can also message <strong>+94 78 420 7818</strong> with your hotel, flight details, passenger count and luggage.</p>
+
+      <p>More arrival help: read our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a> and our <a href="/blogs/colombo-airport-taxi-scams-arrival-tips">Colombo Airport arrival tips</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+${colomboGalleFaqs.map((f) => `
+      <h3>${f.q}</h3>
+      <p>${f.a}</p>`).join("")}
+
+      <!-- END CTA BLOCK -->
+      <div style="margin: 36px 0 8px 0; padding: 28px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.16), rgba(234, 179, 8, 0.06)); border: 1px solid rgba(234, 179, 8, 0.4); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700;">Book your Colombo to Galle taxi</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.9;">Fixed price, tolls and parking included, with a driver who goes straight to your hotel.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book Online Now</a>
+          <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20to%20book%20a%20taxi%20from%20Colombo%20to%20Galle." target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleEndCTA" style="background-color: #25D366; color: #ffffff; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book via WhatsApp</a>
+        </div>
+      </div>
+    `
+  },
   {
     id: "11",
     title: "Colombo Airport Arrival Tips: Avoiding Taxi Scams, Hidden Tolls & First-Hour Mistakes (2026)",
