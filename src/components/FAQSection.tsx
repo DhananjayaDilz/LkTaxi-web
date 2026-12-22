@@ -26,11 +26,11 @@ const defaultFaqs = [
   },
   {
     q: "What vehicles does LKTaxi offer?",
-    a: "LKTaxi offers a range of vehicles including comfortable sedans for couples, spacious SUVs for families, and large vans for groups. For Yala safaris, we provide 4x4 Bolero and Hilux jeeps. All vehicles are air-conditioned and well-maintained.",
+    a: "LKTaxi offers a range of vehicles including comfortable sedans for couples, spacious SUVs for families, and large vans for groups. All vehicles are air-conditioned and well-maintained.",
   },
   {
     q: "How much does a Yala safari cost?",
-    a: "A half-day private Yala safari costs approximately Rs. 15,000-16,000 for the jeep, plus park entrance fees. A full-day safari costs Rs. 30,000-32,000. Shared safaris start from $60 per person including entrance tickets, water, and breakfast.",
+    a: "Yala safaris are run by our friend company Yala Park Safari, which offers full day, half day and shared jeep safaris. Check current prices and book at yalaparksafari.com. LKTaxi can arrange your private transfer to and from Yala.",
   },
 ];
 

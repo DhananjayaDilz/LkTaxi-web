@@ -66,8 +66,8 @@ export function getPageSEO(pathname: string) {
       `Colombo Airport (CMB) taxi: driver meets you in arrivals, flight tracked, tolls and parking included. Kandy from ${formatStartingFare("airport-to-kandy")}.`,
     );
   } else if (path === "/yala-safari") {
-    title = "Yala Safari Booking from Tissamaharama | Private Jeep Tours";
-    description = "Book your private Yala National Park safari jeep tour. Experienced trackers, comfortable 4x4 jeeps, and leopard spotting.";
+    title = "Yala Safari Booking | Jeep Safaris with Yala Park Safari";
+    description = "Book a full day, half day or shared Yala National Park jeep safari with our friend company Yala Park Safari, plus a private LKTaxi transfer to Yala.";
   } else if (path === "/private-driver-sri-lanka") {
     const usd = Math.round(lowestDayRate / USD_TO_LKR);
     title = `Private Driver Sri Lanka – From US$${usd}/Day, All-Inclusive | LKTaxi`;

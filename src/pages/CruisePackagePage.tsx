@@ -333,7 +333,7 @@ const CruisePackagePage = () => {
                   className="w-full sm:w-auto min-h-[48px] px-6 rounded-xl border-primary/50 bg-transparent text-secondary-foreground hover:bg-primary hover:text-primary-foreground font-semibold"
                 >
                   <Link to="/yala-safari">
-                    <span>More About LKTaxi Yala Safaris</span>
+                    <span>More About Yala Safaris</span>
                     <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                   </Link>
                 </Button>
