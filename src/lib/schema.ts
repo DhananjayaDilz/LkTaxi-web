@@ -135,11 +135,12 @@ function pageNodes(path: string, seo: ReturnType<typeof getPageSEO>): Node[] {
     return [{
       "@type": "Service",
       "@id": `${seo.canonical}#service`,
-      name: "Private Yala National Park Safari",
+      name: "Yala National Park Jeep Safari",
       serviceType: "Wildlife safari",
       description: seo.description,
       url: seo.canonical,
-      provider,
+      // Safaris are run by our friend company; LKTaxi provides the transfers to Yala.
+      provider: { "@type": "Organization", name: "Yala Park Safari", url: "https://yalaparksafari.com/" },
       areaServed: { "@type": "Place", name: "Yala National Park", sameAs: "https://en.wikipedia.org/wiki/Yala_National_Park" },
     }];
   }

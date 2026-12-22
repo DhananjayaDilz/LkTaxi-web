@@ -24,8 +24,8 @@ const services = [
     title: "Yala Safari",
     link: "/yala-safari",
     image: "/yala-taxi.webp",
-    short: "Unforgettable wildlife adventure in Yala National Park. Private 4x4 Jeep Tours with expert local trackers from Tissamaharama.",
-    detail: "Choose from morning, afternoon, or full-day leopard safaris. Transparent pricing including jeep and park entrance fees.",
+    short: "Unforgettable wildlife adventure in Yala National Park with our friend company Yala Park Safari. 4x4 jeep safaris with expert local trackers.",
+    detail: "Choose from full day, half day or shared safaris, and let LKTaxi drive you to Yala and on to your next stop.",
   },
 ];
 
