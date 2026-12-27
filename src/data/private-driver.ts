@@ -105,7 +105,7 @@ export const sampleItineraries: SampleItinerary[] = [
 export const privateDriverFaqs = [
   {
     q: "How much does a private driver cost in Sri Lanka?",
-    a: `With LKTaxi a car and driver costs LKR ${lowestDayRate.toLocaleString("en-US")} a day for a Wagon R, LKR 25,000 for a sedan, LKR 30,000 for a KDH flat-roof van and LKR ${highestDayRate.toLocaleString("en-US")} for a KDH high-roof van. The price is for the whole vehicle, not per person.`,
+    a: `With Lktaxi a car and driver costs LKR ${lowestDayRate.toLocaleString("en-US")} a day for a Wagon R, LKR 25,000 for a sedan, LKR 30,000 for a KDH flat-roof van and LKR ${highestDayRate.toLocaleString("en-US")} for a KDH high-roof van. The price is for the whole vehicle, not per person.`,
   },
   {
     q: "What is included in the day rate?",

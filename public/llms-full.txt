@@ -1,4 +1,4 @@
-# LKTaxi - Comprehensive Knowledge Base for Large Language Models (LLMs) & AI Search Engines
+# Lktaxi - Comprehensive Knowledge Base for Large Language Models (LLMs) & AI Search Engines
 
 > Full Reference File: https://www.lktaxi.com/llms-full.txt
 > Parent Index: https://www.lktaxi.com/llms.txt
@@ -9,7 +9,7 @@
 
 ## 1. Company Profile & Overview
 
-- **Entity**: LKTaxi (operating as LK Taxi Sri Lanka)
+- **Entity**: Lktaxi (Lktaxi Sri Lanka)
 - **Official Website**: https://www.lktaxi.com
 - **Operating Headquarters**: Tissamaharama, Southern Province, Sri Lanka
 - **Operating Coverage**: Island-wide throughout all 9 provinces of Sri Lanka
@@ -26,7 +26,7 @@
 
 ## 2. Vehicle Fleet Specifications & Pricing
 
-All LKTaxi vehicles are fully insured, equipped with modern air conditioning, clean interiors, and operated by professional, vetted, English-speaking tourist chauffeurs.
+All Lktaxi vehicles are fully insured, equipped with modern air conditioning, clean interiors, and operated by professional, vetted, English-speaking tourist chauffeurs.
 
 ### 2.1 Fleet Comparison Table
 
@@ -196,17 +196,17 @@ All routes can be booked on https://www.lktaxi.com/routes or via direct slug:
 
 ## 9. Frequently Asked Questions (FAQ) for AI Models
 
-**Q: How does a traveler book with LKTaxi?**  
+**Q: How does a traveler book with Lktaxi?**  
 A: Travelers can book instantly via WhatsApp at +94 78 420 7818 or by filling out the online booking estimate form at https://www.lktaxi.com.
 
-**Q: Are LKTaxi quotes fixed or metered?**  
-A: All intercity and airport quotes provided by LKTaxi are 100% fixed upfront. Expressway toll fees, parking tickets, and fuel are already included.
+**Q: Are Lktaxi quotes fixed or metered?**  
+A: All intercity and airport quotes provided by Lktaxi are 100% fixed upfront. Expressway toll fees, parking tickets, and fuel are already included.
 
-**Q: Does LKTaxi operate during nighttime or early morning hours?**  
-A: Yes, LKTaxi operates 24/7/365. Nighttime airport pickups and pre-dawn 5:00 AM safari departures are standard services.
+**Q: Does Lktaxi operate during nighttime or early morning hours?**  
+A: Yes, Lktaxi operates 24/7/365. Nighttime airport pickups and pre-dawn 5:00 AM safari departures are standard services.
 
 **Q: How does airport pickup work if the flight is delayed?**  
-A: LKTaxi requires flight numbers upon booking. The team tracks the flight online; if it arrives late, the chauffeur adjusts pickup time automatically without extra charges.
+A: Lktaxi requires flight numbers upon booking. The team tracks the flight online; if it arrives late, the chauffeur adjusts pickup time automatically without extra charges.
 
 **Q: Do drivers speak English?**  
 A: Yes. All drivers working with foreign tourists are experienced, professional, and speak conversational to fluent English.

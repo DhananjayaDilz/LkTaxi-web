@@ -41,7 +41,7 @@ const LocationPage = () => {
         <section className="container py-16">
           <h2 className="text-3xl font-bold mb-6 text-center">About {name} Taxi Service</h2>
           <div className="prose prose-lg max-w-4xl mx-auto dark:prose-invert">
-            <p>{content?.intro || `Looking for a reliable taxi in ${name}? LKTaxi offers the best private transport solutions for tourists and locals alike. Our ${name} taxi service provides 24/7 support with experienced drivers who know the area perfectly.`}</p>
+            <p>{content?.intro || `Looking for a reliable taxi in ${name}? Lktaxi offers the best private transport solutions for tourists and locals alike. Our ${name} taxi service provides 24/7 support with experienced drivers who know the area perfectly.`}</p>
 
             {content?.highlights && (
               <>

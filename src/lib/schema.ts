@@ -39,8 +39,8 @@ const businessSummary: Node = (() => {
 const website: Node = {
   "@type": "WebSite",
   "@id": WEBSITE_ID,
-  name: "LKTaxi",
-  alternateName: "LK Taxi Sri Lanka",
+  name: "Lktaxi",
+  alternateName: "Lktaxi Sri Lanka",
   url: `${SITE_URL}/`,
   publisher: provider,
   inLanguage: "en",
@@ -52,7 +52,7 @@ const faqPage = (id: string, faqs: { q: string; a: string }[]): Node => ({
   mainEntity: faqs.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 });
 
-const stripBrand = (title: string) => title.replace(/\s*[|–-]\s*(From US\$\d+\s*\|\s*)?LKTaxi$/, "").replace(/\s*\|\s*Private Transfer$/, "").trim();
+const stripBrand = (title: string) => title.replace(/\s*[|–-]\s*(From US\$\d+\s*\|\s*)?Lktaxi$/, "").replace(/\s*\|\s*Private Transfer$/, "").trim();
 
 const SERVICE_PAGES: Record<string, string> = {
   "/airport-transfer": "Colombo Airport Transfers",
@@ -139,7 +139,7 @@ function pageNodes(path: string, seo: ReturnType<typeof getPageSEO>): Node[] {
       serviceType: "Wildlife safari",
       description: seo.description,
       url: seo.canonical,
-      // Safaris are run by our friend company; LKTaxi provides the transfers to Yala.
+      // Safaris are run by our friend company; Lktaxi provides the transfers to Yala.
       provider: { "@type": "Organization", name: "Yala Park Safari", url: "https://yalaparksafari.com/" },
       areaServed: { "@type": "Place", name: "Yala National Park", sameAs: "https://en.wikipedia.org/wiki/Yala_National_Park" },
     }];

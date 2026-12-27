@@ -321,7 +321,7 @@ export function VehicleGalleryModal({
                 <img
                   key={currentPhoto.id}
                   src={currentPhoto.url}
-                  alt={currentPhoto.alt || `${vehicleData.displayName} - ${currentPhoto.title} | LKTaxi Sri Lanka`}
+                  alt={currentPhoto.alt || `${vehicleData.displayName} - ${currentPhoto.title} | Lktaxi Sri Lanka`}
                   onError={() =>
                     setImgErrorMap((prev) => ({ ...prev, [currentPhoto.id]: true }))
                   }

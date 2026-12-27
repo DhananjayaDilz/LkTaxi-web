@@ -13,7 +13,7 @@ const YalaSafari = () => {
       <main>
         <HeroSection 
           title="Yala Safari Booking with Yala Park Safari"
-          subtitle="Jeep safaris in Yala National Park with our friend company Yala Park Safari, and a private LKTaxi ride to get you there."
+          subtitle="Jeep safaris in Yala National Park with our friend company Yala Park Safari, and a private Lktaxi ride to get you there."
         />
         <SafariSection />
         <section className="container py-16 prose prose-lg dark:prose-invert max-w-4xl mx-auto">
@@ -23,10 +23,10 @@ const YalaSafari = () => {
             <a href="https://yalaparksafari.com/" target="_blank" rel="noopener" className="text-primary font-semibold hover:underline">Yala Park Safari</a>{" "}
             so you can book the safari and the journey to Yala from people who work together.
           </p>
-          <h3>How LKTaxi and Yala Park Safari work together</h3>
+          <h3>How Lktaxi and Yala Park Safari work together</h3>
           <ul>
             <li><strong>Yala Park Safari runs your safari:</strong> full day, half day and shared jeep safaris in private 4x4 jeeps with experienced trackers. Book and check prices on <a href="https://yalaparksafari.com/" target="_blank" rel="noopener">yalaparksafari.com</a>.</li>
-            <li><strong>LKTaxi gets you to Yala:</strong> private transfers to Tissamaharama and Yala from <Link to="/taxi/airport-to-yala">Colombo Airport</Link>, <Link to="/taxi/ella-to-yala">Ella</Link>, <Link to="/taxi/mirissa-to-yala">Mirissa</Link>, <Link to="/taxi/galle-to-yala">Galle</Link> and <Link to="/taxi/udawalawe-to-yala">Udawalawe</Link>, and on to your next stop after the safari.</li>
+            <li><strong>Lktaxi gets you to Yala:</strong> private transfers to Tissamaharama and Yala from <Link to="/taxi/airport-to-yala">Colombo Airport</Link>, <Link to="/taxi/ella-to-yala">Ella</Link>, <Link to="/taxi/mirissa-to-yala">Mirissa</Link>, <Link to="/taxi/galle-to-yala">Galle</Link> and <Link to="/taxi/udawalawe-to-yala">Udawalawe</Link>, and on to your next stop after the safari.</li>
           </ul>
           <h3>Choosing a safari time</h3>
           <ul>

@@ -51,12 +51,12 @@ const clientPhotos = [
     title: "Happy Guests Exploring",
     subtitle: "Unforgettable Sri Lanka Tour",
     tag: "Sigiriya Trip",
-    alt: "Happy tourist couple taking a private taxi in Sri Lanka with LkTaxi",
+    alt: "Happy tourist couple taking a private taxi in Sri Lanka with Lktaxi",
   },
   {
     src: "/family-sri-lanka-airport-transfer-review.webp",
     title: "Safe & Comfortable Drives",
-    subtitle: "Relaxing Journey with LKTaxi",
+    subtitle: "Relaxing Journey with Lktaxi",
     tag: "Airport Transfer",
     alt: "Family arriving for their Colombo airport taxi transfer",
   },
@@ -93,7 +93,7 @@ const ReviewsSection = () => {
         </div>
         <h2 className="section-title mb-4">What Our <span className="text-primary">Guests</span> Say &amp; Share</h2>
         <p className="section-subtitle max-w-2xl mx-auto">
-          Real experiences and joyous moments captured by travelers who chose LKTaxi to explore the wonders of Sri Lanka
+          Real experiences and joyous moments captured by travelers who chose Lktaxi to explore the wonders of Sri Lanka
         </p>
       </div>
 

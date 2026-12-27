@@ -128,7 +128,7 @@ const HeroSection = ({ title, subtitle }: HeroSectionProps) => {
             </div>
           )}
           <p className="max-w-xl text-sm sm:text-base lg:text-lg text-secondary-foreground/70">
-            {subtitle || "Travel from Colombo Airport to your hotel, plan a private tour, or arrange a transfer between destinations. Get a fare estimate and confirm your trip with LKTaxi on WhatsApp."}
+            {subtitle || "Travel from Colombo Airport to your hotel, plan a private tour, or arrange a transfer between destinations. Get a fare estimate and confirm your trip with Lktaxi on WhatsApp."}
           </p>
           {!title && <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="inline-block mt-4 text-primary underline underline-offset-4">Read traveler reviews on Google</a>}
         </div>
@@ -181,7 +181,7 @@ function CustomRideForm() {
   const [message, setMessage] = useState("");
 
   const handleSend = () => {
-    const msg = `🚕 *Custom Ride Request - LKTaxi*\n\n👤 Name: ${name}\n📍 Pickup: ${pickup}\n📍 Destination: ${destination}\n🚗 Vehicle: ${vehicle}\n💬 Message: ${message}`;
+    const msg = `🚕 *Custom Ride Request - Lktaxi*\n\n👤 Name: ${name}\n📍 Pickup: ${pickup}\n📍 Destination: ${destination}\n🚗 Vehicle: ${vehicle}\n💬 Message: ${message}`;
     trackContact("whatsapp", "HeroSection_CustomRide");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -219,7 +219,7 @@ function BookTourForm() {
   const totalPrice = pricePerDay ? pricePerDay * days : null;
 
   const handleBook = () => {
-    const msg = `🗺️ *Book Tour - LKTaxi*\n\n📅 Start: ${formatLongDate(startDate)}\n📅 End: ${formatLongDate(endDate)}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
+    const msg = `🗺️ *Book Tour - Lktaxi*\n\n📅 Start: ${formatLongDate(startDate)}\n📅 End: ${formatLongDate(endDate)}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
     trackContact("whatsapp", "HeroSection_BookTour");
     window.open(generateWhatsAppURL(msg), "_blank");
   };

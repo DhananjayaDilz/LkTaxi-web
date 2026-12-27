@@ -42,7 +42,7 @@ async function submitIndexNow() {
   const urls = await getUrls();
 
   console.log('='.repeat(60));
-  console.log('IndexNow Submission — LKTaxi SEO');
+  console.log('IndexNow Submission — Lktaxi SEO');
   console.log('='.repeat(60));
   console.log(`Host:        ${HOST}`);
   console.log(`Key:         ${KEY}`);

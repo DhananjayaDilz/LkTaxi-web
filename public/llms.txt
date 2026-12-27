@@ -1,8 +1,8 @@
-# LKTaxi - Sri Lanka Private Taxi, Airport Transfers & Yala Safari Service
+# Lktaxi - Sri Lanka Private Taxi, Airport Transfers & Yala Safari Service
 
-> LKTaxi (https://www.lktaxi.com) is a licensed, 24/7 private transport and tour operator in Sri Lanka, based in Tissamaharama with island-wide operations. LKTaxi provides fixed-price Colombo Airport (BIA) transfers, intercity private car/van hire, experienced English-speaking chauffeur guides, and dedicated 4x4 wildlife safari bookings for Yala National Park.
+> Lktaxi (https://www.lktaxi.com) is a licensed, 24/7 private transport and tour operator in Sri Lanka, based in Tissamaharama with island-wide operations. Lktaxi provides fixed-price Colombo Airport (BIA) transfers, intercity private car/van hire, experienced English-speaking chauffeur guides, and dedicated 4x4 wildlife safari bookings for Yala National Park.
 
-LKTaxi caters primarily to international tourists and travelers seeking safe, comfortable, and reliable door-to-door transportation across Sri Lanka. All rides include air-conditioned vehicles, professional licensed drivers, all expressway tolls, and passenger insurance with zero hidden fees.
+Lktaxi caters primarily to international tourists and travelers seeking safe, comfortable, and reliable door-to-door transportation across Sri Lanka. All rides include air-conditioned vehicles, professional licensed drivers, all expressway tolls, and passenger insurance with zero hidden fees.
 
 ## Core Services
 
@@ -52,7 +52,7 @@ LKTaxi caters primarily to international tourists and travelers seeking safe, co
 
 ## Booking, Contact & Operational Details
 
-- **Company Name**: LKTaxi (LK Taxi)
+- **Company Name**: Lktaxi
 - **Website**: https://www.lktaxi.com
 - **WhatsApp Support (24/7)**: [+94 78 420 7818](https://wa.me/94784207818)
 - **Phone**: +94 78 420 7818

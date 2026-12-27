@@ -18,7 +18,7 @@ export interface LocationContent {
 export const locationContent: Partial<Record<Location, LocationContent>> = {
   colombo: {
     intro:
-      "Colombo is Sri Lanka's commercial capital and the gateway for most visitors arriving by air. From the vibrant Pettah Market to the serene Gangaramaya Temple and the modern Colombo Lotus Tower, the city blends colonial heritage with contemporary energy. LKTaxi provides comfortable private transfers across Colombo — whether you need to reach your hotel from Bandaranaike International Airport, travel between the Fort and Mount Lavinia, or head out to Negombo, Kandy, or the southern coast.",
+      "Colombo is Sri Lanka's commercial capital and the gateway for most visitors arriving by air. From the vibrant Pettah Market to the serene Gangaramaya Temple and the modern Colombo Lotus Tower, the city blends colonial heritage with contemporary energy. Lktaxi provides comfortable private transfers across Colombo — whether you need to reach your hotel from Bandaranaike International Airport, travel between the Fort and Mount Lavinia, or head out to Negombo, Kandy, or the southern coast.",
     highlights: [
       `Airport to Colombo city center: ~45-60 min, ${formatFareRange("airport-to-colombo")}`,
       "Popular stops: Gangaramaya Temple, Galle Face Green, Colombo Lotus Tower",
@@ -30,12 +30,12 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     nearbyAttractions: ["Negombo Beach", "Kelaniya Temple", "Mount Lavinia Beach", "Beira Lake"],
     faqs: [
       { q: "How long is the taxi ride from Colombo Airport to the city?", a: "The drive from Bandaranaike International Airport (CMB) to central Colombo takes approximately 45-60 minutes depending on traffic. During off-peak hours it can be as fast as 35 minutes." },
-      { q: "Can I book a taxi from Colombo to Ella?", a: "Yes. The Colombo to Ella route takes about 6-7 hours via the Southern Expressway. LKTaxi provides comfortable sedans and vans with experienced drivers who know the scenic stops along the way." },
+      { q: "Can I book a taxi from Colombo to Ella?", a: "Yes. The Colombo to Ella route takes about 6-7 hours via the Southern Expressway. Lktaxi provides comfortable sedans and vans with experienced drivers who know the scenic stops along the way." },
     ],
   },
   ella: {
     intro:
-      "Ella is a small hill-country town in Sri Lanka's central highlands, famous for the Nine Arch Bridge, Ella Rock, and Little Adam's Peak. Surrounded by rolling tea plantations and misty valleys, Ella is a must-visit for hikers, train enthusiasts, and anyone seeking cooler mountain air. LKTaxi connects Ella to Colombo, Kandy, Nuwara Eliya, Yala, and other major destinations with reliable private transfers.",
+      "Ella is a small hill-country town in Sri Lanka's central highlands, famous for the Nine Arch Bridge, Ella Rock, and Little Adam's Peak. Surrounded by rolling tea plantations and misty valleys, Ella is a must-visit for hikers, train enthusiasts, and anyone seeking cooler mountain air. Lktaxi connects Ella to Colombo, Kandy, Nuwara Eliya, Yala, and other major destinations with reliable private transfers.",
     highlights: [
       `Colombo to Ella: ~6-7 hours, from ${formatStartingFare("colombo-to-ella")}`,
       "Must-see: Nine Arch Bridge, Ella Rock, Ravana Falls",
@@ -47,9 +47,9 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     nearbyAttractions: ["Ravana Falls", "Dowa Rock Temple", "Demodara Nine Arch Bridge", "Lipton's Seat"],
     faqs: [
       { q: "What is the best way to get from Colombo to Ella?", a: "A private taxi is the most comfortable option — 6-7 hours door to door with flexible stops. The alternative is the scenic train via Kandy and Nuwara Eliya (8-10 hours with transfers)." },
-      { q: "How far is Ella from Yala National Park?", a: "Ella to Yala (Tissamaharama) is approximately 130 km and takes about 3 hours by private taxi. LKTaxi can arrange your transfer and safari booking together." },
+      { q: "How far is Ella from Yala National Park?", a: "Ella to Yala (Tissamaharama) is approximately 130 km and takes about 3 hours by private taxi. Lktaxi can arrange your transfer and safari booking together." },
       { q: "How difficult is the Ella Rock hike?", a: "Ella Rock is a moderate hike — 3-5 hours round trip with some steep sections. Reasonable fitness is needed, but it's not technically difficult. A guide helps with the confusing trail." },
-      { q: "Can LKTaxi arrange a guide for Ella Rock?", a: "We can recommend trusted local guides in Ella and arrange your transfer to and from the trailhead. Contact us on WhatsApp for arrangements." },
+      { q: "Can Lktaxi arrange a guide for Ella Rock?", a: "We can recommend trusted local guides in Ella and arrange your transfer to and from the trailhead. Contact us on WhatsApp for arrangements." },
       { q: "How hard is Little Adam's Peak?", a: "Very easy. It's a gentle 45-60 minute walk suitable for children and elderly visitors. The path is well-maintained with steps in the steeper sections." },
       { q: "What can I see from Little Adam's Peak?", a: "You get a full 360-degree panorama of Ella Gap, the surrounding tea plantations, Ella Rock, and on clear days you can see all the way to the southern coast." },
     ],
@@ -58,7 +58,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
         id: "ella-rock",
         heading: "Hiking Ella Rock",
         paragraphs: [
-          "Ella Rock is a popular hiking destination in Sri Lanka's hill country, rising to 1,041 metres above sea level. The 4-6 km trail passes through tea plantations and forest, rewarding hikers with breathtaking panoramic views of Ella Gap, the southern plains, and surrounding mountains. LKTaxi can arrange your transfer to the trailhead and pick you up after your hike.",
+          "Ella Rock is a popular hiking destination in Sri Lanka's hill country, rising to 1,041 metres above sea level. The 4-6 km trail passes through tea plantations and forest, rewarding hikers with breathtaking panoramic views of Ella Gap, the southern plains, and surrounding mountains. Lktaxi can arrange your transfer to the trailhead and pick you up after your hike.",
           "Start early to catch the sunrise from the summit and avoid the midday heat. Bring water, snacks, and sunscreen. A local guide is recommended as the trail can be confusing.",
         ],
         facts: [
@@ -86,7 +86,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   kandy: {
     intro:
-      "Kandy is Sri Lanka's cultural capital, home to the sacred Temple of the Tooth Relic and surrounded by lush hills and the picturesque Kandy Lake. The city hosts the famous Esala Perahera festival every August. LKTaxi offers private transfers to Kandy from the airport, Colombo, Sigiriya, Ella, and other key destinations. Our drivers can include stops at the Pinnawala Elephant Orphanage or the Royal Botanical Gardens in Peradeniya.",
+      "Kandy is Sri Lanka's cultural capital, home to the sacred Temple of the Tooth Relic and surrounded by lush hills and the picturesque Kandy Lake. The city hosts the famous Esala Perahera festival every August. Lktaxi offers private transfers to Kandy from the airport, Colombo, Sigiriya, Ella, and other key destinations. Our drivers can include stops at the Pinnawala Elephant Orphanage or the Royal Botanical Gardens in Peradeniya.",
     highlights: [
       `Airport to Kandy: ~3.5-4 hours, from ${formatStartingFare("airport-to-kandy")}`,
       "Must-see: Temple of the Tooth, Royal Botanical Gardens, Kandy Lake",
@@ -103,7 +103,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   airport: {
     intro:
-      "Bandaranaike International Airport (CMB) in Katunayake is Sri Lanka's main international gateway. Whether you are arriving or departing, LKTaxi provides reliable airport pickup and drop-off services to any destination in Sri Lanka. We monitor your flight in real time and meet you at the arrivals hall with a name board — no waiting, no hassle.",
+      "Bandaranaike International Airport (CMB) in Katunayake is Sri Lanka's main international gateway. Whether you are arriving or departing, Lktaxi provides reliable airport pickup and drop-off services to any destination in Sri Lanka. We monitor your flight in real time and meet you at the arrivals hall with a name board — no waiting, no hassle.",
     highlights: [
       "Airport to Negombo: ~20-25 min (minimum fare, confirmed on WhatsApp)",
       `Airport to Colombo: ~45-60 min, ${formatFareRange("airport-to-colombo")}`,
@@ -120,7 +120,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   sigiriya: {
     intro:
-      "Sigiriya Rock Fortress — the ancient Lion Rock — is Sri Lanka's most iconic UNESCO World Heritage Site. Rising 180 metres above the central plains, this 5th-century palace features stunning frescoes, the Mirror Wall, and panoramic views from the summit. LKTaxi provides private transfers to Sigiriya from Colombo, the airport, Kandy, Dambulla, and other destinations.",
+      "Sigiriya Rock Fortress — the ancient Lion Rock — is Sri Lanka's most iconic UNESCO World Heritage Site. Rising 180 metres above the central plains, this 5th-century palace features stunning frescoes, the Mirror Wall, and panoramic views from the summit. Lktaxi provides private transfers to Sigiriya from Colombo, the airport, Kandy, Dambulla, and other destinations.",
     highlights: [
       `Colombo Airport to Sigiriya: ~3.5-4 hours, from ${formatStartingFare("airport-to-sigiriya")}`,
       "Must-see: Lion Gate, Frescoes, Water Gardens, Summit Ruins",
@@ -131,13 +131,13 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
       "Arrive early to avoid the midday heat and crowds. The climb is about 1,200 steps and takes 1.5-2 hours at a comfortable pace.",
     nearbyAttractions: ["Dambulla Cave Temple", "Pidurangala Rock", "Minneriya National Park", "Polonnaruwa Ancient City"],
     faqs: [
-      { q: "How do I get to Sigiriya from Colombo?", a: "A private taxi from Colombo to Sigiriya takes 4-5 hours. LKTaxi can arrange a day trip or multi-day Cultural Triangle tour including Sigiriya, Dambulla, and Polonnaruwa." },
+      { q: "How do I get to Sigiriya from Colombo?", a: "A private taxi from Colombo to Sigiriya takes 4-5 hours. Lktaxi can arrange a day trip or multi-day Cultural Triangle tour including Sigiriya, Dambulla, and Polonnaruwa." },
       { q: "Can I visit Sigiriya and Dambulla in one day?", a: "Yes. Dambulla Cave Temple is only 20 minutes from Sigiriya. Most travelers visit Sigiriya in the morning and Dambulla in the afternoon." },
     ],
   },
   galle: {
     intro:
-      "Galle is a coastal city in southern Sri Lanka, famous for the historic Galle Fort — a UNESCO World Heritage Site built by the Portuguese and fortified by the Dutch. Inside the fort walls you will find boutique shops, art galleries, cafes, and colonial architecture. LKTaxi provides private transfers to Galle from Colombo, the airport, Mirissa, Unawatuna, and other destinations along the southern coast.",
+      "Galle is a coastal city in southern Sri Lanka, famous for the historic Galle Fort — a UNESCO World Heritage Site built by the Portuguese and fortified by the Dutch. Inside the fort walls you will find boutique shops, art galleries, cafes, and colonial architecture. Lktaxi provides private transfers to Galle from Colombo, the airport, Mirissa, Unawatuna, and other destinations along the southern coast.",
     highlights: [
       "Colombo to Galle: ~2-2.5 hours via Southern Expressway",
       "Must-see: Galle Fort, Lighthouse, Flag Rock, Maritime Museum",
@@ -154,7 +154,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   mirissa: {
     intro:
-      "Mirissa is a tropical beach town on Sri Lanka's southern coast, beloved by surfers, sunbathers, and whale-watching enthusiasts. Between November and April, blue whales and dolphins can be spotted just offshore. LKTaxi connects Mirissa to Colombo Airport, Galle, Ella, Yala, and other popular destinations with comfortable private transfers.",
+      "Mirissa is a tropical beach town on Sri Lanka's southern coast, beloved by surfers, sunbathers, and whale-watching enthusiasts. Between November and April, blue whales and dolphins can be spotted just offshore. Lktaxi connects Mirissa to Colombo Airport, Galle, Ella, Yala, and other popular destinations with comfortable private transfers.",
     highlights: [
       "Airport to Mirissa: ~3-3.5 hours via Southern Expressway",
       "Best for: Whale watching (Nov-Apr), surfing, beach relaxation",
@@ -162,16 +162,16 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
       "Popular with backpackers and honeymooners alike",
     ],
     travelTip:
-      "Whale-watching boats depart at 6:30 AM — book your hotel in Mirissa the night before. LKTaxi can arrange your airport-to-Mirissa transfer to arrive the previous evening.",
+      "Whale-watching boats depart at 6:30 AM — book your hotel in Mirissa the night before. Lktaxi can arrange your airport-to-Mirissa transfer to arrive the previous evening.",
     nearbyAttractions: ["Coconut Tree Hill", "Parrot Rock", "Weligama Bay", "Stilt Fishermen"],
     faqs: [
-      { q: "How do I get to Mirissa from the airport?", a: "A private taxi from Colombo Airport to Mirissa takes approximately 3-3.5 hours via the Southern Expressway. LKTaxi provides door-to-door service to your hotel." },
+      { q: "How do I get to Mirissa from the airport?", a: "A private taxi from Colombo Airport to Mirissa takes approximately 3-3.5 hours via the Southern Expressway. Lktaxi provides door-to-door service to your hotel." },
       { q: "When is the best time for whale watching in Mirissa?", a: "The whale-watching season runs from November to April, with peak sightings in February and March. Blue whales and spinner dolphins are commonly seen." },
     ],
   },
   negombo: {
     intro:
-      "Negombo is the closest beach town to Bandaranaike International Airport, making it a popular first or last stop for travelers. Known for its long sandy beach, vibrant fish market, and Dutch colonial canal system, Negombo offers a relaxed introduction to Sri Lanka. LKTaxi provides quick airport transfers and connections to Colombo, Kandy, and Sigiriya.",
+      "Negombo is the closest beach town to Bandaranaike International Airport, making it a popular first or last stop for travelers. Known for its long sandy beach, vibrant fish market, and Dutch colonial canal system, Negombo offers a relaxed introduction to Sri Lanka. Lktaxi provides quick airport transfers and connections to Colombo, Kandy, and Sigiriya.",
     highlights: [
       "Airport to Negombo: ~20-25 minutes (minimum fare, confirmed on WhatsApp)",
       "Best for: First-night stay after a long flight",
@@ -188,7 +188,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   "nuwara-eliya": {
     intro:
-      "Nuwara Eliya — known as 'Little England' — sits at 1,868 metres in Sri Lanka's central highlands. Surrounded by tea plantations, waterfalls, and cool misty air, it is a refreshing escape from the tropical heat. LKTaxi provides private transfers to Nuwara Eliya from Kandy, Ella, Colombo, and the airport.",
+      "Nuwara Eliya — known as 'Little England' — sits at 1,868 metres in Sri Lanka's central highlands. Surrounded by tea plantations, waterfalls, and cool misty air, it is a refreshing escape from the tropical heat. Lktaxi provides private transfers to Nuwara Eliya from Kandy, Ella, Colombo, and the airport.",
     highlights: [
       "Kandy to Nuwara Eliya: ~2.5-3 hours through tea country",
       "Must-see: Gregory Lake, Horton Plains, Pedro Tea Factory",
@@ -199,13 +199,13 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
       "Nuwara Eliya gets cold at night — temperatures can drop to 10°C. Pack warm layers even if you are arriving from a beach destination.",
     nearbyAttractions: ["Horton Plains & World's End", "Gregory Lake", "Pedro Tea Estate", "Seetha Amman Temple"],
     faqs: [
-      { q: "How do I get to Nuwara Eliya?", a: "The most scenic route is by private taxi from Kandy (2.5-3 hours) through rolling tea plantations. LKTaxi can include a stop at a working tea factory along the way." },
+      { q: "How do I get to Nuwara Eliya?", a: "The most scenic route is by private taxi from Kandy (2.5-3 hours) through rolling tea plantations. Lktaxi can include a stop at a working tea factory along the way." },
       { q: "Is Nuwara Eliya cold?", a: "Yes, compared to the rest of Sri Lanka. Daytime temperatures range from 15-20°C and nights can drop to 10°C. Bring warm clothing." },
     ],
   },
   yala: {
     intro:
-      "Yala National Park is Sri Lanka's premier wildlife destination, famous for having the highest density of leopards per square kilometre in the world. Located in the southeast near Tissamaharama, Yala also hosts elephants, sloth bears, crocodiles, and over 215 bird species. LKTaxi arranges private transfers to Yala and can connect you with trusted safari jeep operators.",
+      "Yala National Park is Sri Lanka's premier wildlife destination, famous for having the highest density of leopards per square kilometre in the world. Located in the southeast near Tissamaharama, Yala also hosts elephants, sloth bears, crocodiles, and over 215 bird species. Lktaxi arranges private transfers to Yala and can connect you with trusted safari jeep operators.",
     highlights: [
       `Colombo Airport to Yala: ~4-4.5 hours, from ${formatStartingFare("airport-to-yala")}`,
       "Peak leopard season: February-July (dry season)",
@@ -239,7 +239,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   anuradhapura: {
     intro:
-      "Anuradhapura is one of the ancient capitals of Sri Lanka and a UNESCO World Heritage Site. The city's Sacred City features massive dagobas (stupas), ancient monasteries, and the sacred Sri Maha Bodhi tree — said to be the oldest historically documented tree in the world. LKTaxi provides private transfers to Anuradhapura from Colombo, Sigiriya, Trincomalee, and other destinations.",
+      "Anuradhapura is one of the ancient capitals of Sri Lanka and a UNESCO World Heritage Site. The city's Sacred City features massive dagobas (stupas), ancient monasteries, and the sacred Sri Maha Bodhi tree — said to be the oldest historically documented tree in the world. Lktaxi provides private transfers to Anuradhapura from Colombo, Sigiriya, Trincomalee, and other destinations.",
     highlights: [
       "Colombo to Anuradhapura: ~4-5 hours",
       "Must-see: Sri Maha Bodhi, Ruwanwelisaya Dagoba, Jetavanaramaya",
@@ -256,7 +256,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   polonnaruwa: {
     intro:
-      "Polonnaruwa is the second ancient capital of Sri Lanka, a UNESCO World Heritage Site renowned for its well-preserved ruins from the 12th century. The ancient city features the famous Gal Vihara rock-carved Buddha statues, the Royal Palace of King Parakramabahu, and the beautifully preserved Quadrangle. LKTaxi provides transfers from Sigiriya, Dambulla, Kandy, and Colombo.",
+      "Polonnaruwa is the second ancient capital of Sri Lanka, a UNESCO World Heritage Site renowned for its well-preserved ruins from the 12th century. The ancient city features the famous Gal Vihara rock-carved Buddha statues, the Royal Palace of King Parakramabahu, and the beautifully preserved Quadrangle. Lktaxi provides transfers from Sigiriya, Dambulla, Kandy, and Colombo.",
     highlights: [
       "Sigiriya to Polonnaruwa: ~1.5-2 hours",
       "Must-see: Gal Vihara, Royal Palace, Vatadage, Parakrama Samudra",
@@ -267,13 +267,13 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
       "Rent a bicycle at the entrance to the ancient city — the ruins are spread over several kilometres and cycling is the best way to explore at your own pace.",
     nearbyAttractions: ["Parakrama Samudra (ancient reservoir)", "Medirigiriya Vatadage", "Minneriya National Park"],
     faqs: [
-      { q: "How do I get to Polonnaruwa?", a: "A private taxi from Sigiriya takes about 1.5-2 hours. From Colombo, the drive is approximately 5-6 hours. LKTaxi can include Polonnaruwa in a Cultural Triangle tour." },
+      { q: "How do I get to Polonnaruwa?", a: "A private taxi from Sigiriya takes about 1.5-2 hours. From Colombo, the drive is approximately 5-6 hours. Lktaxi can include Polonnaruwa in a Cultural Triangle tour." },
       { q: "Which is better, Anuradhapura or Polonnaruwa?", a: "Both are worth visiting but different. Polonnaruwa is more compact and the ruins are better preserved. Anuradhapura is larger and more sacred. If you have time, visit both." },
     ],
   },
   trincomalee: {
     intro:
-      "Trincomalee is a port city on Sri Lanka's northeast coast, known for its stunning natural harbour, pristine beaches, and excellent whale-watching opportunities. Pigeon Island is one of Sri Lanka's best snorkelling spots, and Nilaveli Beach is consistently rated among the finest in the country. LKTaxi connects Trincomalee to Sigiriya, Kandy, Colombo, and the Cultural Triangle.",
+      "Trincomalee is a port city on Sri Lanka's northeast coast, known for its stunning natural harbour, pristine beaches, and excellent whale-watching opportunities. Pigeon Island is one of Sri Lanka's best snorkelling spots, and Nilaveli Beach is consistently rated among the finest in the country. Lktaxi connects Trincomalee to Sigiriya, Kandy, Colombo, and the Cultural Triangle.",
     highlights: [
       "Sigiriya to Trincomalee: ~3-4 hours",
       "Best for: Beaches, snorkelling at Pigeon Island (May-Oct)",
@@ -285,12 +285,12 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     nearbyAttractions: ["Pigeon Island", "Nilaveli Beach", "Koneswaram Temple", "Fort Frederick"],
     faqs: [
       { q: "When is the best time to visit Trincomalee?", a: "May to October is ideal — dry weather, calm seas for swimming and snorkelling. The west and south coasts get monsoon rains during this period, making Trinco the perfect alternative." },
-      { q: "How far is Trincomalee from Sigiriya?", a: "Trincomalee is approximately 120 km from Sigiriya — about 3-4 hours by private taxi. LKTaxi can arrange this as part of a Cultural Triangle itinerary." },
+      { q: "How far is Trincomalee from Sigiriya?", a: "Trincomalee is approximately 120 km from Sigiriya — about 3-4 hours by private taxi. Lktaxi can arrange this as part of a Cultural Triangle itinerary." },
     ],
   },
   "arugam-bay": {
     intro:
-      "Arugam Bay is Sri Lanka's premier surfing destination, located on the southeast coast. Known for its world-class point break, laid-back vibe, and beautiful lagoons, it attracts surfers and beach lovers from around the world. LKTaxi provides transfers from Ella, Colombo, Yala, and Batticaloa to Arugam Bay.",
+      "Arugam Bay is Sri Lanka's premier surfing destination, located on the southeast coast. Known for its world-class point break, laid-back vibe, and beautiful lagoons, it attracts surfers and beach lovers from around the world. Lktaxi provides transfers from Ella, Colombo, Yala, and Batticaloa to Arugam Bay.",
     highlights: [
       "Ella to Arugam Bay: ~3-4 hours",
       "Best surfing season: April-October",
@@ -307,24 +307,24 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   tissamaharama: {
     intro:
-      "Tissamaharama (Tissa) is the gateway town to Yala National Park, located in Sri Lanka's deep south. It is home to the scenic Tissa Wewa lake and ancient Buddhist sites. Most travelers use Tissa as a base for early-morning Yala safaris. LKTaxi is based in Tissamaharama, making us the local experts for transfers and safari arrangements.",
+      "Tissamaharama (Tissa) is the gateway town to Yala National Park, located in Sri Lanka's deep south. It is home to the scenic Tissa Wewa lake and ancient Buddhist sites. Most travelers use Tissa as a base for early-morning Yala safaris. Lktaxi is based in Tissamaharama, making us the local experts for transfers and safari arrangements.",
     highlights: [
       "Ella to Tissa: ~3 hours",
-      "Safari jeep arrangements for Yala available through LKTaxi",
+      "Safari jeep arrangements for Yala available through Lktaxi",
       "Stay overnight in Tissa for 5:30 AM safari departures",
-      "LKTaxi headquarters — our drivers know every road in the region",
+      "Lktaxi headquarters — our drivers know every road in the region",
     ],
     travelTip:
-      "Book your Tissa hotel near the lake for a scenic stay. LKTaxi can pick you up from your hotel at 4:30-5:00 AM for your early-morning safari.",
+      "Book your Tissa hotel near the lake for a scenic stay. Lktaxi can pick you up from your hotel at 4:30-5:00 AM for your early-morning safari.",
     nearbyAttractions: ["Yala National Park", "Tissa Wewa Lake", "Kataragama Temple", "Kirinda Beach"],
     faqs: [
       { q: "Why should I stay in Tissamaharama?", a: "Tissa is the closest town to Yala National Park (20 min). Staying here allows you to be at the park gates by 5:30 AM for the best wildlife sightings." },
-      { q: "Is LKTaxi based in Tissamaharama?", a: "Yes. LKTaxi is headquartered in Tissamaharama, giving us unmatched local knowledge of the southern region, Yala safari routes, and the best local drivers." },
+      { q: "Is Lktaxi based in Tissamaharama?", a: "Yes. Lktaxi is headquartered in Tissamaharama, giving us unmatched local knowledge of the southern region, Yala safari routes, and the best local drivers." },
     ],
   },
   udawalawe: {
     intro:
-      "Udawalawe National Park is Sri Lanka's best destination for guaranteed elephant sightings. Unlike in other parks, elephants here roam in large herds across open grasslands, making them easy to spot year-round. The Elephant Transit Home — a rehabilitation centre for orphaned baby elephants — is another must-visit. LKTaxi provides transfers from Ella, Colombo, Yala, and other destinations.",
+      "Udawalawe National Park is Sri Lanka's best destination for guaranteed elephant sightings. Unlike in other parks, elephants here roam in large herds across open grasslands, making them easy to spot year-round. The Elephant Transit Home — a rehabilitation centre for orphaned baby elephants — is another must-visit. Lktaxi provides transfers from Ella, Colombo, Yala, and other destinations.",
     highlights: [
       "Colombo to Udawalawe: ~4-5 hours",
       "Elephant sightings virtually guaranteed year-round",
@@ -341,7 +341,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   weligama: {
     intro:
-      "Weligama is a charming coastal town on Sri Lanka's south coast, famous for its beginner-friendly surfing, stilt fishermen, and the beautiful Taprobane Island just offshore. Located between Galle and Mirissa, Weligama is a great base for exploring the southern coast. LKTaxi provides transfers from the airport, Colombo, Ella, and nearby beach towns.",
+      "Weligama is a charming coastal town on Sri Lanka's south coast, famous for its beginner-friendly surfing, stilt fishermen, and the beautiful Taprobane Island just offshore. Located between Galle and Mirissa, Weligama is a great base for exploring the southern coast. Lktaxi provides transfers from the airport, Colombo, Ella, and nearby beach towns.",
     highlights: [
       "Airport to Weligama: ~3 hours via Southern Expressway",
       "Best for: Learning to surf, stilt fishermen photography",
@@ -370,12 +370,12 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     nearbyAttractions: ["Jungle Beach", "Japanese Peace Pagoda", "Galle Fort", "Rumassala Hill"],
     faqs: [
       { q: "Is Unawatuna safe for swimming?", a: "Yes. Unawatuna Bay is protected by a natural coral reef, making the water calm and safe for swimming, especially compared to more exposed beaches." },
-      { q: "How do I get from Unawatuna to Mirissa?", a: "A private taxi from Unawatuna to Mirissa takes about 40-50 minutes along the scenic coastal road. LKTaxi can arrange this transfer with stops along the way." },
+      { q: "How do I get from Unawatuna to Mirissa?", a: "A private taxi from Unawatuna to Mirissa takes about 40-50 minutes along the scenic coastal road. Lktaxi can arrange this transfer with stops along the way." },
     ],
   },
   hikkaduwa: {
     intro:
-      "Hikkaduwa is a vibrant beach town on Sri Lanka's southwest coast, known for coral reefs, sea turtles, and lively nightlife. The Hikkaduwa Coral Sanctuary — viewable from a glass-bottom boat — is one of the island's best marine attractions. LKTaxi provides transfers from Colombo, the airport, Galle, and other coastal destinations.",
+      "Hikkaduwa is a vibrant beach town on Sri Lanka's southwest coast, known for coral reefs, sea turtles, and lively nightlife. The Hikkaduwa Coral Sanctuary — viewable from a glass-bottom boat — is one of the island's best marine attractions. Lktaxi provides transfers from Colombo, the airport, Galle, and other coastal destinations.",
     highlights: [
       "Colombo to Hikkaduwa: ~2 hours via Southern Expressway",
       "Coral Sanctuary with glass-bottom boat tours",
@@ -392,7 +392,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   bentota: {
     intro:
-      "Bentota is a luxury beach resort town on Sri Lanka's west coast, known for its golden beaches, water sports, and the Bentota River for boat safaris. The town offers a more upscale alternative to the backpacker-heavy southern beaches. LKTaxi provides transfers from Colombo, the airport, Galle, and other destinations.",
+      "Bentota is a luxury beach resort town on Sri Lanka's west coast, known for its golden beaches, water sports, and the Bentota River for boat safaris. The town offers a more upscale alternative to the backpacker-heavy southern beaches. Lktaxi provides transfers from Colombo, the airport, Galle, and other destinations.",
     highlights: [
       "Colombo to Bentota: ~1.5-2 hours via Southern Expressway",
       "Water sports: jet skiing, windsurfing, banana boat rides",
@@ -426,7 +426,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   hambantota: {
     intro:
-      "Hambantota is a coastal town in southern Sri Lanka, known for its proximity to Yala and Bundala National Parks. The Hambantota salt pans, the new Magampura Port, and the Hambantota Bird Sanctuary attract nature lovers. LKTaxi provides transfers to Hambantota from Colombo, Ella, Tangalle, and other destinations.",
+      "Hambantota is a coastal town in southern Sri Lanka, known for its proximity to Yala and Bundala National Parks. The Hambantota salt pans, the new Magampura Port, and the Hambantota Bird Sanctuary attract nature lovers. Lktaxi provides transfers to Hambantota from Colombo, Ella, Tangalle, and other destinations.",
     highlights: [
       "Colombo to Hambantota: ~4-5 hours",
       "Gateway to Bundala National Park (flamingos and migratory birds)",
@@ -443,7 +443,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   pasikudah: {
     intro:
-      "Pasikudah is an east-coast beach destination known for its shallow, turquoise waters and long stretch of soft sand. The bay's calm, shallow waters extend far from shore, making it one of the safest swimming beaches in Sri Lanka. Several luxury resorts line the coast. LKTaxi provides transfers from Trincomalee, Sigiriya, Colombo, and Batticaloa.",
+      "Pasikudah is an east-coast beach destination known for its shallow, turquoise waters and long stretch of soft sand. The bay's calm, shallow waters extend far from shore, making it one of the safest swimming beaches in Sri Lanka. Several luxury resorts line the coast. Lktaxi provides transfers from Trincomalee, Sigiriya, Colombo, and Batticaloa.",
     highlights: [
       "Colombo to Pasikudah: ~6-7 hours",
       "Extremely shallow, calm water ideal for children",
@@ -460,7 +460,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   batticaloa: {
     intro:
-      "Batticaloa is a historic city on Sri Lanka's east coast, known for its lagoon, colonial Dutch Fort, and the mysterious 'singing fish' phenomenon. Less touristy than the south coast, Batticaloa offers an authentic experience of eastern Sri Lankan culture. LKTaxi provides transfers from Trincomalee, Colombo, Pasikudah, and Arugam Bay.",
+      "Batticaloa is a historic city on Sri Lanka's east coast, known for its lagoon, colonial Dutch Fort, and the mysterious 'singing fish' phenomenon. Less touristy than the south coast, Batticaloa offers an authentic experience of eastern Sri Lankan culture. Lktaxi provides transfers from Trincomalee, Colombo, Pasikudah, and Arugam Bay.",
     highlights: [
       "Colombo to Batticaloa: ~6-7 hours",
       "Dutch Fort on an island in Batticaloa Lagoon",
@@ -477,7 +477,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   wilpattu: {
     intro:
-      "Wilpattu National Park is Sri Lanka's largest national park, located in the northwest of the island. Known for its unique natural lakes called 'villus', Wilpattu is less crowded than Yala but offers excellent chances of spotting leopards, sloth bears, and elephants in a more serene setting. LKTaxi provides transfers from Colombo, Anuradhapura, and Negombo.",
+      "Wilpattu National Park is Sri Lanka's largest national park, located in the northwest of the island. Known for its unique natural lakes called 'villus', Wilpattu is less crowded than Yala but offers excellent chances of spotting leopards, sloth bears, and elephants in a more serene setting. Lktaxi provides transfers from Colombo, Anuradhapura, and Negombo.",
     highlights: [
       "Colombo to Wilpattu: ~4 hours",
       "Less crowded alternative to Yala for leopard sightings",
@@ -489,12 +489,12 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     nearbyAttractions: ["Anuradhapura Ancient City", "Kalpitiya (dolphin watching)", "Puttalam Lagoon"],
     faqs: [
       { q: "Wilpattu vs Yala — which is better for leopards?", a: "Both parks have good leopard populations. Yala has higher density and easier sightings, but Wilpattu offers a much quieter, more private experience with fewer tourist jeeps." },
-      { q: "How do I get to Wilpattu?", a: "A private taxi from Colombo to Wilpattu takes about 4 hours. From Anuradhapura, it's about 1 hour. LKTaxi can arrange your transfer and safari booking together." },
+      { q: "How do I get to Wilpattu?", a: "A private taxi from Colombo to Wilpattu takes about 4 hours. From Anuradhapura, it's about 1 hour. Lktaxi can arrange your transfer and safari booking together." },
     ],
   },
   kitulgala: {
     intro:
-      "Kitulgala is Sri Lanka's adventure capital, famous for white-water rafting on the Kelani River. It's also the filming location of 'The Bridge on the River Kwai'. Surrounded by lush rainforest, Kitulgala offers rafting, canyoning, jungle trekking, and birdwatching. LKTaxi provides transfers from Colombo, Kandy, Nuwara Eliya, and other destinations.",
+      "Kitulgala is Sri Lanka's adventure capital, famous for white-water rafting on the Kelani River. It's also the filming location of 'The Bridge on the River Kwai'. Surrounded by lush rainforest, Kitulgala offers rafting, canyoning, jungle trekking, and birdwatching. Lktaxi provides transfers from Colombo, Kandy, Nuwara Eliya, and other destinations.",
     highlights: [
       "Colombo to Kitulgala: ~3 hours",
       "White-water rafting on Kelani River (Grade 2-3 rapids)",
@@ -506,12 +506,12 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
     nearbyAttractions: ["Kelani River", "Belilena Cave", "Makandawa Rainforest", "Roeberry Tea Estate"],
     faqs: [
       { q: "Is white-water rafting in Kitulgala safe?", a: "Yes. The rapids are Grade 2-3 (moderate) with professional guides. Life jackets and helmets are provided. It's suitable for beginners and non-swimmers." },
-      { q: "Can I visit Kitulgala on the way to Kandy?", a: "Yes. Kitulgala is between Colombo and Nuwara Eliya/Kandy. LKTaxi can include a rafting stop on your transfer." },
+      { q: "Can I visit Kitulgala on the way to Kandy?", a: "Yes. Kitulgala is between Colombo and Nuwara Eliya/Kandy. Lktaxi can include a rafting stop on your transfer." },
     ],
   },
   haputale: {
     intro:
-      "Haputale is a small hill station perched on a ridge in Sri Lanka's central highlands, offering breathtaking views of both the south coast and the hill country. Less touristy than Ella or Nuwara Eliya, Haputale is home to the famous Lipton's Seat viewpoint and the Dambatenne Tea Factory. LKTaxi provides transfers from Ella, Nuwara Eliya, Colombo, and other destinations.",
+      "Haputale is a small hill station perched on a ridge in Sri Lanka's central highlands, offering breathtaking views of both the south coast and the hill country. Less touristy than Ella or Nuwara Eliya, Haputale is home to the famous Lipton's Seat viewpoint and the Dambatenne Tea Factory. Lktaxi provides transfers from Ella, Nuwara Eliya, Colombo, and other destinations.",
     highlights: [
       "Ella to Haputale: ~45 minutes",
       "Lipton's Seat — panoramic viewpoint at 1,968 metres",
@@ -519,16 +519,16 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
       "Less crowded and more authentic than Ella or Nuwara Eliya",
     ],
     travelTip:
-      "Visit Lipton's Seat at dawn for the best views before the mist rolls in. The tuk-tuk ride up is part of the adventure, but your LKTaxi driver can take you to the starting point.",
+      "Visit Lipton's Seat at dawn for the best views before the mist rolls in. The tuk-tuk ride up is part of the adventure, but your Lktaxi driver can take you to the starting point.",
     nearbyAttractions: ["Lipton's Seat", "Dambatenne Tea Factory", "Adisham Bungalow", "Bambarakanda Falls"],
     faqs: [
       { q: "Is Haputale worth visiting?", a: "Yes, especially if you want a quieter alternative to Ella. Lipton's Seat offers one of the most spectacular panoramic views in Sri Lanka." },
-      { q: "How do I get to Lipton's Seat?", a: "LKTaxi can drive you to the Dambatenne Tea Factory. From there, it's a tuk-tuk or 7km hike to Lipton's Seat at the top of the ridge." },
+      { q: "How do I get to Lipton's Seat?", a: "Lktaxi can drive you to the Dambatenne Tea Factory. From there, it's a tuk-tuk or 7km hike to Lipton's Seat at the top of the ridge." },
     ],
   },
   bandarawela: {
     intro:
-      "Bandarawela is a peaceful hill-country town between Ella and Haputale, known for its cool climate, tea plantations, and colonial-era architecture. It's a quieter alternative to the more popular Ella, with excellent walking trails and a traditional market. LKTaxi provides transfers from Ella, Colombo, Kandy, and other destinations.",
+      "Bandarawela is a peaceful hill-country town between Ella and Haputale, known for its cool climate, tea plantations, and colonial-era architecture. It's a quieter alternative to the more popular Ella, with excellent walking trails and a traditional market. Lktaxi provides transfers from Ella, Colombo, Kandy, and other destinations.",
     highlights: [
       "Ella to Bandarawela: ~20 minutes",
       "Cool, comfortable climate year-round (18-25°C)",
@@ -545,7 +545,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   badulla: {
     intro:
-      "Badulla is the capital of Uva Province and the terminus of the famous Kandy-Ella scenic railway. The town is surrounded by mountains and waterfalls, including Dunhinda Falls — one of Sri Lanka's most beautiful. Less touristy than Ella, Badulla offers an authentic hill-country experience. LKTaxi provides transfers from Ella, Colombo, Kandy, and other destinations.",
+      "Badulla is the capital of Uva Province and the terminus of the famous Kandy-Ella scenic railway. The town is surrounded by mountains and waterfalls, including Dunhinda Falls — one of Sri Lanka's most beautiful. Less touristy than Ella, Badulla offers an authentic hill-country experience. Lktaxi provides transfers from Ella, Colombo, Kandy, and other destinations.",
     highlights: [
       "Ella to Badulla: ~30 minutes",
       "Dunhinda Falls — one of Sri Lanka's most spectacular waterfalls",
@@ -562,7 +562,7 @@ export const locationContent: Partial<Record<Location, LocationContent>> = {
   },
   kalutara: {
     intro:
-      "Kalutara is a coastal town south of Colombo, known for the iconic Kalutara Bodhiya — a massive white dagoba visible from the highway. The town sits where the Kalu Ganga river meets the sea, creating a scenic natural setting. LKTaxi provides transfers from Colombo, the airport, Bentota, and Galle.",
+      "Kalutara is a coastal town south of Colombo, known for the iconic Kalutara Bodhiya — a massive white dagoba visible from the highway. The town sits where the Kalu Ganga river meets the sea, creating a scenic natural setting. Lktaxi provides transfers from Colombo, the airport, Bentota, and Galle.",
     highlights: [
       "Colombo to Kalutara: ~1 hour via Southern Expressway",
       "Kalutara Bodhiya — landmark white dagoba",

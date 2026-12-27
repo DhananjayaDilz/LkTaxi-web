@@ -51,26 +51,26 @@ export function getPageSEO(pathname: string) {
   const route = popularRoutes.find(r => path === `/taxi/${getRouteSlug(r)}`);
   const location = locations.find(l => path === `/taxi/${l}`);
   const noindex = !publicPaths.includes(path);
-  let title = "Sri Lanka Private Taxi & Airport Transfers | LKTaxi";
-  let description = "Book a private taxi in Sri Lanka with LKTaxi. Colombo airport transfers, hotel transfers, private tours and Yala safaris. Request your quote on WhatsApp.";
+  let title = "Sri Lanka Private Taxi & Airport Transfers | Lktaxi";
+  let description = "Book a private taxi in Sri Lanka with Lktaxi. Colombo airport transfers, hotel transfers, private tours and Yala safaris. Request your quote on WhatsApp.";
   if (path === "/routes") {
-    title = "Sri Lanka Taxi Routes, Fares & Driving Times | LKTaxi";
+    title = "Sri Lanka Taxi Routes, Fares & Driving Times | Lktaxi";
     description = `Compare ${popularRoutes.length} private taxi routes and ${locations.length} destination guides in Sri Lanka, with distances, driving times and estimated fares. 24/7 WhatsApp booking.`;
   } else if (path === "/blogs") {
-    title = "Sri Lanka Travel Guides & Safari Tips | LKTaxi";
-    description = "Plan your Sri Lanka trip with LKTaxi's destination guides, Yala safari information and private transfer booking advice.";
+    title = "Sri Lanka Travel Guides & Safari Tips | Lktaxi";
+    description = "Plan your Sri Lanka trip with Lktaxi's destination guides, Yala safari information and private transfer booking advice.";
   } else if (path === "/airport-transfer") {
-    title = `Colombo Airport Taxi & Transfers – From US$${cheapestAirportFareUSD} | LKTaxi`;
+    title = `Colombo Airport Taxi & Transfers – From US$${cheapestAirportFareUSD} | Lktaxi`;
     description = firstThatFits(
       `Pre-booked taxi from Colombo Airport (CMB): driver waits in arrivals with your name, flight tracked, tolls and parking included. Kandy from ${formatStartingFare("airport-to-kandy")}.`,
       `Colombo Airport (CMB) taxi: driver meets you in arrivals, flight tracked, tolls and parking included. Kandy from ${formatStartingFare("airport-to-kandy")}.`,
     );
   } else if (path === "/yala-safari") {
     title = "Yala Safari Booking | Jeep Safaris with Yala Park Safari";
-    description = "Book a full day, half day or shared Yala National Park jeep safari with our friend company Yala Park Safari, plus a private LKTaxi transfer to Yala.";
+    description = "Book a full day, half day or shared Yala National Park jeep safari with our friend company Yala Park Safari, plus a private Lktaxi transfer to Yala.";
   } else if (path === "/private-driver-sri-lanka") {
     const usd = Math.round(lowestDayRate / USD_TO_LKR);
-    title = `Private Driver Sri Lanka – From US$${usd}/Day, All-Inclusive | LKTaxi`;
+    title = `Private Driver Sri Lanka – From US$${usd}/Day, All-Inclusive | Lktaxi`;
     description = `Car with an English-speaking driver in Sri Lanka from ${formatLKR(lowestDayRate)} (about US$${usd}) a day. Driver's food, stay, fuel and tolls included. No km limit.`;
   } else if (path === "/sri-lanka-tour-packages") {
     title = "Sri Lanka Tour Packages | Private Round Tours & Itineraries";
@@ -82,15 +82,15 @@ export function getPageSEO(pathname: string) {
     title = cruisePkg.seoTitle;
     description = cruisePkg.metaDescription;
   } else if (blog) {
-    title = blog.seoTitle || `${blog.title} | LKTaxi`;
+    title = blog.seoTitle || `${blog.title} | Lktaxi`;
     description = blog.metaDescription || blog.excerpt;
   } else if (route) {
     const { origin, dest } = getRouteNames(route);
     const fare = getRouteStartingFare(getRouteSlug(route));
     // A headline price only helps on real transfers; a US$3 hop would read as bait.
     title = fare && fare.usd >= 10
-      ? `${origin} to ${dest} Taxi – From US$${fare.usd} | LKTaxi`
-      : `${origin} to ${dest} Taxi | Private Transfer | LKTaxi`;
+      ? `${origin} to ${dest} Taxi – From US$${fare.usd} | Lktaxi`
+      : `${origin} to ${dest} Taxi | Private Transfer | Lktaxi`;
     description = fare
       ? firstThatFits(
           `Private taxi from ${origin} to ${dest}: ${fare.distance}, about ${fare.duration}. Cars and vans from ${formatLKR(fare.lkr)} (about US$${fare.usd}). Book on WhatsApp 24/7.`,
@@ -106,7 +106,7 @@ export function getPageSEO(pathname: string) {
       .map(r => getRouteNames(r)[r.from === location ? "dest" : "origin"])
       .filter((n, i, all) => all.indexOf(n) === i)
       .slice(0, 3);
-    title = `${placeName} Taxi & Private Transfers | LKTaxi`;
+    title = `${placeName} Taxi & Private Transfers | Lktaxi`;
     description = onward.length > 0
       ? firstThatFits(
           `Private taxi in ${placeName} and transfers to ${onward.join(", ")} and across Sri Lanka. Cars and vans with English-speaking drivers. Book on WhatsApp 24/7.`,
@@ -114,8 +114,8 @@ export function getPageSEO(pathname: string) {
         )
       : `${placeName} taxi: private transfers to Colombo Airport, the south coast and hill country. Cars and vans, English-speaking drivers, WhatsApp 24/7.`;
   } else if (noindex) {
-    title = "Page Not Found | LKTaxi";
-    description = "This page could not be found. Browse LKTaxi's Sri Lanka taxi services and travel guides.";
+    title = "Page Not Found | Lktaxi";
+    description = "This page could not be found. Browse Lktaxi's Sri Lanka taxi services and travel guides.";
   }
   const resolvedImage = blog?.coverImage || cruisePkg?.image || (isCruiseHub ? cruiseHubData.image : "/sri-lanka-private-taxi-and-tours-hero.webp");
   return {

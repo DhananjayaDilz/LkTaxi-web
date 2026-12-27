@@ -4,7 +4,7 @@ import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { generateWhatsAppURL } from "@/data/pricing";
 
 const BABY_SEAT_WHATSAPP_URL = generateWhatsAppURL(
-  "Hello LKTaxi, I would like to book a taxi with a baby seat.\n\nPickup:\nDestination:\nDate:\nBaby's age:"
+  "Hello Lktaxi, I would like to book a taxi with a baby seat.\n\nPickup:\nDestination:\nDate:\nBaby's age:"
 );
 
 const points = [
@@ -48,7 +48,7 @@ const BabySeatSection = () => (
         <div className="grid grid-cols-2 gap-3 sm:gap-4">
           <img
             src="/baby-seat-lktaxi.webp"
-            alt="Child car seat fitted in an LKTaxi family van in Sri Lanka"
+            alt="Child car seat fitted in an Lktaxi family van in Sri Lanka"
             width={960}
             height={1280}
             loading="lazy"
@@ -57,7 +57,7 @@ const BabySeatSection = () => (
           />
           <img
             src="/safe-baby-seat-lktaxi-travel.webp"
-            alt="Infant baby car seat available with LKTaxi airport transfers and tours"
+            alt="Infant baby car seat available with Lktaxi airport transfers and tours"
             width={960}
             height={1280}
             loading="lazy"

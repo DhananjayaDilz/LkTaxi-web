@@ -4,8 +4,8 @@ import { formatFareRange } from "@/lib/route-fares";
 
 const defaultFaqs = [
   {
-    q: "Is LKTaxi available 24/7?",
-    a: "Yes, LKTaxi operates 24 hours a day, 7 days a week to ensure travelers can get reliable transportation at any time in Sri Lanka. Whether it is airport pickup, late night travel, or early morning tours, our drivers are available to serve you safely and comfortably.",
+    q: "Is Lktaxi available 24/7?",
+    a: "Yes, Lktaxi operates 24 hours a day, 7 days a week to ensure travelers can get reliable transportation at any time in Sri Lanka. Whether it is airport pickup, late night travel, or early morning tours, our drivers are available to serve you safely and comfortably.",
   },
   {
     q: "How much does a taxi cost from Colombo Airport?",
@@ -21,16 +21,16 @@ const defaultFaqs = [
     a: "Yes, our drivers are professional and experienced in working with international travelers. Most drivers speak English and are friendly, helpful, and knowledgeable about Sri Lanka's destinations.",
   },
   {
-    q: "How do I book a taxi with LKTaxi?",
-    a: `You can request a taxi with LKTaxi via WhatsApp (+${WHATSAPP_NUMBER}) or through the booking form on our website. Share your pickup, destination, passengers and luggage. Our team will confirm availability, your final quote and booking details.`,
+    q: "How do I book a taxi with Lktaxi?",
+    a: `You can request a taxi with Lktaxi via WhatsApp (+${WHATSAPP_NUMBER}) or through the booking form on our website. Share your pickup, destination, passengers and luggage. Our team will confirm availability, your final quote and booking details.`,
   },
   {
-    q: "What vehicles does LKTaxi offer?",
-    a: "LKTaxi offers a range of vehicles including comfortable sedans for couples, spacious SUVs for families, and large vans for groups. All vehicles are air-conditioned and well-maintained.",
+    q: "What vehicles does Lktaxi offer?",
+    a: "Lktaxi offers a range of vehicles including comfortable sedans for couples, spacious SUVs for families, and large vans for groups. All vehicles are air-conditioned and well-maintained.",
   },
   {
     q: "How much does a Yala safari cost?",
-    a: "Yala safaris are run by our friend company Yala Park Safari, which offers full day, half day and shared jeep safaris. Check current prices and book at yalaparksafari.com. LKTaxi can arrange your private transfer to and from Yala.",
+    a: "Yala safaris are run by our friend company Yala Park Safari, which offers full day, half day and shared jeep safaris. Check current prices and book at yalaparksafari.com. Lktaxi can arrange your private transfer to and from Yala.",
   },
 ];
 

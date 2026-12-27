@@ -5,7 +5,7 @@ import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { generateWhatsAppURL } from "@/data/pricing";
 import { trackAirportPickupWhatsAppClick } from "@/lib/analytics";
 
-const AIRPORT_PICKUP_WHATSAPP_MESSAGE = `Hello LK Taxi, I would like to book a private Colombo Airport pickup.
+const AIRPORT_PICKUP_WHATSAPP_MESSAGE = `Hello Lktaxi, I would like to book a private Colombo Airport pickup.
 
 Arrival date:
 Arrival time:
@@ -56,7 +56,7 @@ const AirportPickupSection = () => {
 
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-4">
               Arriving at Bandaranaike International Airport? Start your Sri Lanka journey with a
-              safe, comfortable and reliable private transfer from LK Taxi. Meet your professional
+              safe, comfortable and reliable private transfer from Lktaxi. Meet your professional
               English-speaking driver at the airport and continue your holiday with the same trusted
               vehicle and driver through our personalised private tour service.
             </p>
@@ -122,7 +122,7 @@ const AirportPickupSection = () => {
 
             {/* Trust points grid */}
             <ul
-              aria-label="LK Taxi Colombo Airport pickup benefits"
+              aria-label="Lktaxi Colombo Airport pickup benefits"
               className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2.5 pt-5 border-t border-border/70"
             >
               {trustPoints.map((point) => (
@@ -148,7 +148,7 @@ const AirportPickupSection = () => {
                 />
                 <img
                   src="/lk-taxi-sri-lanka-private-tour-airport-pickup-december-offer.png"
-                  alt="Family welcomed by LK Taxi for a private pickup at Bandaranaike International Airport in Sri Lanka"
+                  alt="Family welcomed by Lktaxi for a private pickup at Bandaranaike International Airport in Sri Lanka"
                   width={1024}
                   height={1024}
                   loading="lazy"
