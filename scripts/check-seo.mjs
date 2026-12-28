@@ -68,7 +68,7 @@ try {
   await page.goto(origin + '/taxi/airport-to-kandy');
   await page.waitForFunction(() => document.title.includes('Colombo Airport to Kandy'));
   await page.getByRole('link', { name: 'Home', exact: true }).first().click();
-  await page.waitForFunction(() => document.title === 'Sri Lanka Private Taxi & Airport Transfers | LKTaxi');
+  await page.waitForFunction(() => document.title === 'Sri Lanka Private Taxi & Airport Transfers | Lktaxi');
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://www.lktaxi.com/');
   await page.getByText('Are your drivers English speaking?', { exact: true }).click();
   assert.ok(await page.locator('details[open]').count());
@@ -79,7 +79,7 @@ try {
   await page.waitForFunction(() => !!document.querySelector('[data-page-schema]'));
   assert.equal(await page.locator('meta[property="og:type"]').getAttribute('content'), 'article');
   await page.getByRole('link', { name: 'Home', exact: true }).first().click();
-  await page.waitForFunction(() => document.title === 'Sri Lanka Private Taxi & Airport Transfers | LKTaxi');
+  await page.waitForFunction(() => document.title === 'Sri Lanka Private Taxi & Airport Transfers | Lktaxi');
   assert.equal(await page.locator('meta[property="og:type"]').getAttribute('content'), 'website');
   await page.waitForFunction(() => document.querySelector('[data-page-schema]')?.textContent.includes('"url":"https://www.lktaxi.com/"'));
   assert.equal(await page.locator('[data-page-schema]').count(), 1, 'Old page schema removed on navigation');

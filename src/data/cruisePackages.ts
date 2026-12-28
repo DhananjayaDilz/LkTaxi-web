@@ -41,7 +41,7 @@ export interface CruisePackage {
 
 export const cruiseHubData = {
   path: "/hambantota-shore-excursions",
-  seoTitle: "Hambantota Shore Excursions | Cruise Port Tours | LKTaxi",
+  seoTitle: "Hambantota Shore Excursions | Cruise Port Tours | Lktaxi",
   metaDescription:
     "Arriving by cruise at Hambantota Port? Book private Yala, Udawalawe, or city tours with free port pickup, meals included & WhatsApp customization.",
   h1: "Hambantota Cruise Shore Excursions",
@@ -54,7 +54,7 @@ export const cruiseHubData = {
     {
       title: "Free Port Gate Pickup",
       detail:
-        "Take the complimentary port shuttle to the main gate where your LKTaxi driver waits with a clear name board.",
+        "Take the complimentary port shuttle to the main gate where your Lktaxi driver waits with a clear name board.",
     },
     {
       title: "Timed Around All-Aboard",
@@ -80,8 +80,8 @@ export const cruiseHubData = {
   ],
   faqs: [
     {
-      q: "Where do LKTaxi drivers meet cruise passengers at Hambantota Port?",
-      a: "Port rules require cruise guests to take the complimentary port shuttle from the ship to the main exit gate. Your LKTaxi driver waits right outside the main gate holding a sign with your name, and we share their WhatsApp contact before you dock.",
+      q: "Where do Lktaxi drivers meet cruise passengers at Hambantota Port?",
+      a: "Port rules require cruise guests to take the complimentary port shuttle from the ship to the main exit gate. Your Lktaxi driver waits right outside the main gate holding a sign with your name, and we share their WhatsApp contact before you dock.",
     },
     {
       q: "Is pickup from Hambantota cruise port really free?",
@@ -97,7 +97,7 @@ export const cruiseHubData = {
     },
   ] as CruiseFAQ[],
   whatsappPrefill:
-    "Hello LKTaxi, I am arriving at Hambantota Port by cruise ship and would like to plan a shore excursion.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nPreferred package:",
+    "Hello Lktaxi, I am arriving at Hambantota Port by cruise ship and would like to plan a shore excursion.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nPreferred package:",
 };
 
 export const cruisePackages: CruisePackage[] = [
@@ -121,7 +121,7 @@ export const cruisePackages: CruisePackage[] = [
     aboutTitle: "Wildlife & Experience in Yala National Park",
     aboutParagraphs: [
       "Yala National Park is Sri Lanka's premier wildlife sanctuary and is world-renowned for having one of the highest densities of leopards on earth. Alongside leopards, the park is home to wild Asian elephants, elusive sloth bears, mugger crocodiles, water buffalo, spotted deer, wild boar, and over 200 species of birds including peacocks and painted storks.",
-      "Because LKTaxi is based in Tissamaharama—the main gateway town right beside Yala and roughly an hour from Hambantota Port—your transfer and safari connect smoothly without wasted time. Your day begins in a comfortable air-conditioned vehicle before switching to a dedicated 4x4 safari jeep inside the reserve.",
+      "Because Lktaxi is based in Tissamaharama—the main gateway town right beside Yala and roughly an hour from Hambantota Port—your transfer and safari connect smoothly without wasted time. Your day begins in a comfortable air-conditioned vehicle before switching to a dedicated 4x4 safari jeep inside the reserve.",
     ],
     highlights: [
       "Chance to spot leopards, wild elephants, sloth bears, crocodiles & colourful birdlife",
@@ -185,7 +185,7 @@ export const cruisePackages: CruisePackage[] = [
       {
         title: "Port Shuttle & Meeting Point",
         detail:
-          "Passengers cannot walk through the industrial port on foot. Take the free cruise shuttle to the main gate, where your LKTaxi driver waits with your name.",
+          "Passengers cannot walk through the industrial port on foot. Take the free cruise shuttle to the main gate, where your Lktaxi driver waits with your name.",
       },
       {
         title: "Ship Schedule & Return Buffer",
@@ -237,7 +237,7 @@ export const cruisePackages: CruisePackage[] = [
       "Yala National Park",
     ],
     whatsappPrefill:
-      "Hello LKTaxi, I would like details and pricing for the Yala National Park Wildlife Safari from Hambantota Cruise Port.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nJeep / meal preferences:",
+      "Hello Lktaxi, I would like details and pricing for the Yala National Park Wildlife Safari from Hambantota Cruise Port.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nJeep / meal preferences:",
   },
   {
     id: "udawalawe-cruise",
@@ -282,7 +282,7 @@ export const cruisePackages: CruisePackage[] = [
       {
         title: "Free Pickup at Hambantota Port Gate",
         detail:
-          "Board the port shuttle to the main exit gate where your LKTaxi driver waits with your name sign for the scenic ~1.5-hour A/C drive north.",
+          "Board the port shuttle to the main exit gate where your Lktaxi driver waits with your name sign for the scenic ~1.5-hour A/C drive north.",
       },
       {
         title: "Breakfast Stop",
@@ -370,7 +370,7 @@ export const cruisePackages: CruisePackage[] = [
       "Udawalawe Elephant Transit Home",
     ],
     whatsappPrefill:
-      "Hello LKTaxi, I would like details and pricing for the Udawalawe National Park Elephant Safari from Hambantota Cruise Port.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nInclude Elephant Transit Home (Yes/No):",
+      "Hello Lktaxi, I would like details and pricing for the Udawalawe National Park Elephant Safari from Hambantota Cruise Port.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nInclude Elephant Transit Home (Yes/No):",
   },
   {
     id: "city-tour-cruise",
@@ -414,7 +414,7 @@ export const cruisePackages: CruisePackage[] = [
       {
         title: "Free Pickup at Hambantota Port Gate",
         detail:
-          "Meet your English-speaking LKTaxi driver right outside the main cruise gate after taking the port shuttle.",
+          "Meet your English-speaking Lktaxi driver right outside the main cruise gate after taking the port shuttle.",
       },
       {
         title: "Breakfast Stop",
@@ -498,7 +498,7 @@ export const cruisePackages: CruisePackage[] = [
       "Martello Tower Hambantota",
     ],
     whatsappPrefill:
-      "Hello LKTaxi, I would like details and pricing for the Hambantota City Tour from Hambantota Cruise Port.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nPlaces we want to visit:",
+      "Hello Lktaxi, I would like details and pricing for the Hambantota City Tour from Hambantota Cruise Port.\n\nShip name:\nArrival date:\nDocking / All-aboard time:\nNumber of guests:\nPlaces we want to visit:",
   },
 ];
 

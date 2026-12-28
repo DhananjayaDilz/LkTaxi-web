@@ -5,7 +5,7 @@ const leaders = [
     image: "/lktaxi-founder-sri-lanka-tour-expert.webp",
     imagePosition: "center 15%",
     description:
-      "T.A Uddeepana is the founder of LKTaxi and leads the company with a strong vision of providing reliable and professional taxi services across Sri Lanka. His focus is on customer satisfaction, service quality, and creating a trusted transportation experience for travelers visiting Sri Lanka.",
+      "T.A Uddeepana is the founder of Lktaxi and leads the company with a strong vision of providing reliable and professional taxi services across Sri Lanka. His focus is on customer satisfaction, service quality, and creating a trusted transportation experience for travelers visiting Sri Lanka.",
     initials: "TU",
   },
   {
@@ -14,7 +14,7 @@ const leaders = [
     image: "/lktaxi-manager-sri-lanka-taxi-operations.webp",
     imagePosition: "center center",
     description:
-      "Dhanajaya Wijerathna manages daily operations at LKTaxi, ensuring every ride is organized smoothly and efficiently. His experience in tourism and transport coordination helps provide customers with comfortable vehicles and friendly professional drivers.",
+      "Dhanajaya Wijerathna manages daily operations at Lktaxi, ensuring every ride is organized smoothly and efficiently. His experience in tourism and transport coordination helps provide customers with comfortable vehicles and friendly professional drivers.",
     initials: "DW",
   },
 ];
@@ -35,7 +35,7 @@ const LeadershipSection = () => {
             Our Leadership
           </h2>
           <p className="mt-4 text-secondary-foreground/50 max-w-xl mx-auto text-sm">
-            The people behind LKTaxi — committed to delivering safe, reliable,
+            The people behind Lktaxi — committed to delivering safe, reliable,
             and memorable travel experiences across Sri Lanka.
           </p>
           <div className="mt-5 mx-auto w-16 h-1 rounded-full bg-[#febe03]" />

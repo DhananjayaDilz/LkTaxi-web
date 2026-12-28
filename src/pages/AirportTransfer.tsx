@@ -9,7 +9,7 @@ import { generateWhatsAppURL } from "@/data/pricing";
 import { airportFaqs, airportFares, cheapestAirportFare, pickupSteps } from "@/data/airport-transfer";
 import { formatLKR } from "@/lib/fare-estimate";
 
-const quoteUrl = generateWhatsAppURL("Hello LKTaxi, I need a Colombo Airport transfer.\nFlight number:\nArrival date and time:\nDestination:\nPassengers and luggage:");
+const quoteUrl = generateWhatsAppURL("Hello Lktaxi, I need a Colombo Airport transfer.\nFlight number:\nArrival date and time:\nDestination:\nPassengers and luggage:");
 
 const AirportTransfer = () => {
   return (
@@ -87,7 +87,7 @@ const AirportTransfer = () => {
               <figure className="rounded-2xl overflow-hidden border border-border shadow-lg">
                 <img
                   src="/Airport-pickup.webp"
-                  alt="LKTaxi driver meeting a traveller in the Colombo Airport (CMB) arrivals hall"
+                  alt="Lktaxi driver meeting a traveller in the Colombo Airport (CMB) arrivals hall"
                   className="w-full h-auto"
                   loading="lazy"
                   width="1280"

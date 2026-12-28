@@ -29,7 +29,7 @@ export const routeContent: Record<string, RouteContent> = {
       "The road after Welimada has many hairpin bends — take motion sickness medication if needed",
     ],
     faqs: [
-      { q: "Is the road from Colombo to Ella safe?", a: "Yes. The road is paved throughout. LKTaxi drivers are experienced with this route and drive at a safe, comfortable pace. The mountain sections have tight bends but are well-maintained." },
+      { q: "Is the road from Colombo to Ella safe?", a: "Yes. The road is paved throughout. Lktaxi drivers are experienced with this route and drive at a safe, comfortable pace. The mountain sections have tight bends but are well-maintained." },
       { q: "Can I stop at Kitulgala on the way?", a: "Yes. Kitulgala is roughly halfway and is a popular stop for white-water rafting. Tell your driver in advance so they can plan the itinerary." },
       { q: "What vehicle is best for Colombo to Ella?", a: "A sedan is fine for 1-3 passengers with standard luggage. For families or groups of 4+, we recommend a spacious van for extra comfort on the long journey." },
       { q: "Why choose a private Srilankan taxi over the public train or bus?", a: "While the scenic train is popular, tickets frequently sell out weeks in advance and luggage space is very tight. A private Srilankan taxi provides door-to-door hotel pickup, air conditioning, ample boot space, and the flexibility to stop at Kitulgala or waterfalls whenever you like." },
@@ -48,11 +48,11 @@ export const routeContent: Record<string, RouteContent> = {
     ],
     travelTips: [
       "Arrive in Tissa by afternoon so you can rest before a 5:00 AM safari pickup",
-      "LKTaxi can arrange your Yala safari jeep — ask when booking your transfer",
+      "Lktaxi can arrange your Yala safari jeep — ask when booking your transfer",
       "If you want to see Buduruwagala (ancient Buddha carvings), request a 30-minute detour",
     ],
     faqs: [
-      { q: "Should I book my safari when booking this transfer?", a: "Yes. LKTaxi can arrange both your Ella-to-Tissa transfer and your Yala safari jeep. Booking together ensures your safari guide knows your arrival time." },
+      { q: "Should I book my safari when booking this transfer?", a: "Yes. Lktaxi can arrange both your Ella-to-Tissa transfer and your Yala safari jeep. Booking together ensures your safari guide knows your arrival time." },
       { q: "Where should I stay near Yala?", a: "Most travelers stay in Tissamaharama (20 min from Yala gates). There are also safari camps closer to the park for a more immersive experience." },
       { q: "Can I book a return taxi Lanka ride after my safari?", a: "Yes. Many travelers book a taxi Lanka return ride from Yala or Tissamaharama onwards to Mirissa, Galle, or back to Colombo Airport. Simply let us know your onwards itinerary when inquiring on WhatsApp." },
     ],
@@ -76,7 +76,7 @@ export const routeContent: Record<string, RouteContent> = {
     faqs: [
       { q: "Is it worth going straight to Mirissa from the airport?", a: "Yes. If your priority is beach time and whale watching, going directly to Mirissa saves a night in Colombo. The 3-hour drive is comfortable in an air-conditioned car." },
       { q: "Can we stop for food on the way?", a: "Yes. There are several rest stops on the Southern Expressway with restaurants and facilities. Your driver can also recommend good local restaurants along the route." },
-      { q: "How do I book a reliable taxi Lanka airport transfer?", a: "You can pre-book your taxi Lanka transfer with LKTaxi via WhatsApp before your flight. Share your flight number and hotel address, and your driver will meet you directly at the Colombo Airport arrival lobby with a nameboard." },
+      { q: "How do I book a reliable taxi Lanka airport transfer?", a: "You can pre-book your taxi Lanka transfer with Lktaxi via WhatsApp before your flight. Share your flight number and hotel address, and your driver will meet you directly at the Colombo Airport arrival lobby with a nameboard." },
     ],
   },
   "kandy-to-sigiriya": {
@@ -118,7 +118,7 @@ export const routeContent: Record<string, RouteContent> = {
       "Tangalle beaches are wilder and less crowded than Mirissa or Unawatuna",
     ],
     faqs: [
-      { q: "Which beaches should I stop at between Galle and Tangalle?", a: "Unawatuna (15 min from Galle), Mirissa (1 hour), and Weligama are all worth a stop. Your LKTaxi driver can customise the journey based on your interests." },
+      { q: "Which beaches should I stop at between Galle and Tangalle?", a: "Unawatuna (15 min from Galle), Mirissa (1 hour), and Weligama are all worth a stop. Your Lktaxi driver can customise the journey based on your interests." },
       { q: "Is Tangalle better than Mirissa?", a: "Tangalle is quieter and more secluded — perfect if you prefer uncrowded beaches. Mirissa has more restaurants, nightlife, and whale watching." },
     ],
   },
@@ -277,7 +277,7 @@ export const routeContent: Record<string, RouteContent> = {
     travelTips: [
       "Coordinate your Udawalawe safari finish time with this transfer",
       "Arrive in Tissa by afternoon to rest before an early Yala safari",
-      "LKTaxi can book both your Udawalawe and Yala safaris",
+      "Lktaxi can book both your Udawalawe and Yala safaris",
     ],
     faqs: [
       { q: "Can I do Udawalawe and Yala safaris on consecutive days?", a: "Yes. This is a popular combination — elephants at Udawalawe one day, then transfer to Tissa and do a leopard safari at Yala the next morning." },
@@ -356,7 +356,7 @@ export const routeContent: Record<string, RouteContent> = {
     ],
     faqs: [
       { q: "Is Negombo close to Colombo airport?", a: "Yes, Negombo is only 12 km north of Bandaranaike International Airport, making it the closest beach destination." },
-      { q: "Can I book a late-night arrival transfer to Negombo?", a: "Yes, LKTaxi operates 24/7 with flight tracking for flights landing at any hour." },
+      { q: "Can I book a late-night arrival transfer to Negombo?", a: "Yes, Lktaxi operates 24/7 with flight tracking for flights landing at any hour." },
     ],
   },
   "airport-to-bentota": {
@@ -392,7 +392,7 @@ export const routeContent: Record<string, RouteContent> = {
       "Tell us if you have surfboards or extra luggage so we dispatch an appropriate van",
     ],
     faqs: [
-      { q: "Can LKTaxi transport surfboards to Hikkaduwa?", a: "Yes, we have spacious KDH flat-roof and high-roof vans with ample room for surfboards and luggage." },
+      { q: "Can Lktaxi transport surfboards to Hikkaduwa?", a: "Yes, we have spacious KDH flat-roof and high-roof vans with ample room for surfboards and luggage." },
     ],
   },
   "airport-to-galle": {
@@ -479,7 +479,7 @@ export const routeContent: Record<string, RouteContent> = {
     ],
     travelTips: [
       "If arriving on an early morning flight, you can reach Tissa by afternoon and be ready for a next-morning safari",
-      "LKTaxi can bundle your transfer and safari jeep booking seamlessly",
+      "Lktaxi can bundle your transfer and safari jeep booking seamlessly",
     ],
     faqs: [
       { q: "Can I go directly from Colombo Airport to Yala in one day?", a: "Yes, via the Southern Expressway it takes approximately 4 to 4.5 hours door-to-door." },
@@ -550,7 +550,7 @@ export const routeContent: Record<string, RouteContent> = {
     ],
     travelTips: [
       "Finish your morning in Mirissa, check out around 11:00 AM, and arrive in Tissamaharama in time to rest before your morning safari",
-      "LKTaxi is based in Tissamaharama for immediate safari support",
+      "Lktaxi is based in Tissamaharama for immediate safari support",
     ],
     faqs: [
       { q: "Is the road between Mirissa and Yala good?", a: "Yes, the Southern Expressway extension or coastal highway is smooth and well-maintained." },

@@ -246,7 +246,7 @@ const CruiseHub = () => {
                   Shuttle to the Main Port Gate
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  After docking, take the complimentary port shuttle to the main gate. Your LKTaxi
+                  After docking, take the complimentary port shuttle to the main gate. Your Lktaxi
                   driver waits right there with a name board at zero extra pickup charge.
                 </p>
               </div>
@@ -313,7 +313,7 @@ const CruiseHub = () => {
                   data-track-source="CruiseHub_BottomCTA"
                 >
                   <WhatsAppIcon className="w-5 h-5 shrink-0" />
-                  <span>Chat with LKTaxi on WhatsApp</span>
+                  <span>Chat with Lktaxi on WhatsApp</span>
                 </a>
               </Button>
             </div>

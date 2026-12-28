@@ -10,20 +10,20 @@ const AboutSection = () => {
             {/* Left Column: Text */}
             <div className="text-left">
               <h2 className="section-title mb-6 md:text-left text-center">
-                About <span className="text-primary">LKTaxi</span>
+                About <span className="text-primary">Lktaxi</span>
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6 font-medium text-center md:text-left">
-                LKTaxi is a trusted taxi service in Sri Lanka providing professional drivers and comfortable vehicles for tourists and locals. We focus on safe, reliable and affordable transportation across Sri Lanka including airport transfers, day tours and long distance travel.
+                Lktaxi is a trusted taxi service in Sri Lanka providing professional drivers and comfortable vehicles for tourists and locals. We focus on safe, reliable and affordable transportation across Sri Lanka including airport transfers, day tours and long distance travel.
               </p>
               <div className="space-y-4 text-muted-foreground animate-fade-in text-justify md:text-left">
                 <p>
-                  Based in Tissamaharama, LKTaxi arranges private transfers, airport pickups and tours across Sri Lanka. Tell us your itinerary, passenger count and luggage requirements so we can help you choose a suitable car or van.
+                  Based in Tissamaharama, Lktaxi arranges private transfers, airport pickups and tours across Sri Lanka. Tell us your itinerary, passenger count and luggage requirements so we can help you choose a suitable car or van.
                 </p>
                 <p>
-                  Whether you are arriving at Bandaranaike International Airport, exploring the ancient ruins of Anuradhapura, surfing in Arugam Bay, or hiking through the lush tea plantations of Ella, LKTaxi ensures you travel in comfort and style. Our experienced drivers are well-versed in Sri Lanka's roads and attractions, offering valuable insights along the way.
+                  Whether you are arriving at Bandaranaike International Airport, exploring the ancient ruins of Anuradhapura, surfing in Arugam Bay, or hiking through the lush tea plantations of Ella, Lktaxi ensures you travel in comfort and style. Our experienced drivers are well-versed in Sri Lanka's roads and attractions, offering valuable insights along the way.
                 </p>
                 <p>
-                  We pride ourselves on transparent pricing, punctual service, and a commitment to making your Sri Lankan adventure unforgettable. Book with LKTaxi and experience the beauty of Sri Lanka stress-free.
+                  We pride ourselves on transparent pricing, punctual service, and a commitment to making your Sri Lankan adventure unforgettable. Book with Lktaxi and experience the beauty of Sri Lanka stress-free.
                 </p>
               </div>
             </div>
@@ -37,7 +37,7 @@ const AboutSection = () => {
                   width={480}
                   height={640}
                   decoding="async"
-                  alt="Professional private driver and tour guide for Sri Lanka tours by LkTaxi"
+                  alt="Professional private driver and tour guide for Sri Lanka tours by Lktaxi"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />
@@ -63,7 +63,7 @@ const AboutSection = () => {
                   width={480}
                   height={640}
                   decoding="async"
-                  alt="Reliable airport transfers and drop-offs by LkTaxi Sri Lanka"
+                  alt="Reliable airport transfers and drop-offs by Lktaxi Sri Lanka"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />
@@ -73,7 +73,7 @@ const AboutSection = () => {
         </div>
       </section>
 
-      {/* Reviews Section directly below About LKTaxi */}
+      {/* Reviews Section directly below About Lktaxi */}
       <ReviewsSection />
 
       {/* Why Choose Us & Tour Highlights */}
@@ -111,7 +111,7 @@ const AboutSection = () => {
               width={1376}
               height={768}
               decoding="async"
-              alt="LKTaxi providing comfortable private transfers and tours across Sri Lanka"
+              alt="Lktaxi providing comfortable private transfers and tours across Sri Lanka"
               className="hidden md:block w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-[1.02]"
               loading="lazy"
             />
@@ -122,7 +122,7 @@ const AboutSection = () => {
               width={768}
               height={1376}
               decoding="async"
-              alt="LKTaxi providing comfortable private transfers and tours across Sri Lanka on mobile"
+              alt="Lktaxi providing comfortable private transfers and tours across Sri Lanka on mobile"
               className="block md:hidden w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-[1.02]"
               loading="lazy"
             />

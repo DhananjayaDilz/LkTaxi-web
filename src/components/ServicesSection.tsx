@@ -25,7 +25,7 @@ const services = [
     link: "/yala-safari",
     image: "/yala-taxi.webp",
     short: "Unforgettable wildlife adventure in Yala National Park with our friend company Yala Park Safari. 4x4 jeep safaris with expert local trackers.",
-    detail: "Choose from full day, half day or shared safaris, and let LKTaxi drive you to Yala and on to your next stop.",
+    detail: "Choose from full day, half day or shared safaris, and let Lktaxi drive you to Yala and on to your next stop.",
   },
 ];
 

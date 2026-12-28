@@ -26,7 +26,7 @@ const SafariSection = () => {
             Yala <span className="text-primary">Safari</span> Booking
           </h2>
           <p className="text-secondary-foreground/70 max-w-2xl mx-auto">
-            LKTaxi gets you to Yala — our sister company <strong className="text-secondary-foreground">Yala Park Safari</strong> takes you inside the park for an unforgettable wildlife adventure.
+            Lktaxi gets you to Yala — our sister company <strong className="text-secondary-foreground">Yala Park Safari</strong> takes you inside the park for an unforgettable wildlife adventure.
           </p>
         </div>
 
@@ -75,7 +75,7 @@ const SafariSection = () => {
               />
               <div>
                 <p className="text-xl md:text-2xl font-bold text-foreground leading-tight">Yala Park Safari</p>
-                <p className="text-sm text-muted-foreground">A friend company of LKTaxi</p>
+                <p className="text-sm text-muted-foreground">A friend company of Lktaxi</p>
               </div>
             </div>
 

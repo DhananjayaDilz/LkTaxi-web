@@ -18,7 +18,7 @@ const airportGalle = {
 const colomboGalleFaqs = [
   {
     q: "How much is a taxi from Colombo to Galle?",
-    a: `A private taxi from Colombo city to Galle starts at ${formatLKR(cityGalle.mini)} per car and takes about two hours in good traffic. From Colombo Airport (CMB), a direct transfer starts at ${formatLKR(airportGalle.mini)} and usually takes 2 to 2½ hours. LK Taxi fares include expressway tolls and parking.`
+    a: `A private taxi from Colombo city to Galle starts at ${formatLKR(cityGalle.mini)} per car and takes about two hours in good traffic. From Colombo Airport (CMB), a direct transfer starts at ${formatLKR(airportGalle.mini)} and usually takes 2 to 2½ hours. Lktaxi fares include expressway tolls and parking.`
   },
   {
     q: "How long is the train from Colombo to Galle?",
@@ -49,7 +49,7 @@ export const blogsData: BlogPost[] = [
     coverImage: "/places-galle-fort.webp",
     coverImageAlt: "Sunset over the grassy ramparts of Galle Fort on Sri Lanka's south coast, the end of the Colombo to Galle journey",
     gallery: [],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-12-22",
     dateModified: "2026-12-22",
     readTime: "6 min read",
@@ -102,10 +102,10 @@ export const blogsData: BlogPost[] = [
           <tr><td>Minivan</td><td>${formatLKR(cityGalle.van)}</td><td>${formatLKR(airportGalle.van)}</td></tr>
         </tbody>
       </table>
-      <p>These are LK Taxi's estimated one-way fares per vehicle, including expressway tolls and parking. Send the number of passengers and suitcases before you choose a car. If you're bringing a surfboard, include the length of the packed board bag. We'll check the space and confirm a price for the right vehicle.</p>
+      <p>These are Lktaxi's estimated one-way fares per vehicle, including expressway tolls and parking. Send the number of passengers and suitcases before you choose a car. If you're bringing a surfboard, include the length of the packed board bag. We'll check the space and confirm a price for the right vehicle.</p>
 
       <figure>
-        <img src="/vehicles/mini-van/lktaxi-mini-van-luggage-space.webp" alt="Luggage space in an LKTaxi minivan used for Colombo to Galle private taxi transfers" width="960" height="1280" loading="lazy" decoding="async" style="max-height: 520px; width: auto; margin: 0 auto;" />
+        <img src="/vehicles/mini-van/lktaxi-mini-van-luggage-space.webp" alt="Luggage space in an Lktaxi minivan used for Colombo to Galle private taxi transfers" width="960" height="1280" loading="lazy" decoding="async" style="max-height: 520px; width: auto; margin: 0 auto;" />
         <figcaption style="text-align: center;">Tell us how many suitcases you have, so we can send a car they fit in.</figcaption>
       </figure>
 
@@ -144,7 +144,7 @@ export const blogsData: BlogPost[] = [
 
       <h2>When should I leave Galle for Colombo Airport?</h2>
       <p>Start with the time your airline asks you to be at the terminal. Work back another 2 to 2½ hours for the drive and add a traffic buffer. For a flight just after midnight, check the calendar carefully. A <strong>1 am flight on 7 January</strong> means you'll usually leave Galle on the <strong>evening of 6 January</strong>.</p>
-      <p><a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20please%20suggest%20a%20pickup%20time%20and%20fare%20from%20Galle%20to%20Colombo%20Airport.%20My%20flight%20is%3A" target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleReturnCTA">Ask LK Taxi for a return pickup time and fare on WhatsApp</a>.</p>
+      <p><a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20please%20suggest%20a%20pickup%20time%20and%20fare%20from%20Galle%20to%20Colombo%20Airport.%20My%20flight%20is%3A" target="_blank" rel="noopener noreferrer" data-track-source="BlogColomboGalleReturnCTA">Ask Lktaxi for a return pickup time and fare on WhatsApp</a>.</p>
       <p>You can also message <strong>+94 78 420 7818</strong> with your hotel, flight details, passenger count and luggage.</p>
 
       <p>More arrival help: read our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a> and our <a href="/blogs/colombo-airport-taxi-scams-arrival-tips">Colombo Airport arrival tips</a>.</p>
@@ -175,7 +175,7 @@ ${colomboGalleFaqs.map((f) => `
     coverImage: "/how-to-prevent-from-airport-scams.webp",
     coverImageAlt: "Smartphone screen showing how travellers can stay alert and avoid spam or airport taxi scams when arriving at Colombo Airport (CMB)",
     gallery: [],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-12-18",
     dateModified: "2026-12-18",
     readTime: "7 min read",
@@ -195,7 +195,7 @@ ${colomboGalleFaqs.map((f) => `
       },
       {
         q: "Where do pre-booked drivers wait inside Colombo Airport?",
-        a: "Pre-booked LKTaxi drivers wait inside the air-conditioned public arrivals lobby across from the baggage exit doors holding a printed nameboard. You also receive your driver's WhatsApp number before departure."
+        a: "Pre-booked Lktaxi drivers wait inside the air-conditioned public arrivals lobby across from the baggage exit doors holding a printed nameboard. You also receive your driver's WhatsApp number before departure."
       },
       {
         q: "Can you take a three-wheeler (tuk-tuk) from Colombo Airport to Galle or Colombo?",
@@ -210,7 +210,7 @@ ${colomboGalleFaqs.map((f) => `
       <!-- TOP CTA BLOCK -->
       <div style="margin: 32px 0; padding: 26px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.14), rgba(234, 179, 8, 0.05)); border: 1px solid rgba(234, 179, 8, 0.35); text-align: center;">
         <p style="margin: 0 0 8px 0; font-size: 1.2rem; font-weight: 700;">Skip the Arrivals Lobby Hassle With a Verified Pickup</p>
-        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.85;">Pre-book with LKTaxi for an all-inclusive fixed quote, real-time flight tracking, and a driver waiting inside arrivals with your nameboard.</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.85;">Pre-book with Lktaxi for an all-inclusive fixed quote, real-time flight tracking, and a driver waiting inside arrivals with your nameboard.</p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">Check Route Quote Online</a>
           <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20to%20arrange%20a%20safe%2C%20all-inclusive%20Colombo%20Airport%20pickup." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportScamsTopCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">WhatsApp +94 78 420 7818</a>
@@ -232,7 +232,7 @@ ${colomboGalleFaqs.map((f) => `
       <p>Arranging your <a href="/airport-transfer">Colombo airport transfer</a> ahead of your flight removes every grey area at the terminal:</p>
       <ul>
         <li><strong>Everything Confirmed in Writing:</strong> Before you board your flight, you know whether expressway tolls, airport parking, luggage space, and flight-delay waiting time are included—zero mid-journey surprises.</li>
-        <li><strong>Meet-and-Greet Inside the Lobby:</strong> Your LKTaxi driver waits inside the air-conditioned arrivals concourse across from the baggage exit doors holding a printed sign with your name, so you never have to haul heavy suitcases across dark parking lanes.</li>
+        <li><strong>Meet-and-Greet Inside the Lobby:</strong> Your Lktaxi driver waits inside the air-conditioned arrivals concourse across from the baggage exit doors holding a printed sign with your name, so you never have to haul heavy suitcases across dark parking lanes.</li>
         <li><strong>Real-Time Flight Monitoring:</strong> Whether you land thirty minutes early or two hours late at 2:00 AM, your driver tracks your incoming flight and adjusts pickup automatically. (Landing past midnight? See our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport arrival guide</a>.)</li>
         <li><strong>Proper Vehicles—Never Tuk-Tuks:</strong> Three-wheelers cannot enter Sri Lanka's expressways and offer no boot space or seatbelt protection for highway speeds. Pre-booking guarantees an air-conditioned sedan, mini van, or Toyota KDH van fitted to your bags and passengers.</li>
       </ul>
@@ -282,7 +282,7 @@ ${colomboGalleFaqs.map((f) => `
       <p>Yes. Both telecom tourist SIM desks (requiring your passport) and local bank currency counters and ATMs inside the arrivals concourse operate 24/7 for late-night and early-morning flights.</p>
 
       <h3>Where do pre-booked drivers wait inside Colombo Airport?</h3>
-      <p>Pre-booked LKTaxi drivers wait inside the air-conditioned public arrivals lobby across from the baggage exit doors holding a printed nameboard. You also receive your driver's WhatsApp number before departure.</p>
+      <p>Pre-booked Lktaxi drivers wait inside the air-conditioned public arrivals lobby across from the baggage exit doors holding a printed nameboard. You also receive your driver's WhatsApp number before departure.</p>
 
       <h3>Can you take a three-wheeler (tuk-tuk) from Colombo Airport to Galle or Colombo?</h3>
       <p>No. Three-wheelers are prohibited on Sri Lanka's E03 and E01 expressways, lack enclosed space for suitcases, and are unsafe for long highway journeys. Use an air-conditioned car or van for airport transfers and keep tuk-tuks for short neighbourhood hops.</p>
@@ -290,7 +290,7 @@ ${colomboGalleFaqs.map((f) => `
       <!-- END CTA BLOCK -->
       <div style="margin: 36px 0 8px 0; padding: 28px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.16), rgba(234, 179, 8, 0.06)); border: 1px solid rgba(234, 179, 8, 0.4); text-align: center;">
         <p style="margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700;">Book a Safe, Stress-Free Airport Pickup Today</p>
-        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.9;">Get a transparent, all-inclusive quote from LKTaxi in minutes—with driver details confirmed before you fly.</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.9;">Get a transparent, all-inclusive quote from Lktaxi in minutes—with driver details confirmed before you fly.</p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book Online Now</a>
           <a href="https://wa.me/94784207818?text=Hello%20LKTaxi%2C%20I%20would%20like%20to%20book%20a%20fixed-quote%20airport%20pickup%20at%20CMB." target="_blank" rel="noopener noreferrer" data-track-source="BlogAirportScamsEndCTA" style="background-color: #25D366; color: #ffffff; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book via WhatsApp</a>
@@ -308,7 +308,7 @@ ${colomboGalleFaqs.map((f) => `
     coverImage: "/places-galle-fort.webp",
     coverImageAlt: "Galle Fort ramparts at sunset on Sri Lanka's south coast, a top direct destination via expressway from Colombo Airport",
     gallery: [],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-12-16",
     dateModified: "2026-12-16",
     readTime: "7 min read",
@@ -327,8 +327,8 @@ ${colomboGalleFaqs.map((f) => `
         a: "Standard sedans and hybrid saloons have limited boot depth and cannot safely carry 7-foot or longer surfboard bags. If you are flying in with surfboards for Weligama, Hikkaduwa, or Ahangama, book a Toyota KDH van or request a larger luggage vehicle in advance."
       },
       {
-        q: "Are expressway tolls included in a pre-booked LKTaxi airport transfer?",
-        a: "Yes. When you book a private transfer with LKTaxi via our online booking form or WhatsApp, highway tolls on the E03 and E01 expressways and airport parking are confirmed clearly in your fixed quote beforehand."
+        q: "Are expressway tolls included in a pre-booked Lktaxi airport transfer?",
+        a: "Yes. When you book a private transfer with Lktaxi via our online booking form or WhatsApp, highway tolls on the E03 and E01 expressways and airport parking are confirmed clearly in your fixed quote beforehand."
       },
       {
         q: "Should we go straight from Bandaranaike Airport to Sigiriya or Ella if we land at night?",
@@ -435,8 +435,8 @@ ${colomboGalleFaqs.map((f) => `
       <h3>Can a standard sedan fit surfboards from Colombo Airport to the south coast?</h3>
       <p>Standard sedans and hybrid saloons have limited boot depth and cannot safely carry 7-foot or longer surfboard bags. If you are flying in with surfboards for Weligama, Hikkaduwa, or Ahangama, book a Toyota KDH van or request a larger luggage vehicle in advance.</p>
 
-      <h3>Are expressway tolls included in a pre-booked LKTaxi airport transfer?</h3>
-      <p>Yes. When you book a private transfer with LKTaxi via our online booking form or WhatsApp, highway tolls on the E03 and E01 expressways and airport parking are confirmed clearly in your fixed quote beforehand.</p>
+      <h3>Are expressway tolls included in a pre-booked Lktaxi airport transfer?</h3>
+      <p>Yes. When you book a private transfer with Lktaxi via our online booking form or WhatsApp, highway tolls on the E03 and E01 expressways and airport parking are confirmed clearly in your fixed quote beforehand.</p>
 
       <h3>Should we go straight from Bandaranaike Airport to Sigiriya or Ella if we land at night?</h3>
       <p>If your flight lands after midnight, staying your first night near Negombo (15 to 25 minutes away) is often much more comfortable than a 4 to 7-hour overnight drive—especially toward Sigiriya, where wild elephants occasionally cross rural roads after dark.</p>
@@ -525,7 +525,7 @@ ${colomboGalleFaqs.map((f) => `
     coverImage: "/colombo-airport-cmb-arrivals-terminal.webp",
     coverImageAlt: "Bandaranaike International Airport (CMB) arrivals terminal in Katunayake with a taxi waiting to take tourists from Colombo Airport to the city",
     gallery: [],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-11-18",
     dateModified: "2026-11-18",
     readTime: "2 min read",
@@ -541,7 +541,7 @@ ${colomboGalleFaqs.map((f) => `
       },
       {
         q: "Can I get a taxi from Colombo Airport at night?",
-        a: "Yes. The airport operates 24/7 and LKTaxi airport pickups run around the clock, including early-morning and late-night arrivals."
+        a: "Yes. The airport operates 24/7 and Lktaxi airport pickups run around the clock, including early-morning and late-night arrivals."
       }
     ],
     content: `
@@ -601,14 +601,14 @@ ${colomboGalleFaqs.map((f) => `
     slug: "airport-taxi-colombo",
     excerpt: "Landing at Bandaranaike International Airport (CMB)? Book a fixed-price airport taxi in Colombo with 24/7 arrivals meet-and-greet, E03 expressway transfers, and direct rides across Sri Lanka.",
     coverImage: "/Airport-pickup.webp",
-    coverImageAlt: "LKTaxi driver meeting international travellers with luggage trolleys inside Bandaranaike International Airport (CMB) arrivals hall for an airport taxi Colombo transfer",
+    coverImageAlt: "Lktaxi driver meeting international travellers with luggage trolleys inside Bandaranaike International Airport (CMB) arrivals hall for an airport taxi Colombo transfer",
     gallery: [
       "/Airport-pickup.webp",
       "/vehicles/sedan/lktaxi-sedan-interior-seats.webp",
       "/vehicles/kdh-flat-roof/lktaxi-kdh-flat-roof-side-view.webp",
       "/lktaxi-sri-lanka-private-driver-tour-guide.webp"
     ],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-11-09",
     dateModified: "2026-11-09",
     readTime: "7 min read",
@@ -620,7 +620,7 @@ ${colomboGalleFaqs.map((f) => `
       },
       {
         q: "Where will my driver meet me for an airport pickup in Colombo?",
-        a: "Your LKTaxi driver waits inside the Bandaranaike International Airport (CMB) arrivals hall right opposite the baggage exit under the 'Welcome to Sri Lanka' sign, holding a clear nameboard with your name. You will also receive your driver's WhatsApp number before you board your flight."
+        a: "Your Lktaxi driver waits inside the Bandaranaike International Airport (CMB) arrivals hall right opposite the baggage exit under the 'Welcome to Sri Lanka' sign, holding a clear nameboard with your name. You will also receive your driver's WhatsApp number before you board your flight."
       },
       {
         q: "What happens if my flight into Colombo Airport is delayed or lands at night?",
@@ -658,7 +658,7 @@ ${colomboGalleFaqs.map((f) => `
       <Br/>
       <p>Sri Lanka's main international gateway, Bandaranaike International Airport (CMB), isn't actually inside Colombo city. It sits in <strong>Katunayake</strong>, about 35 km north of Colombo Fort and roughly 12 km south of Negombo. First-time visitors are often surprised to learn that relying on ad-hoc ride-hailing apps at the airport can be frustrating: app drivers frequently message asking for cash expressway tolls upfront, decline large suitcases, or ask passengers to walk outside the main terminal compound with their bags to avoid airport entry fees.</p>
 
-      <p>When you pre-book a dedicated <a href="/airport-transfer">Colombo airport transfer service</a> with LKTaxi, every detail is settled before you take off:</p>
+      <p>When you pre-book a dedicated <a href="/airport-transfer">Colombo airport transfer service</a> with Lktaxi, every detail is settled before you take off:</p>
       <ul>
         <li><strong>Fixed, transparent quotes:</strong> You know the exact LKR fare before landing, with no meter anxiety if weekday traffic slows down near Peliyagoda.</li>
         <li><strong>Personal meet-and-greet inside arrivals:</strong> Your driver waits inside the air-conditioned arrivals lobby under the main <em>"Welcome to Sri Lanka"</em> sign, right across from the Dialog and Hutch tourist SIM counters.</li>
@@ -732,7 +732,7 @@ ${colomboGalleFaqs.map((f) => `
       <p>Many visitors who book their initial <strong>airport pickup Colombo</strong> transfer with us also ask the same driver to stay with them for a multi-day itinerary, or book point-to-point transfers between beach and hill-country hotels later in the trip.</p>
 
       <figure>
-        <img src="/lktaxi-sri-lanka-private-driver-tour-guide.webp" alt="English-speaking LKTaxi private driver with international tourists during a Sri Lanka airport transfer and tour" width="1600" height="1200" loading="lazy" decoding="async" />
+        <img src="/lktaxi-sri-lanka-private-driver-tour-guide.webp" alt="English-speaking Lktaxi private driver with international tourists during a Sri Lanka airport transfer and tour" width="1600" height="1200" loading="lazy" decoding="async" />
         <figcaption>Our English-speaking drivers handle both direct airport transfers and multi-day private tours across Sri Lanka.</figcaption>
       </figure>
 
@@ -751,7 +751,7 @@ ${colomboGalleFaqs.map((f) => `
       <p>A private airport taxi from Bandaranaike International Airport (CMB) to Colombo city centre costs <strong>${formatFareRange("airport-to-colombo")}</strong> (approx. 45–60 minutes via the E03 Katunayake Expressway), depending on the vehicle. Nearby Negombo (20–25 minutes) is charged a <strong>minimum fare</strong>, while long-distance transfers to Kandy are <strong>${formatFareRange("airport-to-kandy")}</strong> and to Galle <strong>${formatFareRange("airport-to-galle")}</strong>. Tolls and parking are included.</p>
 
       <h3>Where will my driver meet me for an airport pickup in Colombo?</h3>
-      <p>Your LKTaxi driver waits inside the Bandaranaike International Airport (CMB) arrivals hall right opposite the baggage exit under the <em>"Welcome to Sri Lanka"</em> sign, holding a clear nameboard with your name. You will also receive your driver's WhatsApp number before you board your flight.</p>
+      <p>Your Lktaxi driver waits inside the Bandaranaike International Airport (CMB) arrivals hall right opposite the baggage exit under the <em>"Welcome to Sri Lanka"</em> sign, holding a clear nameboard with your name. You will also receive your driver's WhatsApp number before you board your flight.</p>
 
       <h3>What happens if my flight into Colombo Airport is delayed or lands at night?</h3>
       <p>We operate 24/7 and track your incoming flight number in real time. If your flight is delayed or arrives at 2:00 AM, your driver adjusts the pickup time automatically at no extra waiting charge.</p>
@@ -853,8 +853,8 @@ ${colomboGalleFaqs.map((f) => `
       <h2>Is It Safe to Take a Taxi in Sri Lanka?</h2>
       <p>Sri Lanka is a welcoming destination for international visitors. Booking a verified <strong>taxi Sri Lanka</strong> service in advance ensures total peace of mind: you know your driver, your fixed price, and your vehicle before you land.</p>
 
-      <h2>How to Book a Taxi in Sri Lanka with LKTaxi</h2>
-      <p>LKTaxi is a trusted <a href="/">Sri Lanka taxi service</a> based in Tissamaharama, arranging private <strong>taxi Lanka</strong> airport pickups and round-trip transfers across the island.</p>
+      <h2>How to Book a Taxi in Sri Lanka with Lktaxi</h2>
+      <p>Lktaxi is a trusted <a href="/">Sri Lanka taxi service</a> based in Tissamaharama, arranging private <strong>taxi Lanka</strong> airport pickups and round-trip transfers across the island.</p>
       <ol>
         <li>Send your pickup point, destination, date and time.</li>
         <li>Tell us the number of passengers and pieces of luggage.</li>
@@ -892,7 +892,7 @@ ${colomboGalleFaqs.map((f) => `
     `,
     coverImage: "/taxi-sri-lanka-how-to-book.webp",
     gallery: [],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-10-16",
     dateModified: "2026-12-18",
     readTime: "6 min read",
@@ -915,7 +915,7 @@ ${colomboGalleFaqs.map((f) => `
 
       <p>For an early safari, it helps to spend the night nearby. Arrive in Tissamaharama the afternoon before, settle into your hotel and leave the morning free for the park.</p>
 
-      <p>If you are travelling from Ella, you can arrange an <a href="/taxi/ella-to-yala">Ella to Yala taxi</a> with LK Taxi and discuss your safari at the same time. Your road transfer and safari jeep are separate arrangements, so tell us if you need both.</p>
+      <p>If you are travelling from Ella, you can arrange an <a href="/taxi/ella-to-yala">Ella to Yala taxi</a> with Lktaxi and discuss your safari at the same time. Your road transfer and safari jeep are separate arrangements, so tell us if you need both.</p>
 
       <p>Send the name of your hotel when you enquire. “Yala” covers a wider area than a single pickup point, and your location matters when arranging the morning.</p>
 
@@ -949,7 +949,7 @@ ${colomboGalleFaqs.map((f) => `
 
       <p>Once you are in the park, keep your voice low and follow your guide’s instructions. Do not feed or chase animals, and take your rubbish away with you.</p>
 
-      <h2>Arrange your Yala safari booking with LK Taxi</h2>
+      <h2>Arrange your Yala safari booking with Lktaxi</h2>
 
       <p>We are based in Tissamaharama and arrange Yala safari jeep tours and private transfers.</p>
 
@@ -959,7 +959,7 @@ ${colomboGalleFaqs.map((f) => `
 
       <p><a href="/yala-safari"><strong>See our Yala safari options</strong></a></p>
 
-      <p><a href="https://wa.me/94784207818" target="_blank" rel="noopener noreferrer"><strong>Message LK Taxi on WhatsApp</strong></a><br /><strong>+94 78 420 7818</strong></p>
+      <p><a href="https://wa.me/94784207818" target="_blank" rel="noopener noreferrer"><strong>Message Lktaxi on WhatsApp</strong></a><br /><strong>+94 78 420 7818</strong></p>
 
       <h2>Sources</h2>
       <ul>
@@ -970,7 +970,7 @@ ${colomboGalleFaqs.map((f) => `
     `,
     coverImage: "/yala-lephord.webp",
     gallery: [],
-    author: "LK Taxi",
+    author: "Lktaxi",
     date: "2026-10-14",
     readTime: "4 min read",
     tags: ["Yala Safari", "Sri Lanka Wildlife"]
@@ -979,7 +979,7 @@ ${colomboGalleFaqs.map((f) => `
     id: "1",
     title: "Sigiriya Rock Fortress – Complete Travel Guide for Sri Lanka Visitors",
     slug: "sigiriya-rock-fortress-travel-guide",
-    excerpt: "Discover Sigiriya Rock Fortress in Sri Lanka. Learn history, ticket tips, best time to visit, and travel guide for tourists. Plan your trip with LKTaxi.",
+    excerpt: "Discover Sigiriya Rock Fortress in Sri Lanka. Learn history, ticket tips, best time to visit, and travel guide for tourists. Plan your trip with Lktaxi.",
     content: `
       <h2>Sigiriya Rock Fortress in Sri Lanka</h2>
       <p><strong>Sigiriya Rock Fortress</strong> is arguably the most popular tourist attraction in Sri Lanka. Widely known as the "Lion Rock", this ancient marvel is recognized as a prestigious <strong>UNESCO World Heritage Site</strong>.</p>
@@ -1051,8 +1051,8 @@ ${colomboGalleFaqs.map((f) => `
         <li><strong>Pacing:</strong> Take your time on the stairs and enjoy the resting points along the way.</li>
       </ul>
 
-      <h2>How to Visit Sigiriya with LKTaxi</h2>
-      <p>Planning a trip to the Lion Rock? <strong>LKTaxi</strong> offers seamless and comfortable travel solutions with experienced local drivers:</p>
+      <h2>How to Visit Sigiriya with Lktaxi</h2>
+      <p>Planning a trip to the Lion Rock? <strong>Lktaxi</strong> offers seamless and comfortable travel solutions with experienced local drivers:</p>
       <ul>
         <li>Direct Airport pickups from <a href="/airport-transfer">Colombo Airport (CMB) to Sigiriya</a>.</li>
         <li>Comfortable <a href="/taxi/sigiriya">private taxi transfers to Sigiriya</a> from Colombo, Kandy, or Negombo.</li>
@@ -1071,7 +1071,7 @@ ${colomboGalleFaqs.map((f) => `
       "https://images.squarespace-cdn.com/content/v1/6298cb774cf3830bc9b342bf/1669209853018-KE36FVPUVLZCU60ZWAQS/The+Lion%27s+Paws+of+Sigiriya.jpg",
       "https://destinationlesstravel.com/wp-content/uploads/2019/05/DSC_0266-1-1024x683.jpg.webp"
     ],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-04-13",
     readTime: "6 min read",
     tags: ["Culture", "History", "Sigiriya", "UNESCO"]
@@ -1162,7 +1162,7 @@ ${colomboGalleFaqs.map((f) => `
     </div>
 
     <h2>How to Get to Yala from Colombo and Other Cities</h2>
-    <p>Yala is approximately <strong>260–300 km from Colombo</strong> (4–4.5 hours via Southern Expressway). LKTaxi connects all major destinations to Yala:</p>
+    <p>Yala is approximately <strong>260–300 km from Colombo</strong> (4–4.5 hours via Southern Expressway). Lktaxi connects all major destinations to Yala:</p>
     <ul>
       <li><strong>Colombo Airport:</strong> Direct <a href="/taxi/airport-to-yala">Airport to Yala taxi transfer</a> (CMB) with flight tracking.</li>
       <li><strong>From Ella:</strong> Scenic 3-hour transfer via our <a href="/taxi/ella-to-yala">Ella to Yala taxi</a>.</li>
@@ -1193,7 +1193,7 @@ ${colomboGalleFaqs.map((f) => `
     <p>Yes. As of June 2026, Yala is in <strong>peak season</strong>. Blocks 1, 4, 5 and 6 are fully open. Always confirm at wildlife.gov.lk before travelling.</p>
 
     <h3>What is the best way to get to Yala from Colombo?</h3>
-    <p>A <strong>private taxi transfer</strong> is the most comfortable option — door to door, air-conditioned, no transfers. <a href="https://wa.me/94784207818">WhatsApp LKTaxi</a> for a quote on the Colombo–Yala route.</p>
+    <p>A <strong>private taxi transfer</strong> is the most comfortable option — door to door, air-conditioned, no transfers. <a href="https://wa.me/94784207818">WhatsApp Lktaxi</a> for a quote on the Colombo–Yala route.</p>
 
     <h3>Do I need to book a safari jeep in advance?</h3>
     <p>Yes — especially for weekends during peak season (February–July). Good jeep operators book up weeks in advance. We connect you with licensed operators when you book your transfer.</p>
@@ -1214,7 +1214,7 @@ ${colomboGalleFaqs.map((f) => `
     "https://www.bestofceylon.com/images/sri-lanka-travel-regions/yala-and-leopards/03.jpg",
     "https://cdn.atrsafari.com/cdn/05explore/locations-and-lodges/asia/srilanka/yala/0/stills/00page/01.jpg"
   ],
-  author: "LKTaxi Travel Team",
+  author: "Lktaxi Travel Team",
   date: "2026-06-18",
   readTime: "5 min read",
   tags: ["Yala Safari", "Sri Lanka Wildlife", "Leopard Spotting", "Safari Guide 2026", "Colombo to Yala", "Things to do in Yala"]
@@ -1297,7 +1297,7 @@ ${colomboGalleFaqs.map((f) => `
       "/places-yala-safari.webp",
       "/places-mirissa-beach.webp"
     ],
-    author: "LKTaxi Travel Team",
+    author: "Lktaxi Travel Team",
     date: "2026-06-18",
     readTime: "7 min read",
     tags: ["Sri Lanka Itinerary", "Places to Visit", "Travel Guide 2026", "Sigiriya", "Ella", "Galle"]

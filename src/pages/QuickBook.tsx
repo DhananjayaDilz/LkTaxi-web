@@ -129,14 +129,14 @@ export default function QuickBook() {
           <div className="flex items-center gap-2.5">
             <img
               src="/lktaxi-sri-lanka-taxi-booking-logo.webp"
-              alt="LK Taxi"
+              alt="Lktaxi"
               className="h-8 w-8 rounded-lg"
               width={32}
               height={32}
             />
             <div>
               <h1 className="text-sm font-bold text-white leading-none">
-                LK Taxi
+                Lktaxi
               </h1>
               <p className="text-[10px] text-white/50 leading-tight mt-0.5">
                 Sri Lanka • 24/7
@@ -147,7 +147,7 @@ export default function QuickBook() {
             <a
               href={`tel:+${WHATSAPP_NUMBER}`}
               className="flex items-center justify-center h-9 w-9 rounded-full bg-white/10 text-white/70 hover:text-white hover:bg-white/20 transition-colors"
-              aria-label="Call LK Taxi"
+              aria-label="Call Lktaxi"
             >
               <Phone className="h-4 w-4" />
             </a>
@@ -496,7 +496,7 @@ function QuickCustomForm() {
   const [message, setMessage] = useState("");
 
   const handleSend = () => {
-    const msg = `🚕 *Custom Ride Request - LKTaxi*\n\n👤 Name: ${name}\n📍 Pickup: ${pickup}\n📍 Destination: ${destination}\n🚗 Vehicle: ${vehicle}\n💬 Message: ${message}`;
+    const msg = `🚕 *Custom Ride Request - Lktaxi*\n\n👤 Name: ${name}\n📍 Pickup: ${pickup}\n📍 Destination: ${destination}\n🚗 Vehicle: ${vehicle}\n💬 Message: ${message}`;
     trackContact("whatsapp", "QuickBook_CustomRide");
     window.open(generateWhatsAppURL(msg), "_blank");
   };
@@ -582,7 +582,7 @@ function QuickTourForm() {
   const totalPrice = pricePerDay ? pricePerDay * days : null;
 
   const handleBook = () => {
-    const msg = `🗺️ *Book Tour - LKTaxi*\n\n📅 Start: ${formatLongDate(startDate)}\n📅 End: ${formatLongDate(endDate)}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
+    const msg = `🗺️ *Book Tour - Lktaxi*\n\n📅 Start: ${formatLongDate(startDate)}\n📅 End: ${formatLongDate(endDate)}\n📆 Days: ${days}\n🚗 Vehicle: ${vehicle}${pricePerDay ? `\n💰 Price/Day: LKR ${pricePerDay.toLocaleString()}\n💰 Total: LKR ${totalPrice?.toLocaleString()}` : ""}`;
     trackContact("whatsapp", "QuickBook_BookTour");
     window.open(generateWhatsAppURL(msg), "_blank");
   };

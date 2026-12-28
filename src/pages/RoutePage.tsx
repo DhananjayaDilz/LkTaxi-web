@@ -79,7 +79,7 @@ const RoutePage = () => {
           <h2 className="text-3xl font-bold mb-6 text-center">Transfer from {fromName} to {toName}</h2>
           <div className="prose prose-lg max-w-4xl mx-auto dark:prose-invert">
             <p>
-              {content?.description || `Looking for a comfortable and safe taxi from ${fromName} to ${toName}? LKTaxi provides professional private transfer services between these destinations. Avoid the crowds of public transport and enjoy the beauty of Sri Lanka from the comfort of your private car.`}
+              {content?.description || `Looking for a comfortable and safe taxi from ${fromName} to ${toName}? Lktaxi provides professional private transfer services between these destinations. Avoid the crowds of public transport and enjoy the beauty of Sri Lanka from the comfort of your private car.`}
             </p>
 
             {content?.scenicHighlights && (
@@ -130,7 +130,7 @@ const RoutePage = () => {
                   </tbody>
                 </table>
                 <p className="text-xs text-muted-foreground mt-2">
-                  * All LKTaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Expressway tolls and parking are included. No hidden fees.{distanceKm > 0 && distanceKm < MINIMUM_FARE_DISTANCE_KM && " Short trips like this one have a minimum fare, which we confirm on WhatsApp."}
+                  * All Lktaxi bookings include an air-conditioned vehicle, luggage assistance, and door-to-door service. Expressway tolls and parking are included. No hidden fees.{distanceKm > 0 && distanceKm < MINIMUM_FARE_DISTANCE_KM && " Short trips like this one have a minimum fare, which we confirm on WhatsApp."}
                 </p>
               </div>
             ) : (

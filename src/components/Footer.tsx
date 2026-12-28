@@ -9,7 +9,7 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {/* Logo & About */}
         <div>
-          <img src="/lktaxi-logo-112.webp" alt="LKTaxi — Sri Lanka taxi booking and Yala safari service" width="40" height="40" className="h-10 w-10 mb-4" loading="lazy" decoding="async" />
+          <img src="/lktaxi-logo-112.webp" alt="Lktaxi — Sri Lanka taxi booking and Yala safari service" width="40" height="40" className="h-10 w-10 mb-4" loading="lazy" decoding="async" />
           <p className="text-secondary-foreground/60 text-sm">
             Your trusted taxi and travel partner in Sri Lanka. Safe, reliable, and affordable private transportation for foreign tourists since 2024.
           </p>
@@ -76,13 +76,13 @@ const Footer = () => (
             </li>
           </ul>
           <div className="flex gap-3 mt-4">
-            <a href="https://www.facebook.com/profile.php?id=61584388631334" target="_blank" rel="noopener noreferrer" aria-label="LKTaxi Facebook Page" className="w-9 h-9 rounded-full bg-secondary-foreground/10 flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
+            <a href="https://www.facebook.com/profile.php?id=61584388631334" target="_blank" rel="noopener noreferrer" aria-label="Lktaxi Facebook Page" className="w-9 h-9 rounded-full bg-secondary-foreground/10 flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
               <Facebook className="w-4 h-4" />
             </a>
-            <a href="https://www.instagram.com/lktaxi_/" target="_blank" rel="noopener noreferrer" aria-label="LKTaxi Instagram Profile" className="w-9 h-9 rounded-full bg-secondary-foreground/10 flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
+            <a href="https://www.instagram.com/lktaxi_/" target="_blank" rel="noopener noreferrer" aria-label="Lktaxi Instagram Profile" className="w-9 h-9 rounded-full bg-secondary-foreground/10 flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
               <Instagram className="w-4 h-4" />
             </a>
-            <a href="https://www.youtube.com/@Lktaxi-com" target="_blank" rel="noopener noreferrer" aria-label="LKTaxi YouTube Channel" className="w-9 h-9 rounded-full bg-secondary-foreground/10 flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
+            <a href="https://www.youtube.com/@Lktaxi-com" target="_blank" rel="noopener noreferrer" aria-label="Lktaxi YouTube Channel" className="w-9 h-9 rounded-full bg-secondary-foreground/10 flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
               <Youtube className="w-4 h-4" />
             </a>
           </div>
@@ -91,7 +91,7 @@ const Footer = () => (
 
       <div className="border-t border-secondary-foreground/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-secondary-foreground/60 gap-3">
         <p>Looking for a specific route? <Link to="/routes" className="text-primary hover:underline font-medium">Explore all {popularRoutes.length} Sri Lanka taxi routes &amp; {locations.length} destinations &rarr;</Link></p>
-        <p>© 2026 LKTaxi Sri Lanka. All rights reserved. | Private Taxi &amp; Safari Booking Service</p>
+        <p>© 2026 Lktaxi Sri Lanka. All rights reserved. | Private Taxi &amp; Safari Booking Service</p>
       </div>
     </div>
   </footer>

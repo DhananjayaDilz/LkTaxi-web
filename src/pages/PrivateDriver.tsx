@@ -11,7 +11,7 @@ import { driverVehicles, lowestDayRate, privateDriverFaqs, sampleItineraries } f
 import { formatLKR } from "@/lib/fare-estimate";
 
 const quoteMessage = (itinerary?: string) =>
-  generateWhatsAppURL(`Hello LKTaxi, I'd like a private driver in Sri Lanka${itinerary ? ` for the ${itinerary} itinerary` : ""}.\nDates:\nTravellers:\nPickup:`);
+  generateWhatsAppURL(`Hello Lktaxi, I'd like a private driver in Sri Lanka${itinerary ? ` for the ${itinerary} itinerary` : ""}.\nDates:\nTravellers:\nPickup:`);
 
 const PrivateDriver = () => {
   return (

@@ -17,7 +17,7 @@ const ContactSection = () => {
   const [message, setMessage] = useState("");
 
   const handleSend = () => {
-    const msg = `📩 *Contact Inquiry - LKTaxi*\n\n👤 Name: ${name}\n📧 Email: ${email}\n🛎️ Service: ${service}\n💬 Message: ${message}`;
+    const msg = `📩 *Contact Inquiry - Lktaxi*\n\n👤 Name: ${name}\n📧 Email: ${email}\n🛎️ Service: ${service}\n💬 Message: ${message}`;
     trackContact("whatsapp", "ContactSection");
     window.open(generateWhatsAppURL(msg), "_blank");
   };

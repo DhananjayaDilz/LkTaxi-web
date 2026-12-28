@@ -18,15 +18,15 @@ export const BUSINESS_ID = "https://www.lktaxi.com/#localbusiness";
 export const businessNode = {
   "@type": "LocalBusiness",
   "@id": "https://www.lktaxi.com/#localbusiness",
-  "name": "LKTaxi",
-  "alternateName": "LK Taxi Sri Lanka",
+  "name": "Lktaxi",
+  "alternateName": "Lktaxi Sri Lanka",
   "url": "https://www.lktaxi.com",
   "logo": {
     "@type": "ImageObject",
     "@id": "https://www.lktaxi.com/#logo",
     "url": "https://www.lktaxi.com/lktaxi-sri-lanka-taxi-booking-logo.webp",
     "contentUrl": "https://www.lktaxi.com/lktaxi-sri-lanka-taxi-booking-logo.webp",
-    "caption": "LKTaxi - Sri Lanka Taxi Booking Logo",
+    "caption": "Lktaxi - Sri Lanka Taxi Booking Logo",
     "inLanguage": "en"
   },
   "image": [
@@ -35,7 +35,7 @@ export const businessNode = {
       "url": "https://www.lktaxi.com/sri-lanka-private-taxi-and-tours-hero.webp",
       "width": 1200,
       "height": 630,
-      "caption": "LKTaxi private taxi and tours in Sri Lanka"
+      "caption": "Lktaxi private taxi and tours in Sri Lanka"
     },
     {
       "@type": "ImageObject",
@@ -184,7 +184,7 @@ export const businessNode = {
       "name": "T.A Uddeepana",
       "jobTitle": "Founder & Managing Director",
       "image": "https://www.lktaxi.com/lktaxi-founder-sri-lanka-tour-expert.webp",
-      "description": "Founder of LKTaxi, leading the company with a strong vision of providing reliable and professional taxi services across Sri Lanka.",
+      "description": "Founder of Lktaxi, leading the company with a strong vision of providing reliable and professional taxi services across Sri Lanka.",
       "worksFor": {
         "@id": "https://www.lktaxi.com/#localbusiness"
       }
@@ -195,7 +195,7 @@ export const businessNode = {
       "name": "Dhanajaya Wijerathna",
       "jobTitle": "Co-Founder & Operations Manager",
       "image": "https://www.lktaxi.com/lktaxi-manager-sri-lanka-taxi-operations.webp",
-      "description": "Manages daily operations at LKTaxi, ensuring every ride is organized smoothly and efficiently.",
+      "description": "Manages daily operations at Lktaxi, ensuring every ride is organized smoothly and efficiently.",
       "worksFor": {
         "@id": "https://www.lktaxi.com/#localbusiness"
       }
@@ -212,7 +212,7 @@ export const businessNode = {
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "@id": "https://www.lktaxi.com/#services",
-    "name": "LKTaxi Services",
+    "name": "Lktaxi Services",
     "itemListElement": [
       {
         "@type": "OfferCatalog",
@@ -505,8 +505,7 @@ export const businessNode = {
 export const taxiServiceNode = {
   "@type": "TaxiService",
   "@id": "https://www.lktaxi.com/#taxiservice",
-  "name": "LKTaxi - Sri Lanka Private Taxi Service",
-  "alternateName": "LK Taxi",
+  "name": "Lktaxi - Sri Lanka Private Taxi Service",
   "provider": {
     "@id": "https://www.lktaxi.com/#localbusiness"
   },

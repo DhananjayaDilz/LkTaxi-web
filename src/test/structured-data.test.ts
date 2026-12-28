@@ -81,7 +81,7 @@ describe("page metadata", () => {
 
   it("route prices in titles and descriptions keep their currency", () => {
     const seo = getPageSEO("/taxi/airport-to-kandy");
-    expect(seo.title).toMatch(/^Colombo Airport to Kandy Taxi – From US\$\d+ \| LKTaxi$/);
+    expect(seo.title).toMatch(/^Colombo Airport to Kandy Taxi – From US\$\d+ \| Lktaxi$/);
     expect(seo.description).toMatch(/LKR [\d,]+ \(about US\$\d+\)/);
     const shortHop = getPageSEO("/taxi/mirissa-to-weligama");
     expect(shortHop.title).not.toContain("US$");
@@ -109,7 +109,7 @@ describe("page metadata", () => {
     const airportRoutes = publicPaths.filter((p) => p.startsWith("/taxi/airport-to-")).map((p) => p.slice("/taxi/".length));
     expect(airportFares.map((f) => f.slug).sort()).toEqual(airportRoutes.sort());
     for (const f of airportFares.filter((x) => !x.minimumFare)) expect(f.car).toBe(getRouteFareRange(f.slug).low);
-    expect(getPageSEO("/airport-transfer").title).toMatch(/From US\$\d+ \| LKTaxi$/);
+    expect(getPageSEO("/airport-transfer").title).toMatch(/From US\$\d+ \| Lktaxi$/);
   });
 
   it("route and destination titles stay short enough to show in full", () => {

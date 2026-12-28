@@ -2,7 +2,7 @@ import { Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const WHATSAPP_BOOKING_URL =
-  "https://wa.me/94784207818?text=Hi%20LK%20Taxi%2C%20I%27d%20like%20to%20book%20a%20private%20taxi.%20Please%20share%20availability%20and%20price.";
+  "https://wa.me/94784207818?text=Hi%20Lktaxi%2C%20I%27d%20like%20to%20book%20a%20private%20taxi.%20Please%20share%20availability%20and%20price.";
 
 const PrivateTaxiSection = () => {
   return (
@@ -24,7 +24,7 @@ const PrivateTaxiSection = () => {
             </h2>
 
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-8 text-center lg:text-left">
-              From everyday journeys to business and VIP travel, LK Taxi
+              From everyday journeys to business and VIP travel, Lktaxi
               provides private taxi services for individuals, families, and
               visitors across Sri Lanka. Arrange airport transfers, intercity
               journeys, or islandwide tours with a professional driver and
@@ -55,7 +55,7 @@ const PrivateTaxiSection = () => {
             <div className="rounded-2xl overflow-hidden shadow-lg border border-border/50">
               <img
                 src="/bia airport pickup vip private taxi.webp"
-                alt="LK Taxi private taxi service at Bandaranaike International Airport in Sri Lanka"
+                alt="Lktaxi private taxi service at Bandaranaike International Airport in Sri Lanka"
                 width={1024}
                 height={576}
                 loading="lazy"

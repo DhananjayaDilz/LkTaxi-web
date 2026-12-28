@@ -68,7 +68,7 @@ export const BlogSidebarAd = () => {
         
         <div className="flex w-full flex-col gap-2">
           <a
-            href={generateWhatsAppURL("Hello! I am reading the LKTaxi blog and would like to book a taxi/tour.")}
+            href={generateWhatsAppURL("Hello! I am reading the Lktaxi blog and would like to book a taxi/tour.")}
             target="_blank"
             rel="noopener noreferrer"
             data-track-source="BlogFloatingSidebar"
@@ -98,7 +98,7 @@ export const BlogSidebarAd = () => {
       {/* Mobile Actions */}
       <div className="flex xl:hidden items-center gap-2 md:gap-3 flex-shrink-0">
         <a
-          href={generateWhatsAppURL("Hello! I am reading the LKTaxi blog and would like to book a taxi/tour.")}
+          href={generateWhatsAppURL("Hello! I am reading the Lktaxi blog and would like to book a taxi/tour.")}
           target="_blank"
           rel="noopener noreferrer"
           data-track-source="BlogStickyBottomBar"

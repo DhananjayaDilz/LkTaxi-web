@@ -258,7 +258,7 @@ export default function InstallAppBanner() {
         <button
           type="button"
           onClick={handleFabClick}
-          aria-label="Install LK Taxi app"
+          aria-label="Install Lktaxi app"
           className="fixed bottom-6 left-6 z-50 group lg:hidden"
           style={{
             animation: "lkt-fab-in 0.6s cubic-bezier(0.34,1.56,0.64,1) both",
@@ -291,7 +291,7 @@ export default function InstallAppBanner() {
             }}
           >
             <Download className="h-3 w-3 text-primary shrink-0" />
-            <span>Get LK Taxi App</span>
+            <span>Get Lktaxi App</span>
           </span>
         </button>
       )}
@@ -319,7 +319,7 @@ export default function InstallAppBanner() {
                 <div className="h-12 w-12 rounded-2xl bg-[#141719] border border-white/10 flex items-center justify-center shadow-lg">
                   <img
                     src="/lktaxi-sri-lanka-taxi-booking-logo.webp"
-                    alt="LK Taxi"
+                    alt="Lktaxi"
                     className="h-8 w-8 rounded-xl"
                     width={32}
                     height={32}
@@ -333,7 +333,7 @@ export default function InstallAppBanner() {
               {/* Copy */}
               <div className="flex-1 min-w-0 pt-0.5">
                 <p className="text-sm font-bold text-foreground leading-tight">
-                  LK Taxi
+                  Lktaxi
                 </p>
                 <p className="text-[11px] text-muted-foreground mt-0.5 leading-snug">
                   Add to home screen — book taxis instantly like a native app
@@ -441,7 +441,7 @@ export default function InstallAppBanner() {
                 <div className="h-11 w-11 rounded-2xl bg-[#141719] flex items-center justify-center shadow-md">
                   <img
                     src="/lktaxi-sri-lanka-taxi-booking-logo.webp"
-                    alt="LK Taxi"
+                    alt="Lktaxi"
                     className="h-7 w-7 rounded-lg"
                     width={28}
                     height={28}
