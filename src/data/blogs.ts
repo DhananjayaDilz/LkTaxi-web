@@ -40,6 +40,137 @@ const colomboGalleFaqs = [
 
 export const blogsData: BlogPost[] = [
   {
+    id: "13",
+    title: "How to Find Your Taxi at Bandaranaike Airport (CMB): Step-by-Step Arrival Guide",
+    seoTitle: "How to Find Your Airport Pickup Taxi at Bandaranaike Airport",
+    metaDescription: "Landing at Bandaranaike International Airport (CMB)? Follow this step-by-step arrival walkthrough to find your airport pickup taxi, meeting point & driver.",
+    slug: "how-to-find-taxi-bandaranaike-airport-cmb",
+    excerpt: "Just stepped off your flight at Bandaranaike International Airport (CMB)? Here is the exact path from the arrival gate through customs to your Lktaxi driver and airport pickup taxi.",
+    coverImage: "/lktaxi-bandaranaike-airport-pickup-paging-board.webp",
+    coverImageAlt: "Lktaxi airport pickup paging board displaying Welcome to Sri Lanka at Bandaranaike International Airport (CMB) arrivals railing",
+    gallery: [],
+    author: "Lktaxi Travel Team",
+    date: "2026-12-29",
+    dateModified: "2026-12-29",
+    readTime: "6 min read",
+    tags: ["Airport Pickup Taxi", "Bandaranaike Airport CMB", "Colombo Airport Arrivals", "Lktaxi", "Sri Lanka Travel"],
+    faqs: [
+      {
+        q: "Where do I meet my pre-booked airport pickup taxi at Bandaranaike Airport?",
+        a: "Walk past immigration, baggage claim, and customs into the main public arrivals concourse. Your pre-booked Lktaxi driver waits right behind the passenger barrier near the Welcome to Sri Lanka sign holding a clear nameboard."
+      },
+      {
+        q: "How long does it take to walk from the plane to the arrivals taxi area at CMB?",
+        a: "Depending on immigration queues and luggage delivery, most international passengers reach the public arrivals lobby 25 to 45 minutes after touchdown. Pre-booked drivers monitor your flight and allow plenty of time."
+      },
+      {
+        q: "Can on-demand ride app drivers pick me up right outside the sliding arrivals doors?",
+        a: "No. On-demand ride-hailing cars are not allowed to wait inside the arrivals hall or park directly at the main terminal porch. Passengers must walk out to a designated car-park pickup lane and verify the plate number."
+      },
+      {
+        q: "What should I do if I cannot see my Lktaxi driver in the arrivals hall?",
+        a: "Stay inside the bright arrivals lobby near the barrier, connect to free airport Wi-Fi or turn on mobile data, and send a quick WhatsApp message or call to the driver number shared with you before your flight."
+      },
+      {
+        q: "What if my flight into Bandaranaike International Airport is delayed?",
+        a: "When you provide your flight number while booking with Lktaxi, our team tracks your live landing time automatically. Even if your plane arrives hours late or past midnight, your driver adjusts the pickup time."
+      }
+    ],
+    content: `
+      <p>Stepping off a long flight at <strong>Bandaranaike International Airport (CMB)</strong> in Katunayake is exciting, yet the busy arrivals corridor can feel confusing if it is your first time in Sri Lanka. Between duty-free aisles, SIM card booths, currency counters, and crowds waiting behind the metal barrier, many travellers wonder where exactly their <strong>airport pickup taxi</strong> will be parked.</p>
+
+      <p>Whether you have already booked with <strong>Lktaxi</strong> or are preparing before you board, knowing the exact terminal layout—step by step from the plane door to your vehicle—makes your first twenty minutes in Sri Lanka calm and effortless.</p>
+
+      <!-- TOP CTA BLOCK -->
+      <div style="margin: 32px 0; padding: 26px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.14), rgba(234, 179, 8, 0.05)); border: 1px solid rgba(234, 179, 8, 0.35); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.2rem; font-weight: 700;">Want a Driver Waiting Inside Arrivals With Your Name?</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.85;">Pre-book your airport pickup taxi with Lktaxi for live flight tracking, WhatsApp driver details, and a smooth meet-and-greet.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">Book Online Now</a>
+          <a href="https://wa.me/94784207818?text=Hello%20Lktaxi%2C%20I%20would%20like%20to%20book%20an%20airport%20pickup%20taxi%20at%20Bandaranaike%20Airport%20(CMB)." target="_blank" rel="noopener noreferrer" data-track-source="BlogFindTaxiCMBTopCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.96rem; display: inline-block;">WhatsApp +94 78 420 7818</a>
+        </div>
+      </div>
+
+      <h2>Step 1: Plane Gate to Immigration &amp; Baggage Claim</h2>
+      <p>Once your aircraft parks at Katunayake, follow the overhead <strong>Arrivals</strong> signs along the main corridor toward passport control:</p>
+      <ul>
+        <li><strong>Passport &amp; ETA ready:</strong> Keep your passport and your Electronic Travel Authorization (ETA) approval handy on your phone or printed paper so immigration moves quickly.</li>
+        <li><strong>Baggage carousels:</strong> Downstairs past immigration, pass through the duty-free zone to collect your suitcases at carousels 1 to 6. Free luggage trolleys sit beside the belts.</li>
+        <li><strong>Polite tip on trolleys:</strong> Keep hold of your own cart if you prefer not to tip unsolicited helpers who sometimes offer to push trolleys toward the exit.</li>
+      </ul>
+
+      <h2>Step 2: Customs Exit, SIM Cards &amp; Currency Counters</h2>
+      <p>After grabbing your bags, walk through the Green Channel at customs if you have nothing to declare. Before pushing out through the final sliding glass doors into the busy public hall, take two minutes inside the concourse:</p>
+      <ul>
+        <li><strong>Get connected first:</strong> Local mobile carrier counters (with passport registration) sit right before the exit, or you can switch on your pre-installed eSIM or free airport Wi-Fi. Having WhatsApp active makes spotting your driver instant.</li>
+        <li><strong>Grab initial cash if needed:</strong> Bank exchange booths and 24-hour ATMs sit in the same concourse if you want Sri Lankan Rupees on hand before hitting the road.</li>
+      </ul>
+
+      <h2>Step 3: Where Pre-Booked Lktaxi Drivers Wait</h2>
+      <p>As you pass through the final glass doors, you enter the air-conditioned <strong>Public Arrivals Lobby</strong>—the official paging area beneath the large <em>"Welcome to Sri Lanka"</em> wall sign.</p>
+      <ol>
+        <li><strong>Scan the front barrier:</strong> Hundreds of drivers, hotel representatives, and tour guides stand along the railing holding printed paging boards. Look for your name on an Lktaxi sign right opposite the exit lane.</li>
+        <li><strong>Check WhatsApp if the crowd is busy:</strong> Peak evening and midnight arrival waves can pack the barrier two or three rows deep. Send a quick <em>"Just exited customs"</em> message to your driver's WhatsApp number and they will step forward and wave.</li>
+        <li><strong>Walk together to the car park:</strong> Your driver helps wheel your trolley out to the nearby vehicle bay, loads your bags into a cool air-conditioned sedan or van, and gets you straight onto the expressway.</li>
+      </ol>
+
+      <h2>Step 4: Official Airport Counters vs. On-Demand App Pickups</h2>
+      <p>If you did not pre-book an <a href="/airport-transfer">airport pickup taxi</a> before landing, notice how the other options inside Bandaranaike Airport differ:</p>
+      <ul>
+        <li><strong>Official airport taxi counters:</strong> Located inside the arrivals lobby with clear overhead signage. Always walk directly to a marked desk rather than accepting whispers from strangers approaching you in the walkway.</li>
+        <li><strong>On-demand ride apps:</strong> App-dispatched vehicles cannot wait inside the terminal lobby or right outside the sliding doors. After requesting a ride, you must walk outside toward the designated app pickup bay in the outer parking area and verify the license plate and driver photo before loading bags.</li>
+        <li><strong>Private pre-booked transfers:</strong> Remain the simplest choice if you are landing after midnight, carrying surfboards or heavy suitcases, travelling with children who need a baby seat, or heading long-distance straight to Galle, Kandy, Ella, or Sigiriya.</li>
+      </ul>
+
+      <!-- MIDDLE CTA BLOCK -->
+      <div style="margin: 34px 0; padding: 24px 20px; border-radius: 16px; background-color: #18181b; color: #f4f4f5; text-align: center; border: 1px solid #27272a;">
+        <p style="margin: 0 0 8px 0; font-size: 1.15rem; font-weight: 700; color: #ffffff;">Share Your Flight Number &amp; Skip the Search</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.94rem; color: #d4d4d8;">We confirm your driver's name, WhatsApp contact, and meeting spot before you board your plane to Sri Lanka.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="https://wa.me/94784207818?text=Hello%20Lktaxi%2C%20here%20is%20my%20flight%20number%20and%20destination%20for%20a%20Bandaranaike%20Airport%20pickup." target="_blank" rel="noopener noreferrer" data-track-source="BlogFindTaxiCMBMidCTA" style="background-color: #25D366; color: #ffffff; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">Message Lktaxi on WhatsApp</a>
+          <a href="/airport-transfer" style="background-color: transparent; color: #eab308; border: 1px solid #eab308; padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.95rem; display: inline-block;">View Airport Transfer Service</a>
+        </div>
+      </div>
+
+      <h2>Step 5: What If You Do Not Spot Your Driver Right Away?</h2>
+      <p>Even well-planned pickups occasionally miss each other for a moment when two wide-body flights land together. Follow these three quick steps and stay calm:</p>
+      <ol>
+        <li><strong>Stay inside the lit arrivals hall:</strong> Wait near the information desk or main barrier rather than walking outside into unlit parking lanes or following random brokers.</li>
+        <li><strong>Check your WhatsApp messages:</strong> Once connected to airport Wi-Fi or local mobile data, look for your driver's message or share a quick photo of where you are standing (for example, near the coffee counter or telecom booth).</li>
+        <li><strong>Don't worry about flight delays:</strong> Lktaxi monitors incoming flight numbers in real time—if your plane landed early or hours behind schedule, your pickup time adjusts automatically.</li>
+      </ol>
+
+      <p>Want to prepare even further before flying? Read our <a href="/blogs/colombo-airport-taxi-scams-arrival-tips">Bandaranaike Airport arrival tips &amp; avoiding taxi scams guide</a>, check <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">what stays open for late-night arrivals</a>, compare driving times in our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">CMB to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, or explore direct rides to <a href="/taxi/airport-to-negombo">Negombo</a>, <a href="/taxi/airport-to-colombo">Colombo</a>, <a href="/taxi/airport-to-kandy">Kandy</a>, and <a href="/taxi/airport-to-galle">Galle</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Where do I meet my pre-booked airport pickup taxi at Bandaranaike Airport?</h3>
+      <p>Walk past immigration, baggage claim, and customs into the main public arrivals concourse. Your pre-booked Lktaxi driver waits right behind the passenger barrier near the Welcome to Sri Lanka sign holding a clear nameboard.</p>
+
+      <h3>How long does it take to walk from the plane to the arrivals taxi area at CMB?</h3>
+      <p>Depending on immigration queues and luggage delivery, most international passengers reach the public arrivals lobby 25 to 45 minutes after touchdown. Pre-booked drivers monitor your flight and allow plenty of time.</p>
+
+      <h3>Can on-demand ride app drivers pick me up right outside the sliding arrivals doors?</h3>
+      <p>No. On-demand ride-hailing cars are not allowed to wait inside the arrivals hall or park directly at the main terminal porch. Passengers must walk out to a designated car-park pickup lane and verify the plate number.</p>
+
+      <h3>What should I do if I cannot see my Lktaxi driver in the arrivals hall?</h3>
+      <p>Stay inside the bright arrivals lobby near the barrier, connect to free airport Wi-Fi or turn on mobile data, and send a quick WhatsApp message or call to the driver number shared with you before your flight.</p>
+
+      <h3>What if my flight into Bandaranaike International Airport is delayed?</h3>
+      <p>When you provide your flight number while booking with Lktaxi, our team tracks your live landing time automatically. Even if your plane arrives hours late or past midnight, your driver adjusts the pickup time.</p>
+
+      <!-- END CTA BLOCK -->
+      <div style="margin: 36px 0 8px 0; padding: 28px 22px; border-radius: 16px; background: linear-gradient(135deg, rgba(234, 179, 8, 0.16), rgba(234, 179, 8, 0.06)); border: 1px solid rgba(234, 179, 8, 0.4); text-align: center;">
+        <p style="margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700;">Arrange Your Bandaranaike Airport Pickup Taxi Today</p>
+        <p style="margin: 0 0 18px 0; font-size: 0.95rem; opacity: 0.9;">Enjoy a calm walk straight from customs to your air-conditioned car or van with Lktaxi.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="/#booking-form" style="background-color: #eab308; color: #111827; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book Online Now</a>
+          <a href="https://wa.me/94784207818?text=Hello%20Lktaxi%2C%20I%20would%20like%20to%20book%20an%20airport%20pickup%20taxi%20at%20CMB." target="_blank" rel="noopener noreferrer" data-track-source="BlogFindTaxiCMBEndCTA" style="background-color: #25D366; color: #ffffff; padding: 13px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.98rem; display: inline-block;">Book via WhatsApp</a>
+        </div>
+      </div>
+    `
+  },
+  {
     id: "12",
     title: "Colombo to Galle by Taxi, Train or Bus? Fares and Travel Times",
     seoTitle: "Colombo to Galle: Taxi, Train or Bus Fares & Times (2026)",
@@ -741,7 +872,7 @@ ${colomboGalleFaqs.map((f) => `
         <li><strong>Direct Airport Transfers:</strong> Compare vehicle options and expressway routes on our dedicated <a href="/airport-transfer">Colombo airport transfer page</a>, including direct rides from <a href="/taxi/airport-to-colombo">Colombo Airport to Colombo</a>, <a href="/taxi/airport-to-negombo">Negombo</a>, <a href="/taxi/airport-to-kandy">Kandy</a>, <a href="/taxi/airport-to-galle">Galle</a>, and <a href="/taxi/airport-to-ella">Ella</a>.</li>
         <li><strong>Multi-Day Tours &amp; Chauffeurs:</strong> Browse customizable 5-day, 7-day, and 14-day itineraries on our <a href="/sri-lanka-tour-packages">private Sri Lanka tour packages</a> page, or <a href="/private-driver-sri-lanka">hire a private driver in Sri Lanka</a> for flexible day-by-day travel.</li>
         <li><strong>Wildlife Safaris:</strong> Heading south? Combine your <a href="/taxi/airport-to-yala">Colombo Airport to Yala taxi</a> with our <a href="/yala-safari">Yala National Park private jeep safari</a> from Tissamaharama.</li>
-        <li><strong>More Travel Guides:</strong> First time landing at CMB? Read our <a href="/blogs/colombo-airport-taxi-scams-arrival-tips">Colombo Airport arrival tips &amp; avoiding taxi scams guide</a>, see our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
+        <li><strong>More Travel Guides:</strong> First time landing at CMB? Follow our <a href="/blogs/how-to-find-taxi-bandaranaike-airport-cmb">step-by-step guide to finding your taxi at Bandaranaike Airport</a>, read our <a href="/blogs/colombo-airport-taxi-scams-arrival-tips">Colombo Airport arrival tips &amp; avoiding taxi scams guide</a>, see our <a href="/blogs/colombo-airport-to-galle-kandy-ella-sigiriya-guide">Colombo Airport to Galle, Kandy, Ella &amp; Sigiriya route guide</a>, read our <a href="/blogs/airport-pickup-taxi-colombo-night-arrival">late-night airport pickup taxi guide</a>, compare your <a href="/blogs/colombo-airport-to-city-guide">Colombo Airport to city transport options</a>, read our <a href="/blogs/taxi-sri-lanka-guide">complete Taxi Sri Lanka tourist guide</a>, or browse all 33+ destinations on our <a href="/routes">Sri Lanka taxi routes directory</a>.</li>
         <li><strong>Custom Inquiries:</strong> Have a complex group schedule or late-night flight question? <a href="/#contact">Contact our 24/7 reservations team</a> directly.</li>
       </ul>
 

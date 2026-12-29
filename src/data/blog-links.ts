@@ -4,6 +4,12 @@
  * signals on to the pages that take bookings. Every path must be in publicPaths.
  */
 export const blogBookingLinks: Record<string, { label: string; to: string }[]> = {
+  "how-to-find-taxi-bandaranaike-airport-cmb": [
+    { label: "Book a Colombo Airport pickup", to: "/airport-transfer" },
+    { label: "Colombo Airport to Negombo taxi", to: "/taxi/airport-to-negombo" },
+    { label: "Colombo Airport to Colombo city taxi", to: "/taxi/airport-to-colombo" },
+    { label: "Colombo Airport to Kandy taxi", to: "/taxi/airport-to-kandy" },
+  ],
   "colombo-to-galle-taxi-train-bus": [
     { label: "Colombo to Galle taxi", to: "/taxi/colombo-to-galle" },
     { label: "Colombo Airport to Galle taxi", to: "/taxi/airport-to-galle" },
